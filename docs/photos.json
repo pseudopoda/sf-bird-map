@@ -1636,5 +1636,68 @@
   "credit": "(c) jrheinen, some rights reserved (CC BY-NC), uploaded by jrheinen",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:nswowl": {
+  "file": "photos/species_nswowl.jpg",
+  "page": "https://www.inaturalist.org/taxa/20356",
+  "credit": "(c) kevinwallace, some rights reserved (CC BY-NC), uploaded by kevinwallace",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:gwfgoo": {
+  "file": "photos/species_gwfgoo.jpg",
+  "page": "https://www.inaturalist.org/taxa/7019",
+  "credit": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:comgol": {
+  "file": "photos/species_comgol.jpg",
+  "page": "https://www.inaturalist.org/taxa/6990",
+  "credit": "(c) brian stahls, some rights reserved (CC BY-NC), uploaded by brian stahls",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:wesblu": {
+  "file": "photos/species_wesblu.jpg",
+  "page": "https://www.inaturalist.org/taxa/12937",
+  "credit": "(c) uzun, some rights reserved (CC BY-NC), uploaded by uzun",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:houfin": {
+  "file": "photos/species_houfin.jpg",
+  "page": "https://www.inaturalist.org/taxa/199840",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:lesgol": {
+  "file": "photos/species_lesgol.jpg",
+  "page": "https://www.inaturalist.org/taxa/145308",
+  "credit": "(c) Mason Maron, all rights reserved, uploaded by Mason Maron",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:whcspa": {
+  "file": "photos/species_whcspa.jpg",
+  "page": "https://www.inaturalist.org/taxa/9176",
+  "credit": "(c) Mike Baird, some rights reserved (CC BY)",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:larbun": {
+  "file": "photos/species_larbun.jpg",
+  "page": "https://www.inaturalist.org/taxa/10585",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:wilwar3": {
+  "file": "photos/species_wilwar3.jpg",
+  "page": "https://www.inaturalist.org/taxa/145276",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
