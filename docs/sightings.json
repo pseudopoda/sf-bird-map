@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T21:32:40+00:00",
+ "generated": "2026-11-30T21:39:39+00:00",
  "sightings": [
   {
    "id": "S414271858:baleag",
@@ -144,6 +144,87 @@
    "streak": 5,
    "status": "staying",
    "reports": 41
+  },
+  {
+   "id": "S414276238:clcspa",
+   "checklist": "S414276238",
+   "species": "Clay-colored Sparrow",
+   "sci": "Spizella pallida",
+   "code": "clcspa",
+   "count": 1,
+   "location": "Sue Bierman Park (AKA Russ Bright Park)",
+   "locId": "L1284799",
+   "county": "San Francisco",
+   "lat": 37.79593,
+   "lng": -122.396468,
+   "approximate": false,
+   "datetime": "2026-11-30 10:05",
+   "observer": "Jeff Hoppes",
+   "confirmed": true,
+   "alerts": [
+    "needs",
+    "rare"
+   ],
+   "added": null,
+   "photo": {
+    "file": "photos/species_clcspa.jpg",
+    "page": "https://www.inaturalist.org/taxa/9148",
+    "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-29",
+    "2026-11-30"
+   ],
+   "days_reported": 6,
+   "streak": 2,
+   "status": "staying",
+   "reports": 12
+  },
+  {
+   "id": "S414276238:palwar",
+   "checklist": "S414276238",
+   "species": "Palm Warbler",
+   "sci": "Setophaga palmarum",
+   "code": "palwar",
+   "count": 1,
+   "location": "Sue Bierman Park (AKA Russ Bright Park)",
+   "locId": "L1284799",
+   "county": "San Francisco",
+   "lat": 37.79593,
+   "lng": -122.396468,
+   "approximate": false,
+   "datetime": "2026-11-30 10:05",
+   "observer": "Jeff Hoppes",
+   "confirmed": true,
+   "alerts": [
+    "needs",
+    "rare"
+   ],
+   "added": null,
+   "photo": {
+    "file": "photos/species_palwar.jpg",
+    "page": "https://www.inaturalist.org/taxa/145242",
+    "credit": "(c) burkh4rt, some rights reserved (CC BY-NC)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30"
+   ],
+   "days_reported": 5,
+   "streak": 1,
+   "status": "staying",
+   "reports": 10
   },
   {
    "id": "S414250703:evegro",
@@ -1940,87 +2021,6 @@
    "streak": 1,
    "status": "staying",
    "reports": 3
-  },
-  {
-   "id": "S414227897:clcspa",
-   "checklist": "S414227897",
-   "species": "Clay-colored Sparrow",
-   "sci": "Spizella pallida",
-   "code": "clcspa",
-   "count": 1,
-   "location": "Sue Bierman Park (AKA Russ Bright Park)",
-   "locId": "L1284799",
-   "county": "San Francisco",
-   "lat": 37.79593,
-   "lng": -122.396468,
-   "approximate": false,
-   "datetime": "2026-11-30 07:02",
-   "observer": null,
-   "confirmed": true,
-   "alerts": [
-    "needs",
-    "rare"
-   ],
-   "added": null,
-   "photo": {
-    "file": "photos/species_clcspa.jpg",
-    "page": "https://www.inaturalist.org/taxa/9148",
-    "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-29",
-    "2026-11-30"
-   ],
-   "days_reported": 6,
-   "streak": 2,
-   "status": "staying",
-   "reports": 11
-  },
-  {
-   "id": "S414227897:palwar",
-   "checklist": "S414227897",
-   "species": "Palm Warbler",
-   "sci": "Setophaga palmarum",
-   "code": "palwar",
-   "count": 1,
-   "location": "Sue Bierman Park (AKA Russ Bright Park)",
-   "locId": "L1284799",
-   "county": "San Francisco",
-   "lat": 37.79593,
-   "lng": -122.396468,
-   "approximate": false,
-   "datetime": "2026-11-30 07:02",
-   "observer": null,
-   "confirmed": true,
-   "alerts": [
-    "needs",
-    "rare"
-   ],
-   "added": null,
-   "photo": {
-    "file": "photos/species_palwar.jpg",
-    "page": "https://www.inaturalist.org/taxa/145242",
-    "credit": "(c) burkh4rt, some rights reserved (CC BY-NC)",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-30"
-   ],
-   "days_reported": 5,
-   "streak": 1,
-   "status": "staying",
-   "reports": 9
   },
   {
    "id": "S414227897:rempar",
@@ -9960,8 +9960,8 @@
    "reports": 1
   },
   {
-   "id": "S414268748:bkvshe",
-   "checklist": "S414268748",
+   "id": "S414269168:bkvshe",
+   "checklist": "S414269168",
    "species": "Black-vented Shearwater",
    "sci": "Puffinus opisthomelas",
    "code": "bkvshe",
@@ -9969,11 +9969,11 @@
    "location": "Outer Limits Pelagic: Leg 5",
    "locId": "L80184392",
    "county": "San Francisco",
-   "lat": 37.297282192824696,
-   "lng": -123.01920176924637,
+   "lat": 37.29363500719508,
+   "lng": -123.02160390676617,
    "approximate": true,
    "datetime": "2026-11-28 10:58",
-   "observer": "John Tsortos",
+   "observer": "Kevin McKereghan",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -10519,8 +10519,8 @@
    "reports": 1
   },
   {
-   "id": "S414265956:asspet",
-   "checklist": "S414265956",
+   "id": "S414269172:asspet",
+   "checklist": "S414269172",
    "species": "Ashy Storm-Petrel",
    "sci": "Hydrobates homochroa",
    "code": "asspet",
@@ -10528,11 +10528,11 @@
    "location": "Outer Limits Pelagic: Leg 4",
    "locId": "L80184373",
    "county": "San Francisco",
-   "lat": 37.386610701401956,
-   "lng": -122.88917229813173,
+   "lat": 37.38916941678626,
+   "lng": -122.89154117026408,
    "approximate": true,
    "datetime": "2026-11-28 09:46",
-   "observer": "C\u00e9dric Duhalde",
+   "observer": "Kevin McKereghan",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -10554,8 +10554,8 @@
    "reports": 12
   },
   {
-   "id": "S414265956:bkvshe",
-   "checklist": "S414265956",
+   "id": "S414269172:bkvshe",
+   "checklist": "S414269172",
    "species": "Black-vented Shearwater",
    "sci": "Puffinus opisthomelas",
    "code": "bkvshe",
@@ -10563,11 +10563,11 @@
    "location": "Outer Limits Pelagic: Leg 4",
    "locId": "L80184373",
    "county": "San Francisco",
-   "lat": 37.386610701401956,
-   "lng": -122.88917229813173,
+   "lat": 37.38916941678626,
+   "lng": -122.89154117026408,
    "approximate": true,
    "datetime": "2026-11-28 09:46",
-   "observer": "C\u00e9dric Duhalde",
+   "observer": "Kevin McKereghan",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -10589,8 +10589,8 @@
    "reports": 13
   },
   {
-   "id": "S414265956:x00050",
-   "checklist": "S414265956",
+   "id": "S414269172:x00050",
+   "checklist": "S414269172",
    "species": "American Herring x Glaucous-winged Gull (hybrid)",
    "sci": "Larus smithsonianus x glaucescens",
    "code": "x00050",
@@ -10598,11 +10598,11 @@
    "location": "Outer Limits Pelagic: Leg 4",
    "locId": "L80184373",
    "county": "San Francisco",
-   "lat": 37.386610701401956,
-   "lng": -122.88917229813173,
+   "lat": 37.38916941678626,
+   "lng": -122.89154117026408,
    "approximate": true,
    "datetime": "2026-11-28 09:46",
-   "observer": "C\u00e9dric Duhalde",
+   "observer": "Kevin McKereghan",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -11294,8 +11294,8 @@
    "reports": 1
   },
   {
-   "id": "S414268751:bkvshe",
-   "checklist": "S414268751",
+   "id": "S414269175:bkvshe",
+   "checklist": "S414269175",
    "species": "Black-vented Shearwater",
    "sci": "Puffinus opisthomelas",
    "code": "bkvshe",
@@ -11303,11 +11303,11 @@
    "location": "Outer Limits Pelagic: Leg 3",
    "locId": "L80184338",
    "county": "San Mateo",
-   "lat": 37.480619548236014,
-   "lng": -122.78471341583312,
+   "lat": 37.47978335387318,
+   "lng": -122.7860465615047,
    "approximate": true,
    "datetime": "2026-11-28 08:48",
-   "observer": "John Tsortos",
+   "observer": "Kevin McKereghan",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -11675,8 +11675,8 @@
    "reports": 1
   },
   {
-   "id": "S414267037:bkvshe",
-   "checklist": "S414267037",
+   "id": "S414269178:bkvshe",
+   "checklist": "S414269178",
    "species": "Black-vented Shearwater",
    "sci": "Puffinus opisthomelas",
    "code": "bkvshe",
@@ -11684,11 +11684,11 @@
    "location": "Outer Limits Pelagic: Leg 2",
    "locId": "L80184327",
    "county": "San Mateo",
-   "lat": 37.61790867860219,
-   "lng": -122.70991533864286,
+   "lat": 37.615158206807216,
+   "lng": -122.71317869914814,
    "approximate": true,
    "datetime": "2026-11-28 07:47",
-   "observer": "Eric Heisey",
+   "observer": "Kevin McKereghan",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -11710,8 +11710,8 @@
    "reports": 13
   },
   {
-   "id": "S414268752:x00050",
-   "checklist": "S414268752",
+   "id": "S414269178:x00050",
+   "checklist": "S414269178",
    "species": "American Herring x Glaucous-winged Gull (hybrid)",
    "sci": "Larus smithsonianus x glaucescens",
    "code": "x00050",
@@ -11719,11 +11719,11 @@
    "location": "Outer Limits Pelagic: Leg 2",
    "locId": "L80184327",
    "county": "San Mateo",
-   "lat": 37.613214529133366,
-   "lng": -122.70958797348031,
+   "lat": 37.615158206807216,
+   "lng": -122.71317869914814,
    "approximate": true,
    "datetime": "2026-11-28 07:47",
-   "observer": "John Tsortos",
+   "observer": "Kevin McKereghan",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -12527,8 +12527,8 @@
    "reports": 1
   },
   {
-   "id": "S414267039:bkvshe",
-   "checklist": "S414267039",
+   "id": "S414269166:bkvshe",
+   "checklist": "S414269166",
    "species": "Black-vented Shearwater",
    "sci": "Puffinus opisthomelas",
    "code": "bkvshe",
@@ -12536,11 +12536,11 @@
    "location": "Outer Limits Pelagic: Leg 1",
    "locId": "L80184274",
    "county": "San Francisco",
-   "lat": 37.75301454389163,
-   "lng": -122.6256852949112,
+   "lat": 37.751792350819656,
+   "lng": -122.62644644138022,
    "approximate": true,
    "datetime": "2026-11-28 06:46",
-   "observer": "Eric Heisey",
+   "observer": "Kevin McKereghan",
    "confirmed": true,
    "alerts": [
     "needs",
