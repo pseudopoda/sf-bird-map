@@ -97,6 +97,14 @@
   .item { display: flex; gap: 10px; align-items: center; min-height: 40px; border-bottom: 1px solid var(--line); font-size: 15px; }
   .item input { width: 20px; height: 20px; margin: 0; accent-color: var(--blue); }
   .item .n { color: var(--muted); margin-left: auto; font-size: 13px; }
+  .fam-h { position: sticky; top: 0; background: #fff; z-index: 1; padding: 10px 0 4px; font-weight: 600; font-size: 14px; border-bottom: 1px solid var(--line); }
+  .fam-h small, .fam small { color: var(--muted); font-weight: 400; }
+  .ord-h { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; margin: 14px 0 2px; }
+  .fam { display: flex; gap: 10px; align-items: center; min-height: 44px; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .fam input { width: 20px; height: 20px; margin: 0; accent-color: var(--blue); flex: none; }
+  .fam span { flex: 1; }
+  .fam .n { flex: none; color: var(--muted); font-size: 13px; }
+  .how { background: #f2f2f7; border-radius: 10px; padding: 10px 12px; font-size: 15px; line-height: 1.5; margin: 10px 0; }
   .star { border: 0; background: none; font-size: 22px; padding: 0 2px; color: #f5b400; min-width: 32px; }
 
   /* ---- map markers ---- */
@@ -145,6 +153,8 @@
     <label class="tog"><input type="checkbox" id="f-nearby" checked><span class="grow">Include nearby counties</span></label>
     <label class="tog"><input type="checkbox" id="f-gone"><span class="grow">Hide &ldquo;probably gone&rdquo;</span></label>
     <div class="links"><button id="open-species">Species&hellip; (<span id="hidden-count">0</span> hidden)</button><a href="archive.html">Archive</a></div>
+    <div class="links"><button id="save-view">&#43; Save this view</button><a href="quiz.html">Bird quiz</a></div>
+    <div class="links" id="exit-view-row" hidden><a href="./" id="exit-view">Leave &ldquo;<span id="view-name"></span>&rdquo; view</a></div>
     <div class="legend" id="legend"></div>
   </div>
 </section>
@@ -157,10 +167,29 @@
     <div class="label">Sort</div>
     <div class="chips" id="sort">
       <button class="chip" data-v="new">Newest</button><button class="chip" data-v="near">Nearest</button>
+      <button class="chip" data-v="tax" id="sort-tax" hidden>By family</button>
       <button class="chip" data-v="staying">Staying first</button><button class="chip" data-v="az">A&ndash;Z</button>
     </div>
   </header>
   <div class="body" id="list"></div>
+</section>
+
+<section class="sheet" id="fam-sheet">
+  <header>
+    <div class="title">Families<button class="close">Done</button></div>
+    <div class="chips"><button class="chip" id="fam-clear">Show all families</button><button class="chip" id="fam-mapped">Only ones on the map</button></div>
+  </header>
+  <div class="body" id="fam-list"></div>
+</section>
+
+<section class="sheet short" id="view-sheet">
+  <header><div class="title">Add to Home Screen<button class="close">Done</button></div></header>
+  <div class="body">
+    <p style="margin:8px 0">&ldquo;<b id="saved-name"></b>&rdquo; is saved in this page&rsquo;s link. To give it its own icon:</p>
+    <div class="how" id="how-safari">Tap <b>Share</b> (the square with an arrow) at the bottom of Safari, then <b>Add to Home Screen</b>.</div>
+    <div class="how" id="how-app" hidden>You&rsquo;re in the home-screen app, which can&rsquo;t add icons itself. Copy the link, paste it into <b>Safari</b>, then tap <b>Share</b> &rsaquo; <b>Add to Home Screen</b>.
+      <div class="links"><button id="copy-view">Copy link</button></div></div>
+  </div>
 </section>
 
 <section class="sheet" id="sp-sheet">
@@ -209,7 +238,7 @@ const layer = L.markerClusterGroup({
     return L.divIcon({ html: `<div style="background:${needs ? 'var(--blue)' : 'var(--red)'}">${n}</div>`, // blue if any bird you still need
       className: 'clu' + (star ? ' st' : '') + (nw ? ' nw' : ''), iconSize: [size, size] });
   } }).addTo(map);
-let sightings = [], byId = {}, allSpecies = [], onMap = new Set(), me = null, meMarker = null, radiusCircle = null;
+let sightings = [], byId = {}, allSpecies = [], onMap = new Set(), me = null, meMarker = null, radiusCircle = null, taxonomy = {};
 
 // ----- saved on this device -----
 const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } },
@@ -225,9 +254,41 @@ function saveSpecies() {
 // ----- filters: every chip combines with the others; remembered on this device -----
 // kinds: none selected = show both; days: 1/3/7; radius in km (0 = anywhere); sort applies to the list.
 const DAYS = [7, 3, 1], RADII = [0, 1, 3, 10];
-const F = Object.assign({ rare: false, needs: false, isNew: false, star: false, days: 7, radius: 0, sort: 'new', nearby: true, gone: false, q: '' },
-  (() => { try { return JSON.parse(store.get('filters') || '{}'); } catch (e) { return {}; } })(), { q: '' });
-const saveF = () => store.set('filters', JSON.stringify(F));
+const DEFAULTS = { rare: false, needs: false, isNew: false, star: false, days: 7, radius: 0, sort: 'new', nearby: true, gone: false, fams: [], q: '' };
+// A saved view lives in the link (#rare=1&r=3&sort=near&name=...), so each one can have its own home-screen icon.
+// Opening a view always starts from what was saved; tweaks made while in it aren't remembered.
+const VIEW = new URLSearchParams(location.hash.slice(1));
+const inView = VIEW.has('name');
+const fromView = () => ({ rare: VIEW.has('rare'), needs: VIEW.has('needs'), isNew: VIEW.has('new'), star: VIEW.has('star'),
+  days: +VIEW.get('d') || 7, radius: +VIEW.get('r') || 0, sort: VIEW.get('sort') || 'new', nearby: VIEW.get('nearby') !== '0',
+  gone: VIEW.has('gone'), fams: VIEW.get('fam') ? VIEW.get('fam').split(',') : [] });
+const F = Object.assign({}, DEFAULTS,
+  inView ? fromView() : (() => { try { return JSON.parse(store.get('filters') || '{}'); } catch (e) { return {}; } })(), { q: '' });
+if (!Array.isArray(F.fams)) F.fams = [];
+const saveF = () => { if (!inView) store.set('filters', JSON.stringify(F)); };
+function viewLink(name) {
+  const v = new URLSearchParams();
+  ['rare', 'needs', 'star', 'gone'].forEach(k => F[k] && v.set(k, 1)); if (F.isNew) v.set('new', 1);
+  if (F.days !== 7) v.set('d', F.days); if (F.radius) v.set('r', F.radius); if (F.sort !== 'new') v.set('sort', F.sort);
+  if (!F.nearby) v.set('nearby', 0); if (F.fams.length) v.set('fam', F.fams.join(','));
+  v.set('name', name);
+  return v.toString();
+}
+function describeView() {
+  const bits = [F.rare && 'Rare', F.needs && 'Needs', F.isNew && 'New', F.star && 'Starred',
+    F.fams.length && (F.fams.length === 1 ? famLabel(F.fams[0]) : F.fams.length + ' families'),
+    F.radius && `within ${F.radius} km`, F.days !== 7 && (F.days === 1 ? 'today' : `${F.days} days`)].filter(Boolean);
+  return bits.length ? bits.join(' \u00b7 ') : 'All birds';
+}
+function applyViewChrome() {   // without the app manifest, iPhone uses this page's own link and title for the icon
+  if (!inView) return;
+  const name = VIEW.get('name');
+  document.querySelector('link[rel=manifest]')?.remove();
+  document.querySelector('meta[name=apple-mobile-web-app-title]').content = name;
+  document.title = name; $('view-name').textContent = name; $('exit-view-row').hidden = false;
+}
+applyViewChrome();
+addEventListener('hashchange', () => location.reload());
 
 // ----- "new since last visit" -----
 // Opening the map again within 2 hours counts as the same visit, so new birds don't vanish on a quick re-open.
@@ -279,6 +340,7 @@ function popup(s) {
     <b>${esc(s.location)}</b>${s.county !== 'San Francisco' ? ` (${esc(s.county)} Co.)` : ''}${s.approximate ? ' <small>(approximate)</small>' : ''}${d ? ` &middot; ${d} away` : ''}<br>
     Last: ${esc(when)} &middot; ${esc(s.observer)}${s.count ? ` &middot; &times;${esc(s.count)}` : ''}<br>
     <small>Reported ${esc(s.dates.map(shortDay).join(', '))} (${s.reports} checklist${s.reports > 1 ? 's' : ''})</small>
+    ${s._fam ? `<br><small><i>${esc(s.sci)}</i> &middot; ${esc(s._fam)} (<i>${esc(s._famSci)}</i>) &middot; ${esc(s._order)}</small>` : ''}
     <div class="acts"><a href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}" target="_blank">Directions</a>
     <a href="https://ebird.org/checklist/${esc(s.checklist)}" target="_blank">Checklist</a>
     <button data-act="star" data-code="${esc(s.code)}">${starred.has(s.code) ? '&#9733; Unstar' : '&#9734; Star'}</button>
@@ -308,6 +370,7 @@ function pass(s) {
   if (!F.nearby && s.county !== 'San Francisco') return false;
   if (s._age > F.days - 1) return false;
   if (F.radius && me && s._km > F.radius) return false;
+  if (F.fams.length && !F.fams.includes(s._famSci)) return false;
   return true;
 }
 const visible = () => sightings.filter(pass);
@@ -329,11 +392,14 @@ function render() {
 
 function renderChips() {
   const nNew = sightings.filter(s => s._new && !hidden.has(s.code)).length;
-  const any = F.rare || F.needs || F.isNew || F.star || F.days !== 7 || F.radius;
+  const any = F.rare || F.needs || F.isNew || F.star || F.days !== 7 || F.radius || F.fams.length;
+  const famChip = Object.keys(taxonomy).length ? `<button class="chip${F.fams.length ? ' on' : ''}" data-f="fams">${
+    !F.fams.length ? 'All families' : F.fams.length === 1 ? esc(famLabel(F.fams[0])) : F.fams.length + ' families'} &#9662;</button>` : '';
   const html = `
     <button class="chip rare${F.rare ? ' on' : ''}" data-f="rare"><span class="sw" style="background:${F.rare ? '#fff' : 'var(--red)'}"></span>Rare</button>
     <button class="chip needs${F.needs ? ' on' : ''}" data-f="needs"><span class="sw" style="background:${F.needs ? '#fff' : 'var(--blue)'}"></span>Needs</button>
     ${nNew ? `<button class="chip new${F.isNew ? ' on' : ''}" data-f="isNew">${nNew} new</button>` : ''}
+    ${famChip}
     <button class="chip${F.radius ? ' on' : ''}" data-f="radius">${F.radius ? 'Within ' + F.radius + ' km' : 'Any distance'}</button>
     <button class="chip${F.days !== 7 ? ' on' : ''}" data-f="days">${F.days === 1 ? 'Today' : 'Last ' + F.days + ' days'}</button>
     <button class="chip${F.star ? ' on' : ''}" data-f="star">&#9733; Starred</button>
@@ -343,7 +409,8 @@ function renderChips() {
 function onChip(e) {
   const b = e.target.closest('[data-f]'); if (!b) return;
   const f = b.dataset.f;
-  if (f === 'clear') Object.assign(F, { rare: false, needs: false, isNew: false, star: false, days: 7, radius: 0 });
+  if (f === 'fams') return openFamilies();
+  if (f === 'clear') Object.assign(F, { rare: false, needs: false, isNew: false, star: false, days: 7, radius: 0, fams: [] });
   else if (f === 'days') F.days = DAYS[(DAYS.indexOf(F.days) + 1) % DAYS.length];
   else if (f === 'radius') {
     F.radius = RADII[(RADII.indexOf(F.radius) + 1) % RADII.length];
@@ -359,12 +426,17 @@ function renderList(vis = visible()) {
   let rows = q ? vis.filter(s => s._text.includes(q)) : vis.slice();
   const sort = F.sort === 'near' && !me ? 'new' : F.sort;
   rows.sort(sort === 'az' ? (a, b) => a.species.localeCompare(b.species)
+    : sort === 'tax' ? (a, b) => (a._to - b._to) || (b._t - a._t)
     : sort === 'near' ? (a, b) => a._km - b._km
     : sort === 'staying' ? (a, b) => (order[a.status] - order[b.status]) || (b._t - a._t)
     : (a, b) => b._t - a._t);
   $('sort').querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c.dataset.v === F.sort));
   $('list-title').textContent = `${rows.length} bird${rows.length === 1 ? '' : 's'}`;
-  $('list').innerHTML = rows.slice(0, listLimit).map(s => `<div class="li" data-id="${esc(s.id)}"><span class="dist">${distText(s)}</span>
+  const famCount = {}; if (sort === 'tax') rows.forEach(s => famCount[s._famSci] = (famCount[s._famSci] || 0) + 1);
+  let lastFam = null;
+  const head = s => { if (sort !== 'tax' || s._famSci === lastFam) return ''; lastFam = s._famSci;
+    return `<div class="fam-h">${esc(s._fam || 'Other')} <small>${esc(s._famSci || '')} &middot; ${famCount[s._famSci]}</small></div>`; };
+  $('list').innerHTML = rows.slice(0, listLimit).map(s => head(s) + `<div class="li" data-id="${esc(s.id)}"><span class="dist">${distText(s)}</span>
     ${starred.has(s.code) ? '&#9733; ' : ''}<b>${esc(s.species)}</b> ${s.confirmed ? '&#10003;' : ''}
     <small>${esc(s.location)} &middot; ${esc(s.county)} &middot; ${esc(whenFmt.format(new Date(s.datetime.replace(' ', 'T'))))}</small>${pill(s)}</div>`).join('')
     + (rows.length > listLimit ? `<button class="more" id="more">Show ${Math.min(80, rows.length - listLimit)} more</button>` : '')
@@ -428,6 +500,49 @@ $('f-nearby').checked = F.nearby; $('f-gone').checked = F.gone;
 $('f-nearby').onchange = e => { F.nearby = e.target.checked; saveF(); render(); map.fitBounds(F.nearby ? BAY : SF); };
 $('f-gone').onchange = e => { F.gone = e.target.checked; saveF(); render(); };
 
+// ----- families: grouped by order, in taxonomic order -----
+const famLabel = sci => { const t = Object.values(taxonomy).find(t => t.familySci === sci); return t ? t.family.split(/,| and /)[0] : sci; };
+let famMappedOnly = true;
+function openFamilies() { openSheet('fam-sheet'); buildFamilies(); }
+function buildFamilies() {
+  const fams = {}, onMapCount = {};
+  sightings.forEach(s => { if (s._famSci && !hidden.has(s.code)) onMapCount[s._famSci] = (onMapCount[s._famSci] || 0) + 1; });
+  Object.values(taxonomy).forEach(t => { if (!t.familySci) return;
+    const f = fams[t.familySci] ||= { sci: t.familySci, name: t.family, order: t.order, to: t.taxonOrder ?? 1e9 };
+    f.to = Math.min(f.to, t.taxonOrder ?? 1e9); });
+  let list = Object.values(fams).sort((a, b) => a.to - b.to);
+  if (famMappedOnly) list = list.filter(f => onMapCount[f.sci] || F.fams.includes(f.sci));
+  $('fam-mapped').classList.toggle('on', famMappedOnly); $('fam-clear').classList.toggle('on', !F.fams.length);
+  let lastOrder = null;
+  $('fam-list').innerHTML = list.map(f => (f.order !== lastOrder ? `<div class="ord-h">${esc(lastOrder = f.order)}</div>` : '')
+    + `<label class="fam"><input type="checkbox" data-fam="${esc(f.sci)}"${F.fams.includes(f.sci) ? ' checked' : ''}>
+       <span>${esc(f.name)} <small><i>${esc(f.sci)}</i></small></span><span class="n">${onMapCount[f.sci] || ''}</span></label>`).join('')
+    || '<p>No families yet. They appear after the next update.</p>';
+}
+$('fam-list').onchange = e => { const sci = e.target.dataset.fam; if (!sci) return;
+  F.fams = e.target.checked ? [...new Set([...F.fams, sci])] : F.fams.filter(x => x !== sci); saveF(); render();
+  $('fam-clear').classList.toggle('on', !F.fams.length); };
+$('fam-clear').onclick = () => { F.fams = []; saveF(); render(); buildFamilies(); };
+$('fam-mapped').onclick = () => { famMappedOnly = !famMappedOnly; buildFamilies(); };
+
+// ----- save the current filters as a view with its own home-screen icon -----
+$('save-view').onclick = () => {
+  const name = (prompt('Name this view (it becomes the icon\u2019s label):', describeView()) || '').trim().slice(0, 30);
+  if (!name) return;
+  history.replaceState(null, '', '#' + viewLink(name));
+  try { sessionStorage.setItem('showHowTo', '1'); } catch (e) {}
+  location.reload(); // reload so the page drops the app manifest and uses this link
+};
+function showHowTo() {
+  let flag = null; try { flag = sessionStorage.getItem('showHowTo'); sessionStorage.removeItem('showHowTo'); } catch (e) {}
+  if (!inView || !flag) return;
+  $('saved-name').textContent = VIEW.get('name');
+  const app = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+  $('how-app').hidden = !app; $('how-safari').hidden = app;
+  openSheet('view-sheet');
+}
+$('copy-view').onclick = () => navigator.clipboard.writeText(location.href).then(() => { $('copy-view').textContent = 'Copied \u2713'; });
+
 // ----- Near me -----
 function locate(fly = true) {
   $('locate').classList.add('busy');
@@ -461,7 +576,9 @@ function applyData(j) {
     s._age = ageOf(s.datetime); s._t = Date.parse(s.datetime.replace(' ', 'T')) || 0;
     s._rare = s.alerts.includes('rare'); s._needs = s.alerts.includes('needs');
     s._new = !!(since && s.added && Date.parse(s.added) > since);
-    s._text = `${s.species} ${s.sci || ''} ${s.location} ${s.county} ${s.observer || ''}`.toLowerCase();
+    const tx = taxonomy[s.code] || {};
+    s._fam = tx.family || ''; s._famSci = tx.familySci || ''; s._order = tx.order || ''; s._to = tx.taxonOrder ?? 1e9;
+    s._text = `${s.species} ${s.sci || ''} ${s.location} ${s.county} ${s.observer || ''} ${s._fam} ${s._famSci} ${s._order}`.toLowerCase();
     s._km = me ? km(me, s) : 0;
     byId[s.id] = s; makeMarker(s);
   });
@@ -474,8 +591,9 @@ function applyData(j) {
   }
   saveSpecies(); render();
 }
-Promise.all([fetch('sightings.json').then(r => r.json()), fetch('species.json').then(r => r.json()).catch(() => [])])
-  .then(([j, species]) => { baseSpecies = species; applyData(j); if (F.radius || F.sort === 'near') locate(false); })
+Promise.all([fetch('sightings.json').then(r => r.json()), fetch('species.json').then(r => r.json()).catch(() => []),
+             fetch('taxonomy.json').then(r => r.json()).catch(() => ({}))])
+  .then(([j, species, tax]) => { baseSpecies = species; taxonomy = tax; $('sort-tax').hidden = !Object.keys(tax).length; applyData(j); showHowTo(); if (F.radius || F.sort === 'near') locate(false); })
   .catch(() => { $('updated').textContent = 'Couldn’t load sightings'; });
 
 // ----- Refresh: asks GitHub to run the update right away -----
