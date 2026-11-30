@@ -1699,5 +1699,89 @@
   "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:commer": {
+  "file": "photos/species_commer.jpg",
+  "page": "https://www.inaturalist.org/taxa/7004",
+  "credit": "(c) brian stahls, some rights reserved (CC BY-NC), uploaded by brian stahls",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:corplo": {
+  "file": "photos/species_corplo.jpg",
+  "page": "https://www.inaturalist.org/taxa/4801",
+  "credit": "(c) Don-Jean Leandri-Breton, all rights reserved, uploaded by Don-Jean Leandri-Breton",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:lessca": {
+  "file": "photos/species_lessca.jpg",
+  "page": "https://www.inaturalist.org/taxa/7054",
+  "credit": "(c) Matt Felperin, some rights reserved (CC BY), uploaded by Matt Felperin",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:norfli": {
+  "file": "photos/species_norfli.jpg",
+  "page": "https://www.inaturalist.org/taxa/18236",
+  "credit": "(c) Kala Murphy King, some rights reserved (CC BY-NC-ND), uploaded by Kala Murphy King",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:amerob": {
+  "file": "photos/species_amerob.jpg",
+  "page": "https://www.inaturalist.org/taxa/12727",
+  "credit": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:daejun": {
+  "file": "photos/species_daejun.jpg",
+  "page": "https://www.inaturalist.org/taxa/10094",
+  "credit": "(c) Craig K. Hunt, some rights reserved (CC BY-NC), uploaded by Craig K. Hunt",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:gocspa": {
+  "file": "photos/species_gocspa.jpg",
+  "page": "https://www.inaturalist.org/taxa/9185",
+  "credit": "(c) Jorge A. P\u00e9rez Torres, some rights reserved (CC BY-NC), uploaded by Jorge A. P\u00e9rez Torres",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:sonspa": {
+  "file": "photos/species_sonspa.jpg",
+  "page": "https://www.inaturalist.org/taxa/9100",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:tribla": {
+  "file": "photos/species_tribla.jpg",
+  "page": "https://www.inaturalist.org/taxa/9743",
+  "credit": "(c) Nancy Christensen, all rights reserved, uploaded by Nancy Christensen",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:comyel": {
+  "file": "photos/species_comyel.jpg",
+  "page": "https://www.inaturalist.org/taxa/9721",
+  "credit": "(c) Dan LaVorgna, all rights reserved, uploaded by Dan LaVorgna",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:yerwar": {
+  "file": "photos/species_yerwar.jpg",
+  "page": "https://www.inaturalist.org/taxa/145245",
+  "credit": "(c) Zane Shantz, some rights reserved (CC BY-NC-ND), uploaded by Zane Shantz",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:chispa": {
+  "file": "photos/species_chispa.jpg",
+  "page": "https://www.inaturalist.org/taxa/9135",
+  "credit": "(c) Weston Barker, some rights reserved (CC BY-NC), uploaded by Weston Barker",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
