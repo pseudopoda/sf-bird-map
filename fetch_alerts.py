@@ -25,6 +25,7 @@ SENDER = os.environ.get("ALERT_SENDER", "ebird-alert@birds.cornell.edu")
 LOOKBACK = os.environ.get("EMAIL_LOOKBACK", "2d")
 DATA_FILE = "docs/sightings.json"
 SPECIES_FILE = "docs/species.json"
+TAXONOMY_FILE = "docs/taxonomy.json"
 PHOTO_INDEX = "docs/photos.json"
 ARCHIVE_DIR = pathlib.Path("docs/archive")
 PHOTO_DIR = pathlib.Path("docs/photos")
@@ -101,14 +102,45 @@ def ebird(path, **params):
     return r.json()
 
 
-def update_species_list():
+def update_species_list(taxonomy):
     codes = ebird(f"product/spplist/{HOME_REGION}")
     tax = ebird("ref/taxonomy/ebird", fmt="json", cat="species", species=",".join(codes))
     tax.sort(key=lambda t: t.get("taxonOrder", 0))
     species = [{"code": t["speciesCode"], "name": t["comName"], "sci": t["sciName"]} for t in tax]
     with open(SPECIES_FILE, "w") as f:
         json.dump(species, f)
+    for t in tax:
+        add_taxon(taxonomy, t)
     print("species list:", len(species))
+
+
+# ---------- Taxonomy: family and order for every species we show (map filters + quiz) ----------
+def load_taxonomy():
+    try:
+        return json.load(open(TAXONOMY_FILE))
+    except (FileNotFoundError, ValueError):
+        return {}
+
+
+def add_taxon(taxonomy, t):
+    taxonomy[t["speciesCode"]] = {
+        "name": t["comName"], "sci": t["sciName"], "family": t.get("familyComName"),
+        "familySci": t.get("familySciName"), "order": t.get("order"), "taxonOrder": t.get("taxonOrder"),
+    }
+
+
+def ensure_taxonomy(taxonomy, codes):
+    """Looks up any species we haven't seen before (e.g. a rarity from a nearby county), 100 at a time."""
+    missing = sorted(c for c in codes if c and c not in taxonomy)
+    for i in range(0, len(missing), 100):
+        try:
+            for t in ebird("ref/taxonomy/ebird", fmt="json", species=",".join(missing[i:i + 100])):
+                add_taxon(taxonomy, t)
+        except Exception as e:
+            print("  taxonomy lookup failed:", e)
+    with open(TAXONOMY_FILE, "w") as f:
+        json.dump(taxonomy, f, separators=(",", ":"), sort_keys=True)
+    print("taxonomy:", len(taxonomy), "species")
 
 
 def load_species_names():
@@ -285,7 +317,8 @@ def get_photo(sub, code, sci, index, observation_only=False):
     if okey in index:
         return index[okey]
     asset = ml_lookup({"subId": sub, "taxonCode": code})
-    time.sleep(0.3)
+    if not ML_BROKEN:
+        time.sleep(0.3)  # be polite to Macaulay; no need to wait once we've stopped asking it
     if asset:
         e = ml_entry(asset, False, f"{sub}_{code}")
         if e:
@@ -375,8 +408,9 @@ def build_groups(recs):
 
 
 def main():
+    taxonomy = load_taxonomy()
     try:
-        update_species_list()
+        update_species_list(taxonomy)
     except Exception as e:
         print("species list update failed:", e)
     store = load_archive()
@@ -462,6 +496,7 @@ def main():
             s["photo"] = get_photo(s["checklist"], s["code"], s["sci"], index, observation_only=True) or s["photo"]
 
     save_archive(store)
+    ensure_taxonomy(taxonomy, {s["code"] for s in store.values()} | set(load_species_names()))
     out = {"generated": NOW, "sightings": build_groups(store)}
     json.dump(out, open(DATA_FILE, "w"), indent=1)
     json.dump(index, open(PHOTO_INDEX, "w"), indent=1)

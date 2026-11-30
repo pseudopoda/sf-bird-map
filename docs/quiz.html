@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bird Quiz</title>
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bird Quiz">
+<meta name="theme-color" content="#ffffff">
+<style>
+  :root { --blue: #1e6fd9; --green: #1a7f37; --red: #d93025; --ink: #1c1c1e; --muted: #6b6b70; --line: #e5e5ea; --bg: #f2f2f7;
+          --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, system-ui, sans-serif; -webkit-tap-highlight-color: transparent; }
+  button { font: inherit; color: inherit; touch-action: manipulation; }
+  main { max-width: 520px; margin: 0 auto; padding: calc(var(--sat) + 10px) 16px calc(var(--sab) + 24px); }
+  header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  header a { color: var(--blue); text-decoration: none; font-size: 16px; }
+  header h1 { font-size: 20px; margin: 0; flex: 1; text-align: center; }
+  .score { font-size: 14px; color: var(--muted); text-align: right; min-width: 70px; }
+  .chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px 8px; padding: 0 16px; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip { flex: none; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 12px; font-size: 14px; }
+  .chip.on { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .card { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .photo { position: relative; height: min(62vw, 300px); background: #e5e5ea; display: flex; align-items: center; justify-content: center; color: var(--muted); }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .credit { position: absolute; right: 6px; bottom: 6px; max-width: 80%; font-size: 10px; color: #fff; background: rgba(0,0,0,.45);
+            padding: 2px 6px; border-radius: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-decoration: none; }
+  .q { padding: 14px 16px 4px; font-size: 17px; font-weight: 600; }
+  .hint { padding: 0 16px; font-size: 13px; color: var(--muted); }
+  .choices { display: grid; gap: 8px; padding: 12px 16px 16px; }
+  .choice { text-align: left; border: 1.5px solid var(--line); background: #fff; border-radius: 12px; padding: 11px 14px; font-size: 16px; min-height: 48px; }
+  .choice small { display: block; color: var(--muted); font-size: 13px; font-style: italic; }
+  .choice.right { border-color: var(--green); background: #e9f6ec; }
+  .choice.wrong { border-color: var(--red); background: #fdecea; }
+  .choice:disabled { opacity: 1; }
+  .reveal { border-top: 1px solid var(--line); padding: 14px 16px 16px; display: none; }
+  .reveal.show { display: block; }
+  .reveal h2 { margin: 0 0 2px; font-size: 20px; }
+  .reveal .sci { font-style: italic; color: var(--muted); margin-bottom: 10px; }
+  .tax { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: 15px; margin-bottom: 10px; }
+  .tax dt { color: var(--muted); }
+  .tax dd { margin: 0; }
+  .kin { font-size: 14px; color: var(--muted); line-height: 1.5; }
+  .kin b { color: var(--ink); font-weight: 600; }
+  .next { width: 100%; margin-top: 14px; border: 0; background: var(--blue); color: #fff; border-radius: 12px; padding: 13px; font-size: 17px; font-weight: 600; }
+  .verdict { font-weight: 700; margin-bottom: 8px; }
+  .verdict.ok { color: var(--green); } .verdict.no { color: var(--red); }
+  details { background: #fff; border-radius: 16px; margin-top: 14px; padding: 12px 16px; }
+  summary { font-weight: 600; cursor: pointer; }
+  .stat { display: grid; grid-template-columns: 1fr 90px 42px; gap: 8px; align-items: center; font-size: 14px; margin: 6px 0; }
+  .bar { height: 8px; background: #e5e5ea; border-radius: 4px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--green); }
+  .totals { display: flex; gap: 8px; margin: 10px 0 12px; }
+  .totals div { flex: 1; background: var(--bg); border-radius: 10px; padding: 8px; text-align: center; font-size: 12px; color: var(--muted); }
+  .totals b { display: block; font-size: 20px; color: var(--ink); }
+  .empty { padding: 40px 16px; text-align: center; color: var(--muted); }
+  .reset { border: 0; background: none; color: var(--red); padding: 8px 0; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <header><a href="./">&lsaquo; Map</a><h1>Bird quiz</h1><div class="score" id="score"></div></header>
+  <div class="chips" id="modes">
+    <button class="chip" data-m="family">Family</button><button class="chip" data-m="order">Order</button>
+    <button class="chip" data-m="genus">Genus</button><button class="chip" data-m="species">Species</button>
+    <button class="chip" data-m="mix">Mix</button>
+  </div>
+  <div class="chips" id="pools">
+    <button class="chip" data-p="sf">All SF birds</button><button class="chip" data-p="map">On the map this week</button>
+  </div>
+  <div class="card" id="card"><div class="empty">Loading birds&hellip;</div></div>
+  <details id="progress"><summary>Your progress</summary><div id="stats"></div></details>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
+                set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+// What each bird order is, in plain words (eBird only gives the scientific name).
+const ORDERS = { Anseriformes: 'Ducks, geese & swans', Galliformes: 'Quail, turkeys & grouse', Phoenicopteriformes: 'Flamingos',
+  Podicipediformes: 'Grebes', Columbiformes: 'Pigeons & doves', Cuculiformes: 'Cuckoos & roadrunners', Caprimulgiformes: 'Nightjars & nighthawks',
+  Apodiformes: 'Swifts & hummingbirds', Gruiformes: 'Rails, coots & cranes', Charadriiformes: 'Shorebirds, gulls, terns & auks',
+  Phaethontiformes: 'Tropicbirds', Gaviiformes: 'Loons', Procellariiformes: 'Albatrosses, shearwaters & petrels', Ciconiiformes: 'Storks',
+  Suliformes: 'Cormorants, boobies & frigatebirds', Pelecaniformes: 'Pelicans, herons & ibises', Cathartiformes: 'New World vultures',
+  Accipitriformes: 'Hawks, eagles, kites & Osprey', Strigiformes: 'Owls', Trogoniformes: 'Trogons', Coraciiformes: 'Kingfishers',
+  Piciformes: 'Woodpeckers', Falconiformes: 'Falcons & caracaras', Psittaciformes: 'Parrots', Passeriformes: 'Perching birds (songbirds)' };
+const genus = sci => (sci || '').split(' ')[0];
+
+let tax = {}, mapCodes = new Set(), sfCodes = new Set(), pool = [], q = null, nextQ = null, recent = [];
+const S = store.get('quizSettings', { mode: 'family', pool: 'sf' });
+const stats = store.get('quizStats', { n: 0, right: 0, streak: 0, best: 0, fam: {}, weight: {} });
+const photos = store.get('quizPhotos', {}); // scientific name -> photo (or null if none found)
+
+// ----- photos from iNaturalist, fetched on demand and remembered -----
+async function photoFor(sp) {
+  if (sp.sci in photos) return photos[sp.sci];
+  let p = null;
+  try {
+    const r = await fetch(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(sp.sci)}&rank=species&per_page=5`).then(r => r.json());
+    const t = (r.results || []).find(t => t.name.toLowerCase() === sp.sci.toLowerCase() && t.default_photo) ||
+              (r.results || []).find(t => t.default_photo && (t.preferred_common_name || '').toLowerCase() === sp.name.toLowerCase());
+    if (t) p = { url: t.default_photo.medium_url, credit: t.default_photo.attribution, page: `https://www.inaturalist.org/taxa/${t.id}` };
+  } catch (e) { return undefined; } // offline: don't remember the miss
+  photos[sp.sci] = p; store.set('quizPhotos', photos);
+  return p;
+}
+
+// ----- which bird next: ones you got wrong come back more often -----
+function choose() {
+  const w = sp => (stats.weight[sp.code] || 1) * (recent.includes(sp.code) ? 0 : 1);
+  const total = pool.reduce((t, sp) => t + w(sp), 0);
+  let r = Math.random() * total;
+  for (const sp of pool) if ((r -= w(sp)) <= 0) return sp;
+  return pick(pool);
+}
+function distractors(answer, key, sameFirst, n = 3) {
+  // Prefer close relatives (same order for families, same family for species) so the choice teaches something.
+  const seen = new Set([key(answer)]), out = [];
+  const add = list => { for (const sp of shuffle(list.slice())) { if (out.length >= n) break; const k = key(sp); if (k && !seen.has(k)) { seen.add(k); out.push(sp); } } };
+  sameFirst.forEach(add); add(Object.values(tax));
+  return out;
+}
+async function build() {
+  for (let tries = 0; tries < 12 && pool.length; tries++) {
+    const sp = choose(), photo = await photoFor(sp);
+    if (photo === undefined) return { offline: true };
+    if (!photo) { recent.push(sp.code); continue; }
+    const mode = S.mode === 'mix' ? pick(['family', 'order', 'genus', 'species']) : S.mode;
+    const all = Object.values(tax), sameOrder = all.filter(t => t.order === sp.order), sameFam = all.filter(t => t.familySci === sp.familySci);
+    const inPool = list => list.filter(t => pool.includes(t));
+    let opts, text, hint = '';
+    if (mode === 'family') {
+      opts = [sp, ...distractors(sp, t => t.familySci, [inPool(sameOrder), sameOrder, inPool(all)])]
+        .map(t => ({ key: t.familySci, label: t.family, sub: t.familySci }));
+      text = 'Which family is this bird in?';
+    } else if (mode === 'order') {
+      opts = [sp, ...distractors(sp, t => t.order, [inPool(all)])].map(t => ({ key: t.order, label: ORDERS[t.order] || t.order, sub: t.order }));
+      text = 'Which order is this bird in?';
+    } else if (mode === 'genus') {
+      opts = [sp, ...distractors(sp, t => genus(t.sci), [sameFam, sameOrder])].map(t => ({ key: genus(t.sci), label: genus(t.sci), sub: '' }));
+      text = 'Which genus is this bird in?'; hint = `It’s in the ${sp.family} family.`;
+    } else {
+      opts = [sp, ...distractors(sp, t => t.code, [inPool(sameFam), sameFam, inPool(sameOrder)])].map(t => ({ key: t.code, label: t.name, sub: '' }));
+      text = 'Which species is this?'; hint = `It’s in ${sp.familySci} (${sp.family}).`;
+    }
+    if (opts.length < 2) { recent.push(sp.code); continue; }
+    recent = [...recent, sp.code].slice(-Math.min(8, Math.floor(pool.length / 2)));
+    return { sp, photo, mode, text, hint, answer: opts[0].key, opts: shuffle(opts) };
+  }
+  return null;
+}
+
+// ----- screen -----
+function score() { $('score').textContent = stats.n ? `${stats.streak ? '\u{1F525}' + stats.streak + ' · ' : ''}${Math.round(100 * stats.right / stats.n)}%` : ''; }
+async function show() {
+  q = nextQ ? await nextQ : await build(); nextQ = null;
+  if (!q || q.offline) {
+    $('card').innerHTML = `<div class="empty">${q && q.offline ? 'Couldn’t reach iNaturalist for photos. Check your connection and try again.'
+      : !Object.keys(tax).length ? 'The quiz needs bird family data, which appears after the map’s next update.' : 'No birds to quiz in this set yet.'}</div>`;
+    return;
+  }
+  const { sp, photo } = q;
+  $('card').innerHTML = `<div class="photo"><img src="${esc(photo.url)}" alt="Mystery bird"><a class="credit" href="${esc(photo.page)}" target="_blank">${esc(photo.credit)}</a></div>
+    <div class="q">${esc(q.text)}</div>${q.hint ? `<div class="hint">${esc(q.hint)}</div>` : ''}
+    <div class="choices">${q.opts.map(o => `<button class="choice" data-k="${esc(o.key)}">${esc(o.label)}${o.sub && o.sub !== o.label ? `<small>${esc(o.sub)}</small>` : ''}</button>`).join('')}</div>
+    <div class="reveal" id="reveal"></div>`;
+  $('card').querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (b) answer(b); };
+  nextQ = build(); // get the next photo ready while you think
+}
+function answer(btn) {
+  const ok = btn.dataset.k === q.answer, sp = q.sp;
+  $('card').querySelectorAll('.choice').forEach(b => { b.disabled = true; if (b.dataset.k === q.answer) b.classList.add('right'); });
+  if (!ok) btn.classList.add('wrong');
+  stats.n++; if (ok) { stats.right++; stats.streak++; stats.best = Math.max(stats.best, stats.streak); } else stats.streak = 0;
+  const f = stats.fam[sp.familySci] ||= { name: sp.family, n: 0, right: 0 }; f.n++; if (ok) f.right++;
+  stats.weight[sp.code] = ok ? Math.max(1, (stats.weight[sp.code] || 1) / 2) : Math.min(20, (stats.weight[sp.code] || 1) * 3);
+  store.set('quizStats', stats); score(); renderStats();
+  const kin = Object.values(tax).filter(t => t.familySci === sp.familySci && t.code !== sp.code && sfCodes.has(t.code));
+  const kinShown = shuffle(kin).slice(0, 6).map(t => esc(t.name));
+  const r = $('reveal'); r.classList.add('show');
+  r.innerHTML = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? 'Correct!' : 'Not quite.'}</div>
+    <h2>${esc(sp.name)}</h2><div class="sci">${esc(sp.sci)}</div>
+    <dl class="tax"><dt>Order</dt><dd>${esc(sp.order)}${ORDERS[sp.order] ? ` <span style="color:var(--muted)">(${esc(ORDERS[sp.order].toLowerCase())})</span>` : ''}</dd>
+      <dt>Family</dt><dd>${esc(sp.familySci)} <span style="color:var(--muted)">(${esc(sp.family)})</span></dd>
+      <dt>Genus</dt><dd><i>${esc(genus(sp.sci))}</i></dd></dl>
+    ${kin.length ? `<div class="kin">Other ${esc(sp.familySci)} in SF: <b>${kinShown.join('</b>, <b>')}</b>${kin.length > 6 ? ` and ${kin.length - 6} more` : ''}.</div>`
+      : `<div class="kin">The only member of ${esc(sp.familySci)} recorded in SF.</div>`}
+    <button class="next" id="next">Next bird</button>`;
+  $('next').onclick = show; r.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+function renderStats() {
+  const fams = Object.values(stats.fam).filter(f => f.n).sort((a, b) => a.right / a.n - b.right / b.n || b.n - a.n);
+  $('stats').innerHTML = `<div class="totals"><div><b>${stats.n}</b>answered</div><div><b>${stats.n ? Math.round(100 * stats.right / stats.n) : 0}%</b>right</div>
+    <div><b>${stats.best}</b>best streak</div></div>
+    ${fams.length ? '<div style="font-size:13px;color:var(--muted);margin-bottom:4px">Families, hardest first</div>' : ''}
+    ${fams.slice(0, 12).map(f => `<div class="stat"><span>${esc(f.name)}</span><span class="bar"><i style="width:${100 * f.right / f.n}%"></i></span><span>${f.right}/${f.n}</span></div>`).join('')}
+    <button class="reset" id="reset">Reset progress</button>`;
+  $('reset').onclick = () => { if (!confirm('Reset all quiz progress?')) return;
+    Object.assign(stats, { n: 0, right: 0, streak: 0, best: 0, fam: {}, weight: {} }); store.set('quizStats', stats); score(); renderStats(); };
+}
+function setPool() {
+  const codes = S.pool === 'map' ? mapCodes : sfCodes;
+  pool = Object.values(tax).filter(t => codes.has(t.code) && t.familySci && t.sci && t.sci.includes(' ') && !/[\/×]|sp\.$/.test(t.sci + ' ' + t.name));
+  recent = []; nextQ = null;
+}
+function chips() {
+  $('modes').querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c.dataset.m === S.mode));
+  $('pools').querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c.dataset.p === S.pool));
+}
+$('modes').onclick = e => { const m = e.target.dataset.m; if (!m) return; S.mode = m; store.set('quizSettings', S); chips(); nextQ = null; show(); };
+$('pools').onclick = e => { const p = e.target.dataset.p; if (!p) return; S.pool = p; store.set('quizSettings', S); chips(); setPool(); show(); };
+
+Promise.all([fetch('taxonomy.json').then(r => r.json()).catch(() => ({})), fetch('species.json').then(r => r.json()).catch(() => []),
+             fetch('sightings.json').then(r => r.json()).catch(() => ({ sightings: [] }))])
+  .then(([t, species, j]) => {
+    tax = {}; Object.entries(t).forEach(([code, v]) => tax[code] = { code, ...v });
+    sfCodes = new Set(species.map(s => s.code)); mapCodes = new Set(j.sightings.map(s => s.code));
+    if (!sfCodes.size) sfCodes = new Set(Object.keys(tax));
+    chips(); setPool(); score(); renderStats(); show();
+  });
+</script>
+</body>
+</html>
