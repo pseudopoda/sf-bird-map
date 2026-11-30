@@ -1,7 +1,9 @@
 name: Update bird map
 on:
   schedule:
-    - cron: "0 16 * * *"   # every day ~8-9am San Francisco time
+    # Every 3 hours, 6am-9pm San Francisco time in winter (7am-10pm in summer). Minute 17, not 0:
+    # GitHub queues the many jobs scheduled on the hour, which had been delaying runs by up to 7 hours.
+    - cron: "17 2,5,14,17,20,23 * * *"
   workflow_dispatch:        # lets you run it manually with a button
 permissions:
   contents: write
