@@ -1783,5 +1783,12 @@
   "credit": "(c) Weston Barker, some rights reserved (CC BY-NC), uploaded by Weston Barker",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:sonspa8": {
+  "file": "photos/species_sonspa8.jpg",
+  "page": "https://www.inaturalist.org/taxa/9100",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
