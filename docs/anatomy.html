@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Parts of a Bird</title>
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#ffffff">
+<style>
+  :root { --blue: #1e6fd9; --green: #1a7f37; --red: #d93025; --ink: #1c1c1e; --muted: #6b6b70; --line: #e5e5ea; --bg: #f2f2f7;
+          --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, system-ui, sans-serif; -webkit-tap-highlight-color: transparent; }
+  button { font: inherit; color: inherit; touch-action: manipulation; }
+  main { max-width: 560px; margin: 0 auto; padding: calc(var(--sat) + 10px) 16px calc(var(--sab) + 24px); }
+  header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  header a { color: var(--blue); text-decoration: none; font-size: 16px; min-width: 60px; }
+  header h1 { font-size: 20px; margin: 0; flex: 1; text-align: center; }
+  .score { font-size: 14px; color: var(--muted); text-align: right; min-width: 60px; }
+  .seg { display: flex; background: #e3e3e8; border-radius: 10px; padding: 2px; margin-bottom: 10px; }
+  .seg button { flex: 1; border: 0; background: none; border-radius: 8px; padding: 8px 0; font-size: 15px; }
+  .seg button.on { background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.15); font-weight: 600; }
+  .card { background: #fff; border-radius: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.08); overflow: hidden; }
+  .prompt { padding: 12px 16px 0; font-size: 17px; font-weight: 600; min-height: 24px; }
+  svg { display: block; width: 100%; height: auto; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+  /* Every part is its own shape. Colors are a natural-ish songbird so the parts read as a real bird. */
+  .part { cursor: pointer; stroke: #fff; stroke-width: 1.5; stroke-linejoin: round; transition: fill .15s; }
+  .hit { fill: none; stroke: transparent; stroke-width: 16; cursor: pointer; pointer-events: stroke; stroke-linecap: round; }
+  .part.sel, .group.sel .part { fill: #ffd60a !important; }
+  .part.ok, .group.ok .part { fill: #34c759 !important; }
+  .part.bad, .group.bad .part { fill: #ff6b6b !important; }
+  .part.legpart { fill: none !important; stroke: #8a6f4d; stroke-width: 4; stroke-linecap: round; }
+  .group.sel .legpart { stroke: #e0b800; } .group.ok .legpart { stroke: #34c759; } .group.bad .legpart { stroke: #ff6b6b; }
+  .info { padding: 12px 16px 16px; min-height: 120px; }
+  .info h2 { margin: 0 0 2px; font-size: 20px; }
+  .info .aka { color: var(--muted); font-size: 14px; margin-bottom: 8px; }
+  .info p { margin: 0 0 8px; font-size: 15px; line-height: 1.45; }
+  .info .eg { font-size: 14px; color: var(--muted); }
+  .muted { color: var(--muted); font-size: 15px; }
+  .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .choice { border: 1.5px solid var(--line); background: #fff; border-radius: 12px; padding: 11px 8px; font-size: 15px; min-height: 48px; }
+  .choice.right { border-color: var(--green); background: #e9f6ec; }
+  .choice.wrong { border-color: var(--red); background: #fdecea; }
+  .next { width: 100%; margin-top: 12px; border: 0; background: var(--blue); color: #fff; border-radius: 12px; padding: 12px; font-size: 16px; font-weight: 600; }
+  .verdict { font-weight: 700; margin-bottom: 6px; } .verdict.ok { color: var(--green); } .verdict.no { color: var(--red); }
+  .list { margin-top: 14px; background: #fff; border-radius: 16px; padding: 6px 16px; }
+  .list button { display: block; width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--line); background: none; padding: 10px 0; font-size: 15px; }
+  .list button:last-child { border-bottom: 0; }
+  .list small { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header><a href="quiz.html">&lsaquo; Quiz</a><h1>Parts of a bird</h1><div class="score" id="score"></div></header>
+  <div class="seg" id="modes"><button data-m="learn" class="on">Learn</button><button data-m="find">Find it</button><button data-m="name">Name it</button></div>
+  <div class="card">
+    <div class="prompt" id="prompt">Tap any part of the bird.</div>
+    <!-- A stylized songbird facing left. Each region is a separate shape with data-part. -->
+    <svg viewBox="0 0 420 300" id="bird" aria-label="Diagram of a songbird">
+      <path fill="#b9a47e" d="M110,130 Q200,96 300,148 L330,186 L300,190 Q240,224 180,214 Q120,206 108,160 Z" pointer-events="none"/>
+      <!-- legs first so the body sits on top of them -->
+      <g class="group" data-part="legs">
+        <path class="part legpart" d="M196,206 L190,252 M190,252 L174,258 M190,252 L198,260 M190,252 L186,262 M214,206 L214,252 M214,252 L200,258 M214,252 L224,260 M214,252 L212,262"/>
+        <path class="hit" d="M196,206 L190,252 L174,258 M214,206 L214,252 L224,260"/>
+      </g>
+      <!-- tail and rump -->
+      <path class="part" data-part="tail" fill="#5b4a3a" d="M296,150 L392,176 L388,194 L300,184 Z"/>
+      <path class="part" data-part="undertail" fill="#efe6d4" d="M262,186 L304,178 L312,196 L272,204 Z"/>
+      <path class="part" data-part="rump" fill="#8a7a5a" d="M272,132 L302,148 L300,170 L276,160 Z"/>
+      <!-- underparts -->
+      <path class="part" data-part="breast" fill="#e9dcc0" d="M104,138 Q118,128 146,136 L162,180 Q150,198 130,200 Q108,180 104,138 Z"/>
+      <path class="part" data-part="belly" fill="#f6f0e2" d="M130,200 Q150,198 162,180 L214,196 Q240,204 262,188 L272,204 Q240,222 196,216 Q156,214 130,200 Z"/>
+      <path class="part" data-part="flanks" fill="#dcc9a3" d="M162,180 L146,136 Q160,132 172,150 L262,176 L262,188 Q240,204 214,196 Z"/>
+      <!-- upperparts -->
+      <path class="part" data-part="back" fill="#7d6b4f" d="M146,126 L160,120 Q220,104 272,132 L276,160 L172,150 Q160,132 146,136 Z"/>
+      <!-- the folded wing: coverts (with two wing bars), tertials, primaries -->
+      <path class="part" data-part="coverts" fill="#6b5a42" d="M170,138 Q212,114 256,138 L250,166 Q214,156 178,162 Z"/>
+      <g class="group" data-part="wingbars">
+        <path class="part" fill="#f7f3ea" d="M184,147 Q216,138 250,151 L250,156 Q216,144 184,152 Z"/>
+        <path class="part" fill="#f7f3ea" d="M182,157 Q214,150 250,161 L250,166 Q214,156 182,162 Z"/>
+        <path class="hit" style="stroke-width:9" d="M186,150 Q216,141 248,153 M184,160 Q214,152 248,163"/>
+      </g>
+      <path class="part" data-part="tertials" fill="#4f4030" d="M180,162 Q214,158 250,166 L262,180 Q222,180 188,174 Z"/>
+      <path class="part" data-part="primaries" fill="#3a2f24" d="M250,164 L330,184 L318,194 L262,180 Z"/>
+      <!-- head -->
+      <circle fill="#9c8a6a" stroke="#fff" stroke-width="1.5" cx="120" cy="100" r="44"/>
+      <path class="part" data-part="nape" fill="#7a6a52" d="M150,74 Q168,94 162,124 L148,128 Q156,104 144,84 Z"/>
+      <ellipse class="part" data-part="ear" fill="#8b785a" cx="126" cy="110" rx="19" ry="13"/>
+      <path class="part" data-part="crown" fill="#5f4f3a" d="M78,84 Q90,52 122,54 Q148,56 156,78 Q132,66 112,68 Q92,70 78,84 Z"/>
+      <path class="part" data-part="supercilium" fill="#f3ead6" d="M80,86 Q98,70 128,72 Q148,74 156,80 L154,88 Q140,80 124,80 Q100,80 84,92 Z"/>
+      <path class="part" data-part="lores" fill="#d9ccb0" d="M76,92 L94,88 L96,100 L76,102 Z"/>
+      <path class="part" data-part="eyeline" fill="#3a2f24" d="M110,92 Q130,88 152,96 L150,102 Q130,96 112,100 Z"/>
+      <path class="part" data-part="malar" fill="#4a3c2c" d="M78,108 Q94,114 112,124 L108,130 Q90,122 76,114 Z"/>
+      <path class="part" data-part="throat" fill="#fbf7ee" d="M76,114 Q90,122 108,130 L104,138 Q90,136 82,126 Z"/>
+      <g class="group" data-part="eyering">
+        <circle class="part" fill="#f7f3ea" cx="102" cy="94" r="9"/>
+        <circle cx="102" cy="94" r="5.5" fill="#111" pointer-events="none"/>
+        <circle cx="100.5" cy="92.5" r="1.5" fill="#fff" pointer-events="none"/>
+      </g>
+      <!-- bill: upper and lower mandible -->
+      <g class="group" data-part="bill">
+        <path class="part" fill="#6d5c48" d="M78,92 L40,101 L78,103 Z"/>
+        <path class="part" fill="#a8937a" d="M78,103 L40,102 L76,110 Z"/>
+        <path class="hit" d="M76,100 L44,101"/>
+      </g>
+    </svg>
+    <div class="info" id="info"><p class="muted">Field guides describe birds part by part: &ldquo;white eyebrow, two wing bars, streaked flanks&rdquo;. Learn the names here and those descriptions click.</p></div>
+  </div>
+  <div class="list" id="list"></div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+// What each part is and why it matters for ID, with SF birds that show it off.
+const PARTS = {
+  bill: { name: 'Bill', aka: 'Upper and lower mandible', what: 'Its shape tells you what a bird eats and often its family: cone-shaped for seeds (sparrows, finches), thin and pointed for insects (warblers), hooked for meat (hawks, shrikes), long for probing (sandpipers).', eg: 'Compare a Song Sparrow’s cone with a Townsend’s Warbler’s needle.' },
+  crown: { name: 'Crown', aka: 'Top of the head', what: 'Look for stripes, a colored patch or a cap here.', eg: 'White-crowned Sparrow (black-and-white stripes), Ruby-crowned Kinglet (hidden red patch), Wilson’s Warbler (black cap).' },
+  supercilium: { name: 'Supercilium', aka: 'Eyebrow stripe', what: 'The stripe above the eye. Whether it’s there, its color and how far back it runs separate many sparrows, wrens and warblers.', eg: 'Bewick’s Wren has a bold white one; House Wren’s is faint.' },
+  eyering: { name: 'Eye-ring', aka: 'Ring of feathers around the eye', what: 'Complete, broken, or joined to a pale line in front of the eye (“spectacles”). A key clue for flycatchers, vireos and thrushes.', eg: 'Hutton’s Vireo has a broken eye-ring; Western Flycatcher’s is teardrop-shaped.' },
+  lores: { name: 'Lores', aka: 'Between the eye and the bill', what: 'The small patch from the base of the bill to the eye. Pale or dark lores help with sparrows, vireos and terns.', eg: 'White-crowned Sparrows vary: dark-lored mountain birds vs pale-lored coastal ones.' },
+  eyeline: { name: 'Eye-line', aka: 'Eye stripe, postocular stripe', what: 'A dark line through and behind the eye. With the eyebrow above it, it makes up most of a bird’s “face pattern”.', eg: 'Orange-crowned Warbler shows a thin dark eye-line; Townsend’s has a whole dark cheek patch.' },
+  ear: { name: 'Ear coverts', aka: 'Auriculars, cheek', what: 'Feathers covering the ear, behind and below the eye. A dark or outlined cheek is a strong field mark.', eg: 'Townsend’s Warbler (dark cheek on a yellow face), Lincoln’s Sparrow (gray face).' },
+  malar: { name: 'Malar stripe', aka: 'Moustache, whisker', what: 'A stripe running back from the base of the lower bill, along the side of the throat.', eg: 'Falcons (Peregrine’s “helmet”, Kestrel’s two face stripes) and many sparrows.' },
+  throat: { name: 'Throat', aka: 'Chin and throat', what: 'Below the bill. Colors here are often bright in breeding males.', eg: 'Male hummingbirds flash an iridescent throat patch (gorget): rose on Anna’s, orange on Allen’s.' },
+  nape: { name: 'Nape', aka: 'Back of the neck', what: 'Between the crown and the back.', eg: 'Winter Common Terns have a black nape; Red-naped Sapsucker has a red one.' },
+  back: { name: 'Back', aka: 'Mantle', what: 'Upper body between the wings. Its shade is one of the main ways to tell gulls apart.', eg: 'Western Gull is dark gray above; Glaucous-winged is pale. Nuttall’s Woodpecker has a barred back.' },
+  rump: { name: 'Rump', aka: 'Lower back, just above the tail', what: 'Often hidden on a perched bird but flashes in flight.', eg: 'Yellow-rumped Warbler (yellow), Cliff Swallow (pale buff), Northern Flicker (white).' },
+  tail: { name: 'Tail', aka: 'Rectrices (tail feathers)', what: 'Check its length, shape (forked, square, rounded, wedge) and any white edges or corners.', eg: 'Barn Swallow’s deep fork; Cooper’s Hawk’s rounded tip; juncos’ white outer feathers.' },
+  undertail: { name: 'Undertail coverts', aka: 'Vent area', what: 'Feathers under the base of the tail, easy to see from below.', eg: 'Female American Goldfinch has white undertail coverts; Lesser Goldfinch’s are yellowish.' },
+  breast: { name: 'Breast', aka: 'Chest', what: 'Look for streaks, spots, a band or a central spot.', eg: 'Song Sparrow’s streaks gather into a central spot; Lincoln’s has fine streaks on a buffy band.' },
+  belly: { name: 'Belly', aka: 'Lower underparts', what: 'Usually paler than the breast; whether streaks continue onto it matters.', eg: 'Red-tailed Hawk often shows a dark band across a pale belly.' },
+  flanks: { name: 'Flanks', aka: 'Sides', what: 'The sides of the body below the wing.', eg: 'House Finch has crisp brown flank streaks; Purple Finch doesn’t. Towhees have rufous flanks.' },
+  coverts: { name: 'Wing coverts', aka: 'Covering feathers of the wing', what: 'Rows of smaller feathers overlapping the base of the flight feathers. Their pale tips form the wing bars.', eg: 'Red-winged Blackbird’s red “shoulder” is its lesser coverts.' },
+  wingbars: { name: 'Wing bars', aka: 'Pale bars across the folded wing', what: 'Made by pale tips of the coverts. Count them: none, one or two is a key clue for warblers, vireos and flycatchers.', eg: 'Ruby-crowned Kinglet: one bold bar with a dark band behind it. Townsend’s Warbler: two.' },
+  tertials: { name: 'Tertials', aka: 'Innermost flight feathers', what: 'They lie over the folded wing near the back. Their pale edges matter for sparrows and shorebirds.', eg: 'Fresh juvenile shorebirds show neat pale-fringed tertials.' },
+  primaries: { name: 'Primaries', aka: 'Outer flight feathers, the wingtip', what: 'How far they stick out past the tertials (“primary projection”) helps with flycatchers; the color and pattern of the wingtip is key for gulls.', eg: 'Western Flycatcher has short primaries; Western Wood-Pewee’s are long.' },
+  legs: { name: 'Legs', aka: 'Tarsus and toes', what: 'Leg color is a top clue for gulls, shorebirds and egrets.', eg: 'Least Sandpiper (yellowish) vs Western (black); Snowy Egret’s yellow feet.' },
+};
+const ids = Object.keys(PARTS), svg = $('bird');
+const best = (() => { try { return JSON.parse(localStorage.getItem('anatomyBest')) || {}; } catch (e) { return {}; } })();
+let mode = 'learn', target = null, answered = false, got = 0, tries = 0, order = [];
+
+const elsOf = id => svg.querySelectorAll(`[data-part="${id}"]`);
+function mark(id, cls) { svg.querySelectorAll('.sel,.ok,.bad').forEach(e => e.classList.remove('sel', 'ok', 'bad')); if (id) elsOf(id).forEach(e => e.classList.add(cls)); }
+function card(id) {
+  const p = PARTS[id];
+  return `<h2>${esc(p.name)}</h2><div class="aka">${esc(p.aka)}</div><p>${esc(p.what)}</p><p class="eg">${esc(p.eg)}</p>`;
+}
+function scoreText() { $('score').textContent = mode === 'learn' ? '' : `${got}/${tries}`; }
+function nextTarget() {
+  if (!order.length) order = shuffle(ids.slice());
+  target = order.pop(); answered = false;
+}
+function ask() {
+  nextTarget(); mark(null); scoreText();
+  if (mode === 'find') {
+    $('prompt').innerHTML = `Tap the <b>${esc(PARTS[target].name.toLowerCase())}</b>`;
+    $('info').innerHTML = `<p class="muted">${esc(PARTS[target].aka)}</p>`;
+  } else {
+    mark(target, 'sel');
+    $('prompt').textContent = 'What is the highlighted part called?';
+    const opts = shuffle([target, ...shuffle(ids.filter(i => i !== target)).slice(0, 3)]);
+    $('info').innerHTML = `<div class="choices">${opts.map(i => `<button class="choice" data-k="${i}">${esc(PARTS[i].name)}</button>`).join('')}</div>`;
+    $('info').querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (b) result(b.dataset.k, b); };
+  }
+}
+function result(picked, btn) {
+  if (answered) return; answered = true;
+  const ok = picked === target; tries++; if (ok) got++;
+  if (mode === 'find') { mark(target, 'ok'); if (!ok) elsOf(picked).forEach(e => e.classList.add('bad')); }
+  else { $('info').querySelectorAll('.choice').forEach(b => { b.disabled = true; if (b.dataset.k === target) b.classList.add('right'); }); if (!ok) btn.classList.add('wrong'); }
+  if (tries && (!best[mode] || got / tries > best[mode]) && tries >= 10) { best[mode] = got / tries; try { localStorage.setItem('anatomyBest', JSON.stringify(best)); } catch (e) {} }
+  scoreText();
+  const verdict = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? 'Correct!' : mode === 'find' ? `That’s the ${esc(PARTS[picked].name.toLowerCase())}.` : 'Not quite.'}</div>`;
+  const keep = mode === 'name' ? $('info').querySelector('.choices').outerHTML : '';
+  $('info').innerHTML = keep + verdict + card(target) + '<button class="next" id="next">Next part</button>';
+  $('next').onclick = ask;
+}
+svg.addEventListener('click', e => {
+  const el = e.target.closest('[data-part]'); if (!el) return;
+  const id = el.dataset.part;
+  if (mode === 'learn') { mark(id, 'sel'); $('prompt').textContent = 'Tap another part, or pick one below.'; $('info').innerHTML = card(id); }
+  else if (mode === 'find') result(id);
+});
+$('modes').onclick = e => {
+  const m = e.target.dataset.m; if (!m) return; mode = m; got = tries = 0; order = [];
+  $('modes').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.m === m));
+  $('list').hidden = m !== 'learn';
+  if (m === 'learn') { mark(null); $('prompt').textContent = 'Tap any part of the bird.'; $('info').innerHTML = '<p class="muted">Or pick a part from the list below.</p>'; scoreText(); }
+  else ask();
+};
+$('list').innerHTML = ids.map(i => `<button data-k="${i}">${esc(PARTS[i].name)} <small>&middot; ${esc(PARTS[i].aka)}</small></button>`).join('');
+$('list').onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return; mark(b.dataset.k, 'sel'); $('info').innerHTML = card(b.dataset.k); scrollTo({ top: 0, behavior: 'smooth' }); };
+// Opening anatomy.html#wingbars (e.g. from a quiz tip) shows that part straight away.
+const start = location.hash.slice(1); if (PARTS[start]) { mark(start, 'sel'); $('info').innerHTML = card(start); }
+</script>
+</body>
+</html>
