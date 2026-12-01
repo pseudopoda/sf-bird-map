@@ -1,9 +1,44 @@
 {
- "generated": "2026-12-01T11:55:59+00:00",
+ "generated": "2026-12-01T17:31:16+00:00",
  "sightings": [
   {
-   "id": "S414328378:comter",
-   "checklist": "S414328378",
+   "id": "S414395873:pswspa1",
+   "checklist": "S414395873",
+   "species": "White-crowned Sparrow (pugetensis)",
+   "sci": "Zonotrichia leucophrys",
+   "code": "pswspa1",
+   "count": 26,
+   "location": "McCoppin Square (SF Co.)",
+   "locId": "L1634021",
+   "county": "San Francisco",
+   "lat": 37.7439125,
+   "lng": -122.4801194,
+   "approximate": false,
+   "datetime": "2026-12-01 07:33",
+   "observer": "Dominik Mosur",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-01T17:31:16+00:00",
+   "photo": {
+    "file": "photos/species_pswspa1.jpg",
+    "page": "https://www.inaturalist.org/taxa/9176",
+    "credit": "(c) Mike Baird, some rights reserved (CC BY)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-01"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S414330133:comter",
+   "checklist": "S414330133",
    "species": "Common Tern",
    "sci": "Sterna hirundo",
    "code": "comter",
@@ -15,7 +50,7 @@
    "lng": -123.002789,
    "approximate": false,
    "datetime": "2026-11-30 21:30",
-   "observer": "Farallon Island",
+   "observer": "Carrie Coonan",
    "confirmed": false,
    "alerts": [
     "rare"
@@ -443,8 +478,8 @@
    "reports": 1
   },
   {
-   "id": "S414312440:redcro",
-   "checklist": "S414312440",
+   "id": "S414318712:redcro",
+   "checklist": "S414318712",
    "species": "Red Crossbill",
    "sci": "Loxia curvirostra",
    "code": "redcro",
@@ -456,7 +491,7 @@
    "lng": -122.9959291,
    "approximate": false,
    "datetime": "2026-11-30 12:29",
-   "observer": "Malcolm Blanchard",
+   "observer": "Ruth Rudesill",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -1407,76 +1442,6 @@
    "reports": 1
   },
   {
-   "id": "S414248562:brant",
-   "checklist": "S414248562",
-   "species": "Brant",
-   "sci": "Branta bernicla",
-   "code": "brant",
-   "count": 1,
-   "location": "Presidio--Crissy Field and Lagoon",
-   "locId": "L1004802",
-   "county": "San Francisco",
-   "lat": 37.8047658,
-   "lng": -122.4562311,
-   "approximate": false,
-   "datetime": "2026-11-30 08:50",
-   "observer": "David Assmann",
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-11-30T21:04:50+00:00",
-   "photo": {
-    "file": "photos/species_brant.jpg",
-    "page": "https://www.inaturalist.org/taxa/7087",
-    "credit": "(c) Dimitris Salas, all rights reserved, uploaded by Dimitris Salas",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-30"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
-  },
-  {
-   "id": "S414248562:sander",
-   "checklist": "S414248562",
-   "species": "Sanderling",
-   "sci": "Calidris alba",
-   "code": "sander",
-   "count": 19,
-   "location": "Presidio--Crissy Field and Lagoon",
-   "locId": "L1004802",
-   "county": "San Francisco",
-   "lat": 37.8047658,
-   "lng": -122.4562311,
-   "approximate": false,
-   "datetime": "2026-11-30 08:50",
-   "observer": null,
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-01T11:55:59+00:00",
-   "photo": {
-    "file": "photos/species_sander.jpg",
-    "page": "https://www.inaturalist.org/taxa/3849",
-    "credit": "(c) Marco Chan, some rights reserved (CC BY), uploaded by Marco Chan",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-30"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
-  },
-  {
    "id": "S414248562:bewwre",
    "checklist": "S414248562",
    "species": "Bewick's Wren",
@@ -1500,6 +1465,41 @@
     "file": "photos/species_bewwre.jpg",
     "page": "https://www.inaturalist.org/taxa/7576",
     "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-30"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
+  {
+   "id": "S414248562:brant",
+   "checklist": "S414248562",
+   "species": "Brant",
+   "sci": "Branta bernicla",
+   "code": "brant",
+   "count": 1,
+   "location": "Presidio--Crissy Field and Lagoon",
+   "locId": "L1004802",
+   "county": "San Francisco",
+   "lat": 37.8047658,
+   "lng": -122.4562311,
+   "approximate": false,
+   "datetime": "2026-11-30 08:50",
+   "observer": "David Assmann",
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-11-30T21:04:50+00:00",
+   "photo": {
+    "file": "photos/species_brant.jpg",
+    "page": "https://www.inaturalist.org/taxa/7087",
+    "credit": "(c) Dimitris Salas, all rights reserved, uploaded by Dimitris Salas",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -1570,6 +1570,41 @@
     "file": "photos/species_purfin.jpg",
     "page": "https://www.inaturalist.org/taxa/199841",
     "credit": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-30"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
+  {
+   "id": "S414248562:sander",
+   "checklist": "S414248562",
+   "species": "Sanderling",
+   "sci": "Calidris alba",
+   "code": "sander",
+   "count": 19,
+   "location": "Presidio--Crissy Field and Lagoon",
+   "locId": "L1004802",
+   "county": "San Francisco",
+   "lat": 37.8047658,
+   "lng": -122.4562311,
+   "approximate": false,
+   "datetime": "2026-11-30 08:50",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-01T11:55:59+00:00",
+   "photo": {
+    "file": "photos/species_sander.jpg",
+    "page": "https://www.inaturalist.org/taxa/3849",
+    "credit": "(c) Marco Chan, some rights reserved (CC BY), uploaded by Marco Chan",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -10561,8 +10596,8 @@
    "reports": 1
   },
   {
-   "id": "S414287041:bkvshe",
-   "checklist": "S414287041",
+   "id": "S414314468:bkvshe",
+   "checklist": "S414314468",
    "species": "Black-vented Shearwater",
    "sci": "Puffinus opisthomelas",
    "code": "bkvshe",
@@ -10570,11 +10605,11 @@
    "location": "Outer Limits Pelagic: Leg 5",
    "locId": "L80184392",
    "county": "San Francisco",
-   "lat": 37.29770655585033,
-   "lng": -123.0173965465047,
+   "lat": 37.295957613023674,
+   "lng": -123.01851732891203,
    "approximate": true,
    "datetime": "2026-11-28 10:58",
-   "observer": "Emilie Strauss",
+   "observer": "Kyan Russell",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -11155,8 +11190,8 @@
    "reports": 16
   },
   {
-   "id": "S414314287:bkvshe",
-   "checklist": "S414314287",
+   "id": "S414314469:bkvshe",
+   "checklist": "S414314469",
    "species": "Black-vented Shearwater",
    "sci": "Puffinus opisthomelas",
    "code": "bkvshe",
@@ -11164,11 +11199,11 @@
    "location": "Outer Limits Pelagic: Leg 4",
    "locId": "L80184373",
    "county": "San Francisco",
-   "lat": 37.38906795423738,
-   "lng": -122.89126004169493,
+   "lat": 37.38780518607311,
+   "lng": -122.89226269629276,
    "approximate": true,
    "datetime": "2026-11-28 09:46",
-   "observer": "H C",
+   "observer": "Kyan Russell",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -11190,8 +11225,8 @@
    "reports": 19
   },
   {
-   "id": "S414313396:x00050",
-   "checklist": "S414313396",
+   "id": "S414314469:x00050",
+   "checklist": "S414314469",
    "species": "American Herring x Glaucous-winged Gull (hybrid)",
    "sci": "Larus smithsonianus x glaucescens",
    "code": "x00050",
@@ -11199,11 +11234,11 @@
    "location": "Outer Limits Pelagic: Leg 4",
    "locId": "L80184373",
    "county": "San Francisco",
-   "lat": 37.3876141440419,
-   "lng": -122.88939921921323,
+   "lat": 37.38780518607311,
+   "lng": -122.89226269629276,
    "approximate": true,
    "datetime": "2026-11-28 09:46",
-   "observer": "Ed Corey",
+   "observer": "Kyan Russell",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -11895,8 +11930,8 @@
    "reports": 1
   },
   {
-   "id": "S414295965:bkvshe",
-   "checklist": "S414295965",
+   "id": "S414314470:bkvshe",
+   "checklist": "S414314470",
    "species": "Black-vented Shearwater",
    "sci": "Puffinus opisthomelas",
    "code": "bkvshe",
@@ -11904,11 +11939,11 @@
    "location": "Outer Limits Pelagic: Leg 3",
    "locId": "L80184338",
    "county": "San Mateo",
-   "lat": 37.47840499480099,
-   "lng": -122.7839042931,
+   "lat": 37.47803638130854,
+   "lng": -122.78730846634924,
    "approximate": true,
    "datetime": "2026-11-28 08:48",
-   "observer": "David Webster",
+   "observer": "Kyan Russell",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -12276,8 +12311,8 @@
    "reports": 1
   },
   {
-   "id": "S414295970:bkvshe",
-   "checklist": "S414295970",
+   "id": "S414314471:bkvshe",
+   "checklist": "S414314471",
    "species": "Black-vented Shearwater",
    "sci": "Puffinus opisthomelas",
    "code": "bkvshe",
@@ -12285,11 +12320,11 @@
    "location": "Outer Limits Pelagic: Leg 2",
    "locId": "L80184327",
    "county": "San Mateo",
-   "lat": 37.61720172496398,
-   "lng": -122.71201893981159,
+   "lat": 37.61600388285676,
+   "lng": -122.71163297646937,
    "approximate": true,
    "datetime": "2026-11-28 07:47",
-   "observer": "David Webster",
+   "observer": "Kyan Russell",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -12311,8 +12346,8 @@
    "reports": 19
   },
   {
-   "id": "S414295970:x00050",
-   "checklist": "S414295970",
+   "id": "S414314471:x00050",
+   "checklist": "S414314471",
    "species": "American Herring x Glaucous-winged Gull (hybrid)",
    "sci": "Larus smithsonianus x glaucescens",
    "code": "x00050",
@@ -12320,11 +12355,11 @@
    "location": "Outer Limits Pelagic: Leg 2",
    "locId": "L80184327",
    "county": "San Mateo",
-   "lat": 37.61720172496398,
-   "lng": -122.71201893981159,
+   "lat": 37.61600388285676,
+   "lng": -122.71163297646937,
    "approximate": true,
    "datetime": "2026-11-28 07:47",
-   "observer": "David Webster",
+   "observer": "Kyan Russell",
    "confirmed": true,
    "alerts": [
     "rare"
@@ -13128,8 +13163,8 @@
    "reports": 1
   },
   {
-   "id": "S414287049:bkvshe",
-   "checklist": "S414287049",
+   "id": "S414314473:bkvshe",
+   "checklist": "S414314473",
    "species": "Black-vented Shearwater",
    "sci": "Puffinus opisthomelas",
    "code": "bkvshe",
@@ -13137,11 +13172,11 @@
    "location": "Outer Limits Pelagic: Leg 1",
    "locId": "L80184274",
    "county": "San Francisco",
-   "lat": 37.75298626162131,
-   "lng": -122.6249627626441,
+   "lat": 37.753154084972245,
+   "lng": -122.62815885266212,
    "approximate": true,
    "datetime": "2026-11-28 06:46",
-   "observer": "Emilie Strauss",
+   "observer": "Kyan Russell",
    "confirmed": true,
    "alerts": [
     "needs",
@@ -16919,6 +16954,41 @@
     "file": "photos/species_bewwre.jpg",
     "page": "https://www.inaturalist.org/taxa/7576",
     "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-27"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "gone",
+   "reports": 1
+  },
+  {
+   "id": "S413525691:amebit",
+   "checklist": "S413525691",
+   "species": "American Bittern",
+   "sci": "Botaurus lentiginosus",
+   "code": "amebit",
+   "count": 1,
+   "location": "Presidio--Crissy Field and Lagoon",
+   "locId": "L1004802",
+   "county": "San Francisco",
+   "lat": 37.8047658,
+   "lng": -122.4562311,
+   "approximate": false,
+   "datetime": "2026-11-27 09:27",
+   "observer": "Shanda Huang",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-01T17:31:16+00:00",
+   "photo": {
+    "file": "photos/species_amebit.jpg",
+    "page": "https://www.inaturalist.org/taxa/5034",
+    "credit": "(c) samzhang, all rights reserved",
     "generic": true,
     "source": "iNaturalist"
    },
