@@ -1818,5 +1818,19 @@
   "credit": "(c) Jing-Yi Lu, some rights reserved (CC BY-NC), uploaded by Jing-Yi Lu",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:willet2": {
+  "file": "photos/species_willet2.jpg",
+  "page": "https://www.inaturalist.org/taxa/144491",
+  "credit": "(c) Bridget Spencer, some rights reserved (CC BY-NC), uploaded by Bridget Spencer",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:nopowl": {
+  "file": "photos/species_nopowl.jpg",
+  "page": "https://www.inaturalist.org/taxa/19812",
+  "credit": "no rights reserved, uploaded by Kyle Nessen",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
