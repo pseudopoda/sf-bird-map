@@ -1790,5 +1790,33 @@
   "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:pomjae": {
+  "file": "photos/species_pomjae.jpg",
+  "page": "https://www.inaturalist.org/taxa/4491",
+  "credit": "(c) Nigel Voaden, some rights reserved (CC BY)",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:wilsap": {
+  "file": "photos/species_wilsap.jpg",
+  "page": "https://www.inaturalist.org/taxa/18460",
+  "credit": "no rights reserved, uploaded by Dario Taraborelli",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:glagul": {
+  "file": "photos/species_glagul.jpg",
+  "page": "https://www.inaturalist.org/taxa/4349",
+  "credit": "(c) Matt Goff, some rights reserved (CC BY-NC-SA), uploaded by Matt Goff",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:swathr": {
+  "file": "photos/species_swathr.jpg",
+  "page": "https://www.inaturalist.org/taxa/12878",
+  "credit": "(c) Jing-Yi Lu, some rights reserved (CC BY-NC), uploaded by Jing-Yi Lu",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
