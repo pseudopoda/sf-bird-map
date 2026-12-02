@@ -1832,5 +1832,26 @@
   "credit": "no rights reserved, uploaded by Kyle Nessen",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:norwat": {
+  "file": "photos/species_norwat.jpg",
+  "page": "https://www.inaturalist.org/taxa/73149",
+  "credit": "(c) Paul B Jones, all rights reserved, uploaded by Paul B Jones",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:orcori": {
+  "file": "photos/species_orcori.jpg",
+  "page": "https://www.inaturalist.org/taxa/9325",
+  "credit": "no rights reserved, uploaded by Chrissy McClarren and Andy Reago",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:robgro": {
+  "file": "photos/species_robgro.jpg",
+  "page": "https://www.inaturalist.org/taxa/10271",
+  "credit": "(c) Norma Maurice, some rights reserved (CC BY-NC-ND), uploaded by Norma Maurice",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
