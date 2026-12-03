@@ -1853,5 +1853,40 @@
   "credit": "(c) Norma Maurice, some rights reserved (CC BY-NC-ND), uploaded by Norma Maurice",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:clanut": {
+  "file": "photos/species_clanut.jpg",
+  "page": "https://www.inaturalist.org/taxa/8520",
+  "credit": "(c) Many Springs, all rights reserved, uploaded by Many Springs",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:whtkit": {
+  "file": "photos/species_whtkit.jpg",
+  "page": "https://www.inaturalist.org/taxa/5277",
+  "credit": "(c) FrankandMargaret, all rights reserved, uploaded by FrankandMargaret",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:buwtea": {
+  "file": "photos/species_buwtea.jpg",
+  "page": "https://www.inaturalist.org/taxa/558433",
+  "credit": "(c) Ed O'Connor, some rights reserved (CC BY-NC), uploaded by Ed O'Connor",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:piggui": {
+  "file": "photos/species_piggui.jpg",
+  "page": "https://www.inaturalist.org/taxa/4415",
+  "credit": "(c) Mike Baird, some rights reserved (CC BY)",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:yebloo": {
+  "file": "photos/species_yebloo.jpg",
+  "page": "https://www.inaturalist.org/taxa/4622",
+  "credit": "(c) gramandy, some rights reserved (CC BY-NC)",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
