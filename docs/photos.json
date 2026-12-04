@@ -1888,5 +1888,12 @@
   "credit": "(c) gramandy, some rights reserved (CC BY-NC)",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:osprey": {
+  "file": "photos/species_osprey.jpg",
+  "page": "https://www.inaturalist.org/taxa/116999",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
