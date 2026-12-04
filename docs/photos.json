@@ -1895,5 +1895,12 @@
   "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:mallar3": {
+  "file": "photos/species_mallar3.jpg",
+  "page": "https://www.inaturalist.org/taxa/6930",
+  "credit": "(c) anonymous, some rights reserved (CC BY-SA)",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
