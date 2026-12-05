@@ -1923,5 +1923,12 @@
   "credit": "(c) Shou, all rights reserved, uploaded by Shou",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:herwar": {
+  "file": "photos/species_herwar.jpg",
+  "page": "https://www.inaturalist.org/taxa/145256",
+  "credit": "(c) Frode Jacobsen, some rights reserved (CC BY)",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
