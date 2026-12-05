@@ -1902,5 +1902,19 @@
   "credit": "(c) anonymous, some rights reserved (CC BY-SA)",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:swiwhe1": {
+  "file": "photos/species_swiwhe1.jpg",
+  "page": "https://www.inaturalist.org/taxa/980257",
+  "credit": "(c) Bronze Cheung Kwok Yee, some rights reserved (CC BY-NC), uploaded by Bronze Cheung Kwok Yee",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:ferhaw": {
+  "file": "photos/species_ferhaw.jpg",
+  "page": "https://www.inaturalist.org/taxa/5181",
+  "credit": "(c) Jamie Chavez, some rights reserved (CC BY-NC)",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
