@@ -1916,5 +1916,12 @@
   "credit": "(c) Jamie Chavez, some rights reserved (CC BY-NC)",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:lazbun": {
+  "file": "photos/species_lazbun.jpg",
+  "page": "https://www.inaturalist.org/taxa/10234",
+  "credit": "(c) Shou, all rights reserved, uploaded by Shou",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
