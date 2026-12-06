@@ -1930,5 +1930,12 @@
   "credit": "(c) Frode Jacobsen, some rights reserved (CC BY)",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:rinphe1": {
+  "file": "photos/species_rinphe1.jpg",
+  "page": "https://www.inaturalist.org/taxa/981",
+  "credit": "(c) Frank Lin, some rights reserved (CC BY-NC), uploaded by Frank Lin",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
