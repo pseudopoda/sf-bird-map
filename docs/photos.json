@@ -1937,5 +1937,54 @@
   "credit": "(c) Frank Lin, some rights reserved (CC BY-NC), uploaded by Frank Lin",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:sheowl": {
+  "file": "photos/species_sheowl.jpg",
+  "page": "https://www.inaturalist.org/taxa/20315",
+  "credit": "(c) S.G.R., all rights reserved, uploaded by S.G.R.",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:nstspa": {
+  "file": "photos/species_nstspa.jpg",
+  "page": "https://www.inaturalist.org/taxa/793286",
+  "credit": "(c) Bill Bouton, some rights reserved (CC BY-NC-SA)",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:wilpha": {
+  "file": "photos/species_wilpha.jpg",
+  "page": "https://www.inaturalist.org/taxa/144497",
+  "credit": "(c) Leo Weiskittel, some rights reserved (CC BY-NC), uploaded by Leo Weiskittel",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:daejun1": {
+  "file": "photos/species_daejun1.jpg",
+  "page": "https://www.inaturalist.org/taxa/10094",
+  "credit": "(c) Craig K. Hunt, some rights reserved (CC BY-NC), uploaded by Craig K. Hunt",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:marmur": {
+  "file": "photos/species_marmur.jpg",
+  "page": "https://www.inaturalist.org/taxa/4531",
+  "credit": "(c) connordunlap, some rights reserved (CC BY-NC), uploaded by connordunlap",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:tunswa": {
+  "file": "photos/species_tunswa.jpg",
+  "page": "https://www.inaturalist.org/taxa/6917",
+  "credit": "no rights reserved, uploaded by Andy Wilson",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:norpar": {
+  "file": "photos/species_norpar.jpg",
+  "page": "https://www.inaturalist.org/taxa/145233",
+  "credit": "(c) bwood708, some rights reserved (CC BY-NC), uploaded by bwood708",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
