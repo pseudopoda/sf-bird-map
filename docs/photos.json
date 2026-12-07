@@ -1986,5 +1986,12 @@
   "credit": "(c) bwood708, some rights reserved (CC BY-NC), uploaded by bwood708",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:camwar": {
+  "file": "photos/species_camwar.jpg",
+  "page": "https://www.inaturalist.org/taxa/145231",
+  "credit": "(c) Zane Shantz, some rights reserved (CC BY-NC-ND), uploaded by Zane Shantz",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
