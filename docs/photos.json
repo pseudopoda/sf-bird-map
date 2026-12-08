@@ -1993,5 +1993,26 @@
   "credit": "(c) Zane Shantz, some rights reserved (CC BY-NC-ND), uploaded by Zane Shantz",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:hooori": {
+  "file": "photos/species_hooori.jpg",
+  "page": "https://www.inaturalist.org/taxa/9319",
+  "credit": "(c) Marc Faucher, all rights reserved, uploaded by Marc Faucher",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:barswa": {
+  "file": "photos/species_barswa.jpg",
+  "page": "https://www.inaturalist.org/taxa/11901",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:logshr": {
+  "file": "photos/species_logshr.jpg",
+  "page": "https://www.inaturalist.org/taxa/12024",
+  "credit": "(c) Steve Bentsen, some rights reserved (CC BY-NC), uploaded by Steve Bentsen",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
