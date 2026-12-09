@@ -2014,5 +2014,12 @@
   "credit": "(c) Steve Bentsen, some rights reserved (CC BY-NC), uploaded by Steve Bentsen",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:icegul": {
+  "file": "photos/species_icegul.jpg",
+  "page": "https://www.inaturalist.org/taxa/4361",
+  "credit": "(c) David McCorquodale, some rights reserved (CC BY-NC), uploaded by David McCorquodale",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
