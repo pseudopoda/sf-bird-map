@@ -2021,5 +2021,12 @@
   "credit": "(c) David McCorquodale, some rights reserved (CC BY-NC), uploaded by David McCorquodale",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:andduc1": {
+  "file": "photos/species_andduc1.jpg",
+  "page": "https://www.inaturalist.org/taxa/827374",
+  "credit": "(c) Mariano Ordo\u00f1ez, all rights reserved, uploaded by Mariano Ordo\u00f1ez",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
