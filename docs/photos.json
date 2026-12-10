@@ -2028,5 +2028,26 @@
   "credit": "(c) Mariano Ordo\u00f1ez, all rights reserved, uploaded by Mariano Ordo\u00f1ez",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:calgul": {
+  "file": "photos/species_calgul.jpg",
+  "page": "https://www.inaturalist.org/taxa/4385",
+  "credit": "(c) Blake Matheson, some rights reserved (CC BY-NC)",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:prawar": {
+  "file": "photos/species_prawar.jpg",
+  "page": "https://www.inaturalist.org/taxa/145249",
+  "credit": "(c) Fyn Kynd, some rights reserved (CC BY-SA), uploaded by Fyn Kynd",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:nazboo1": {
+  "file": "photos/species_nazboo1.jpg",
+  "page": "https://www.inaturalist.org/taxa/56768",
+  "credit": "(c) Leonardo Mer\u00e7on, all rights reserved, uploaded by Leonardo Mer\u00e7on",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
