@@ -2049,5 +2049,33 @@
   "credit": "(c) Leonardo Mer\u00e7on, all rights reserved, uploaded by Leonardo Mer\u00e7on",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:gwfgoo3": {
+  "file": "photos/species_gwfgoo3.jpg",
+  "page": "https://www.inaturalist.org/taxa/7019",
+  "credit": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:btbwar": {
+  "file": "photos/species_btbwar.jpg",
+  "page": "https://www.inaturalist.org/taxa/199916",
+  "credit": "(c) Edward Perry IV, some rights reserved (CC BY-NC), uploaded by Edward Perry IV",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:yebsap": {
+  "file": "photos/species_yebsap.jpg",
+  "page": "https://www.inaturalist.org/taxa/18463",
+  "credit": "(c) scaup, some rights reserved (CC BY)",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:hudgod": {
+  "file": "photos/species_hudgod.jpg",
+  "page": "https://www.inaturalist.org/taxa/3950",
+  "credit": "(c) Gustavo Masuzzo, some rights reserved (CC BY)",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
