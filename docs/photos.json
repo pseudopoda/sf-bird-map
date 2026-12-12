@@ -2077,5 +2077,19 @@
   "credit": "(c) Gustavo Masuzzo, some rights reserved (CC BY)",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:rosgoo": {
+  "file": "photos/species_rosgoo.jpg",
+  "page": "https://www.inaturalist.org/taxa/558427",
+  "credit": "(c) Andrew Cannizzaro, some rights reserved (CC BY), uploaded by Andrew Cannizzaro",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:orcwar5": {
+  "file": "photos/species_orcwar5.jpg",
+  "page": "https://www.inaturalist.org/taxa/979757",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
