@@ -2091,5 +2091,12 @@
   "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:casvir": {
+  "file": "photos/species_casvir.jpg",
+  "page": "https://www.inaturalist.org/taxa/17382",
+  "credit": "(c) Bridget Spencer, some rights reserved (CC BY-NC), uploaded by Bridget Spencer",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
