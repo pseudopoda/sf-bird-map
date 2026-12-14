@@ -2133,5 +2133,26 @@
   "credit": "(c) Nathan French, all rights reserved, uploaded by Nathan French",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:whtswi": {
+  "file": "photos/species_whtswi.jpg",
+  "page": "https://www.inaturalist.org/taxa/6553",
+  "credit": "(c) Tom Mills, some rights reserved (CC BY-NC), uploaded by Tom Mills",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:weskin": {
+  "file": "photos/species_weskin.jpg",
+  "page": "https://www.inaturalist.org/taxa/16791",
+  "credit": "(c) Bill Bouton, some rights reserved (CC BY-SA)",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:vauswi": {
+  "file": "photos/species_vauswi.jpg",
+  "page": "https://www.inaturalist.org/taxa/6557",
+  "credit": "(c) Caleb Villar, some rights reserved (CC BY-NC), uploaded by Caleb Villar",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
