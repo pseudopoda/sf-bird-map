@@ -2098,5 +2098,40 @@
   "credit": "(c) Bridget Spencer, some rights reserved (CC BY-NC), uploaded by Bridget Spencer",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:oaktit": {
+  "file": "photos/species_oaktit.jpg",
+  "page": "https://www.inaturalist.org/taxa/13633",
+  "credit": "(c) Mike Rochford, all rights reserved, uploaded by Mike Rochford",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:hooori1": {
+  "file": "photos/species_hooori1.jpg",
+  "page": "https://www.inaturalist.org/taxa/9319",
+  "credit": "(c) Marc Faucher, all rights reserved, uploaded by Marc Faucher",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:whcspa2": {
+  "file": "photos/species_whcspa2.jpg",
+  "page": "https://www.inaturalist.org/taxa/9176",
+  "credit": "(c) Mike Baird, some rights reserved (CC BY)",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:calthr": {
+  "file": "photos/species_calthr.jpg",
+  "page": "https://www.inaturalist.org/taxa/14906",
+  "credit": "(c) samzhang, all rights reserved",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:fragul": {
+  "file": "photos/species_fragul.jpg",
+  "page": "https://www.inaturalist.org/taxa/144515",
+  "credit": "(c) Nathan French, all rights reserved, uploaded by Nathan French",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
