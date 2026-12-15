@@ -2154,5 +2154,19 @@
   "credit": "(c) Caleb Villar, some rights reserved (CC BY-NC), uploaded by Caleb Villar",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:woewar1": {
+  "file": "photos/species_woewar1.jpg",
+  "page": "https://www.inaturalist.org/taxa/72912",
+  "credit": "(c) carbenoid, some rights reserved (CC BY), uploaded by carbenoid",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:redhea": {
+  "file": "photos/species_redhea.jpg",
+  "page": "https://www.inaturalist.org/taxa/7056",
+  "credit": "(c) elizlooks, all rights reserved",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
