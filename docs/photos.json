@@ -2168,5 +2168,12 @@
   "credit": "(c) elizlooks, all rights reserved",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:belvir": {
+  "file": "photos/species_belvir.jpg",
+  "page": "https://www.inaturalist.org/taxa/17356",
+  "credit": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
