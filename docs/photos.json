@@ -2182,5 +2182,19 @@
   "credit": "(c) Gordon Dietzman, all rights reserved, uploaded by Gordon Dietzman",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:amwpel": {
+  "file": "photos/species_amwpel.jpg",
+  "page": "https://www.inaturalist.org/taxa/4334",
+  "credit": "(c) Mason Maron, all rights reserved, uploaded by Mason Maron",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:treswa": {
+  "file": "photos/species_treswa.jpg",
+  "page": "https://www.inaturalist.org/taxa/11935",
+  "credit": "no rights reserved, uploaded by Carter Dorscht",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
