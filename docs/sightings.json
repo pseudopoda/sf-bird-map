@@ -1,9 +1,132 @@
 {
- "generated": "2026-12-16T22:14:20+00:00",
+ "generated": "2026-12-17T03:18:42+00:00",
  "sightings": [
   {
-   "id": "S417554595:rosgoo",
-   "checklist": "S417554595",
+   "id": "S417577184:woewar1",
+   "checklist": "S417577184",
+   "species": "Worm-eating Warbler",
+   "sci": "Helmitheros vermivorum",
+   "code": "woewar1",
+   "count": 1,
+   "location": "Lafayette Park (SF Co.)",
+   "locId": "L1014322",
+   "county": "San Francisco",
+   "lat": 37.7914728,
+   "lng": -122.4273491,
+   "approximate": false,
+   "datetime": "2026-12-16 16:42",
+   "observer": "Matt O",
+   "confirmed": true,
+   "alerts": [
+    "needs",
+    "rare"
+   ],
+   "added": "2026-12-15T16:52:00+00:00",
+   "photo": {
+    "file": "photos/species_woewar1.jpg",
+    "page": "https://www.inaturalist.org/taxa/72912",
+    "credit": "(c) carbenoid, some rights reserved (CC BY), uploaded by carbenoid",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "days_reported": 3,
+   "streak": 3,
+   "status": "staying",
+   "reports": 51
+  },
+  {
+   "id": "S417583877:belvir",
+   "checklist": "S417583877",
+   "species": "Bell's Vireo",
+   "sci": "Vireo bellii",
+   "code": "belvir",
+   "count": 1,
+   "location": "Lafayette Park (SF Co.)",
+   "locId": "L1014322",
+   "county": "San Francisco",
+   "lat": 37.7914728,
+   "lng": -122.4273491,
+   "approximate": false,
+   "datetime": "2026-12-16 16:30",
+   "observer": "francesca pastine",
+   "confirmed": true,
+   "alerts": [
+    "needs",
+    "rare"
+   ],
+   "added": "2026-12-16T08:05:28+00:00",
+   "photo": {
+    "file": "photos/species_belvir.jpg",
+    "page": "https://www.inaturalist.org/taxa/17356",
+    "credit": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "days_reported": 2,
+   "streak": 2,
+   "status": "staying",
+   "reports": 66
+  },
+  {
+   "id": "S417578303:royter1",
+   "checklist": "S417578303",
+   "species": "Royal Tern",
+   "sci": "Thalasseus maximus",
+   "code": "royter1",
+   "count": 2,
+   "location": "Gazos Creek Beach -- west of Hwy 1 only",
+   "locId": "L726597",
+   "county": "San Mateo",
+   "lat": 37.1664418,
+   "lng": -122.3617825,
+   "approximate": false,
+   "datetime": "2026-12-16 15:53",
+   "observer": "Joshua Stacy",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": null,
+   "photo": {
+    "file": "photos/species_royter1.jpg",
+    "page": "https://www.inaturalist.org/taxa/144539",
+    "credit": "(c) Omar Del Toro, some rights reserved (CC BY-NC), uploaded by Omar Del Toro",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-22",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-12-01",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-16"
+   ],
+   "days_reported": 14,
+   "streak": 1,
+   "status": "staying",
+   "reports": 25
+  },
+  {
+   "id": "S417574262:rosgoo",
+   "checklist": "S417574262",
    "species": "Ross's Goose",
    "sci": "Anser rossii",
    "code": "rosgoo",
@@ -14,9 +137,9 @@
    "lat": 37.7456582,
    "lng": -122.3755481,
    "approximate": false,
-   "datetime": "2026-12-16 12:57",
-   "observer": "Rajan Rao",
-   "confirmed": false,
+   "datetime": "2026-12-16 15:44",
+   "observer": "Nico Stuurman",
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -25,6 +148,357 @@
     "file": "photos/species_rosgoo.jpg",
     "page": "https://www.inaturalist.org/taxa/558427",
     "credit": "(c) Andrew Cannizzaro, some rights reserved (CC BY), uploaded by Andrew Cannizzaro",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 2
+  },
+  {
+   "id": "S417569003:snogoo",
+   "checklist": "S417569003",
+   "species": "Snow Goose",
+   "sci": "Anser caerulescens",
+   "code": "snogoo",
+   "count": 1,
+   "location": "Pillar Point Harbor--West Point Ave. Riparian areas,  Freshwater Pond trails,  includes Maverick's Beach",
+   "locId": "L785035",
+   "county": "San Mateo",
+   "lat": 37.5018956,
+   "lng": -122.4967432,
+   "approximate": false,
+   "datetime": "2026-12-16 14:56",
+   "observer": "Keith Gress",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-11T07:11:04+00:00",
+   "photo": {
+    "file": "photos/species_snogoo.jpg",
+    "page": "https://www.inaturalist.org/taxa/558426",
+    "credit": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD.",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-16"
+   ],
+   "days_reported": 3,
+   "streak": 1,
+   "status": "staying",
+   "reports": 4
+  },
+  {
+   "id": "S417577242:mouplo",
+   "checklist": "S417577242",
+   "species": "Mountain Plover",
+   "sci": "Anarhynchus montanus",
+   "code": "mouplo",
+   "count": 1,
+   "location": "Pt. Reyes--Abbotts Lagoon",
+   "locId": "L218324",
+   "county": "Marin",
+   "lat": 38.1190611,
+   "lng": -122.9522467,
+   "approximate": false,
+   "datetime": "2026-12-16 14:53",
+   "observer": "Fox Vasquez",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-11-27T23:54:26+00:00",
+   "photo": {
+    "file": "photos/species_mouplo.jpg",
+    "page": "https://www.inaturalist.org/taxa/1505648",
+    "credit": "(c) Will Sweet, all rights reserved, uploaded by Will Sweet",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-10",
+    "2026-12-12",
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "days_reported": 13,
+   "streak": 2,
+   "status": "staying",
+   "reports": 43
+  },
+  {
+   "id": "S417567080:westan",
+   "checklist": "S417567080",
+   "species": "Western Tanager",
+   "sci": "Piranga ludoviciana",
+   "code": "westan",
+   "count": 1,
+   "location": "42049 Palm Ave, Fremont US-CA",
+   "locId": "L11968758",
+   "county": "Alameda",
+   "lat": 37.54265215847418,
+   "lng": -121.9350369675641,
+   "approximate": true,
+   "datetime": "2026-12-16 14:48",
+   "observer": "Nils Warnock",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": null,
+   "photo": {
+    "file": "photos/species_westan.jpg",
+    "page": "https://www.inaturalist.org/taxa/9919",
+    "credit": "(c) Jim Gain, some rights reserved (CC BY-NC), uploaded by Jim Gain",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-21",
+    "2026-11-29",
+    "2026-12-05",
+    "2026-12-11",
+    "2026-12-13",
+    "2026-12-16"
+   ],
+   "days_reported": 6,
+   "streak": 1,
+   "status": "staying",
+   "reports": 6
+  },
+  {
+   "id": "S417567094:royter1",
+   "checklist": "S417567094",
+   "species": "Royal Tern",
+   "sci": "Thalasseus maximus",
+   "code": "royter1",
+   "count": 1,
+   "location": "San Gregorio SB",
+   "locId": "L474504",
+   "county": "San Mateo",
+   "lat": 37.3242363,
+   "lng": -122.4000549,
+   "approximate": false,
+   "datetime": "2026-12-16 14:44",
+   "observer": "Joshua Stacy",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-08T05:42:22+00:00",
+   "photo": {
+    "file": "photos/species_royter1.jpg",
+    "page": "https://www.inaturalist.org/taxa/144539",
+    "credit": "(c) Omar Del Toro, some rights reserved (CC BY-NC), uploaded by Omar Del Toro",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-07",
+    "2026-12-10",
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "days_reported": 4,
+   "streak": 2,
+   "status": "staying",
+   "reports": 4
+  },
+  {
+   "id": "S417565390:yelwar1",
+   "checklist": "S417565390",
+   "species": "Northern Yellow Warbler",
+   "sci": "Setophaga aestiva",
+   "code": "yelwar1",
+   "count": 1,
+   "location": "Lake Merced--west north lake heron/cormorant rookery (across from zoo)",
+   "locId": "L1058130",
+   "county": "San Francisco",
+   "lat": 37.7298769,
+   "lng": -122.5001121,
+   "approximate": false,
+   "datetime": "2026-12-16 14:44",
+   "observer": "Rajan Rao",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-17T03:18:42+00:00",
+   "photo": {
+    "file": "photos/species_yelwar1.jpg",
+    "page": "https://www.inaturalist.org/taxa/1188207",
+    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S417580517:marmur",
+   "checklist": "S417580517",
+   "species": "Marbled Murrelet",
+   "sci": "Brachyramphus marmoratus",
+   "code": "marmur",
+   "count": 1,
+   "location": "Vincent Park (please do not include Stege Marsh/Meeker Slough!)",
+   "locId": "L1787493",
+   "county": "Contra Costa",
+   "lat": 37.908401,
+   "lng": -122.3509431,
+   "approximate": false,
+   "datetime": "2026-12-16 14:39",
+   "observer": "Nat Smale",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-07T04:19:43+00:00",
+   "photo": {
+    "file": "photos/species_marmur.jpg",
+    "page": "https://www.inaturalist.org/taxa/4531",
+    "credit": "(c) connordunlap, some rights reserved (CC BY-NC), uploaded by connordunlap",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-16"
+   ],
+   "days_reported": 10,
+   "streak": 1,
+   "status": "staying",
+   "reports": 72
+  },
+  {
+   "id": "S417572778:norwat",
+   "checklist": "S417572778",
+   "species": "Northern Waterthrush",
+   "sci": "Parkesia noveboracensis",
+   "code": "norwat",
+   "count": 1,
+   "location": "Ironhouse Sanitary District",
+   "locId": "L778165",
+   "county": "Contra Costa",
+   "lat": 38.0034668,
+   "lng": -121.7091578,
+   "approximate": false,
+   "datetime": "2026-12-16 14:11",
+   "observer": "Ralph Baker",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-02T20:45:25+00:00",
+   "photo": {
+    "file": "photos/species_norwat.jpg",
+    "page": "https://www.inaturalist.org/taxa/73149",
+    "credit": "(c) Paul B Jones, all rights reserved, uploaded by Paul B Jones",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-02",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "days_reported": 5,
+   "streak": 2,
+   "status": "staying",
+   "reports": 10
+  },
+  {
+   "id": "S417563073:retloo",
+   "checklist": "S417563073",
+   "species": "Red-throated Loon",
+   "sci": "Gavia stellata",
+   "code": "retloo",
+   "count": 1,
+   "location": "Salt Pond A1",
+   "locId": "L776550",
+   "county": "Santa Clara",
+   "lat": 37.4379296,
+   "lng": -122.0886612,
+   "approximate": false,
+   "datetime": "2026-12-16 13:53",
+   "observer": "Garrett Lau",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": null,
+   "photo": {
+    "file": "photos/species_retloo.jpg",
+    "page": "https://www.inaturalist.org/taxa/4627",
+    "credit": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-20",
+    "2026-12-16"
+   ],
+   "days_reported": 2,
+   "streak": 1,
+   "status": "staying",
+   "reports": 2
+  },
+  {
+   "id": "S417569176:lewwoo",
+   "checklist": "S417569176",
+   "species": "Lewis's Woodpecker",
+   "sci": "Melanerpes lewis",
+   "code": "lewwoo",
+   "count": 1,
+   "location": "Golden Gate Park--Hippie Hill & Tennis Complex",
+   "locId": "L637918",
+   "county": "San Francisco",
+   "lat": 37.7696461,
+   "lng": -122.4577332,
+   "approximate": false,
+   "datetime": "2026-12-16 13:24",
+   "observer": "Jen Norris",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-17T03:18:42+00:00",
+   "photo": {
+    "file": "photos/species_lewwoo.jpg",
+    "page": "https://www.inaturalist.org/taxa/18160",
+    "credit": "(c) Ian Routley, some rights reserved (CC BY-NC-SA), uploaded by Ian Routley",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -51,7 +525,7 @@
    "approximate": false,
    "datetime": "2026-12-16 12:54",
    "observer": "Summer Lee",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -69,7 +543,7 @@
    "days_reported": 1,
    "streak": 1,
    "status": "new",
-   "reports": 4
+   "reports": 5
   },
   {
    "id": "S417546916:evegro",
@@ -98,6 +572,100 @@
     "generic": true,
     "source": "iNaturalist"
    },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S417566573:evegro",
+   "checklist": "S417566573",
+   "species": "Evening Grosbeak",
+   "sci": "Hesperiphona vespertina",
+   "code": "evegro",
+   "count": 5,
+   "location": "Shadelands Business Park, Walnut Creek, CA",
+   "locId": "L80623604",
+   "county": "Contra Costa",
+   "lat": 37.92392476759809,
+   "lng": -122.02329063866492,
+   "approximate": true,
+   "datetime": "2026-12-16 12:30",
+   "observer": "Julia Starr",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-17T03:18:42+00:00",
+   "photo": {
+    "file": "photos/species_evegro.jpg",
+    "page": "https://www.inaturalist.org/taxa/1650411",
+    "credit": "(c) jrheinen, some rights reserved (CC BY-NC), uploaded by jrheinen",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S417572016:cxbgol1",
+   "checklist": "S417572016",
+   "species": "Common x Barrow's Goldeneye (hybrid)",
+   "sci": "Bucephala clangula x islandica",
+   "code": "cxbgol1",
+   "count": 1,
+   "location": "Charleston Slough/Coast Casey Forebay",
+   "locId": "L730351",
+   "county": "Santa Clara",
+   "lat": 37.4359191,
+   "lng": -122.098918,
+   "approximate": false,
+   "datetime": "2026-12-16 12:29",
+   "observer": "Vivek Madasu",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": null,
+   "photo": null,
+   "dates": [
+    "2026-11-24",
+    "2026-12-16"
+   ],
+   "days_reported": 2,
+   "streak": 1,
+   "status": "staying",
+   "reports": 2
+  },
+  {
+   "id": "S417572016:x00629",
+   "checklist": "S417572016",
+   "species": "Blue-winged Teal x Northern Shoveler (hybrid)",
+   "sci": "Spatula discors x clypeata",
+   "code": "x00629",
+   "count": 1,
+   "location": "Charleston Slough/Coast Casey Forebay",
+   "locId": "L730351",
+   "county": "Santa Clara",
+   "lat": 37.4359191,
+   "lng": -122.098918,
+   "approximate": false,
+   "datetime": "2026-12-16 12:29",
+   "observer": "Vivek Madasu",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-17T03:18:42+00:00",
+   "photo": null,
    "dates": [
     "2026-12-16"
    ],
@@ -200,7 +768,7 @@
    "approximate": true,
    "datetime": "2026-12-16 12:00",
    "observer": "Barbara Kossy",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -270,7 +838,7 @@
    "approximate": false,
    "datetime": "2026-12-16 11:49",
    "observer": "Aaron Maizlish",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "needs"
    ],
@@ -305,7 +873,7 @@
    "approximate": true,
    "datetime": "2026-12-16 11:48",
    "observer": "Michael Long",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -364,44 +932,6 @@
    "reports": 3
   },
   {
-   "id": "S417549089:woewar1",
-   "checklist": "S417549089",
-   "species": "Worm-eating Warbler",
-   "sci": "Helmitheros vermivorum",
-   "code": "woewar1",
-   "count": 1,
-   "location": "Lafayette Park (SF Co.)",
-   "locId": "L1014322",
-   "county": "San Francisco",
-   "lat": 37.7914728,
-   "lng": -122.4273491,
-   "approximate": false,
-   "datetime": "2026-12-16 11:32",
-   "observer": "Lori Lee",
-   "confirmed": true,
-   "alerts": [
-    "needs",
-    "rare"
-   ],
-   "added": "2026-12-15T16:52:00+00:00",
-   "photo": {
-    "file": "photos/species_woewar1.jpg",
-    "page": "https://www.inaturalist.org/taxa/72912",
-    "credit": "(c) carbenoid, some rights reserved (CC BY), uploaded by carbenoid",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "days_reported": 3,
-   "streak": 3,
-   "status": "staying",
-   "reports": 42
-  },
-  {
    "id": "S417543316:bawwar",
    "checklist": "S417543316",
    "species": "Black-and-white Warbler",
@@ -438,43 +968,6 @@
    "streak": 1,
    "status": "staying",
    "reports": 5
-  },
-  {
-   "id": "S417533375:belvir",
-   "checklist": "S417533375",
-   "species": "Bell's Vireo",
-   "sci": "Vireo bellii",
-   "code": "belvir",
-   "count": 1,
-   "location": "Lafayette Park (SF Co.)",
-   "locId": "L1014322",
-   "county": "San Francisco",
-   "lat": 37.7914728,
-   "lng": -122.4273491,
-   "approximate": false,
-   "datetime": "2026-12-16 11:07",
-   "observer": "Jefferson Lee",
-   "confirmed": true,
-   "alerts": [
-    "needs",
-    "rare"
-   ],
-   "added": "2026-12-16T08:05:28+00:00",
-   "photo": {
-    "file": "photos/species_belvir.jpg",
-    "page": "https://www.inaturalist.org/taxa/17356",
-    "credit": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "days_reported": 2,
-   "streak": 2,
-   "status": "staying",
-   "reports": 58
   },
   {
    "id": "S417546208:belvir",
@@ -551,6 +1044,51 @@
    "reports": 3
   },
   {
+   "id": "S417564917:pacloo",
+   "checklist": "S417564917",
+   "species": "Pacific Loon",
+   "sci": "Gavia pacifica",
+   "code": "pacloo",
+   "count": 1,
+   "location": "Los Capitancillos Ponds",
+   "locId": "L607744",
+   "county": "Santa Clara",
+   "lat": 37.238187,
+   "lng": -121.8899632,
+   "approximate": false,
+   "datetime": "2026-12-16 11:00",
+   "observer": "Anonymous eBirder",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-06T10:31:09+00:00",
+   "photo": {
+    "file": "photos/species_pacloo.jpg",
+    "page": "https://www.inaturalist.org/taxa/4621",
+    "credit": "(c) Declan Troy, all rights reserved, uploaded by Declan Troy",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-16"
+   ],
+   "days_reported": 11,
+   "streak": 1,
+   "status": "staying",
+   "reports": 95
+  },
+  {
    "id": "S417530910:grtgra",
    "checklist": "S417530910",
    "species": "Great-tailed Grackle",
@@ -565,7 +1103,7 @@
    "approximate": false,
    "datetime": "2026-12-16 10:49",
    "observer": "George Chrisman",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -621,49 +1159,40 @@
    "reports": 1
   },
   {
-   "id": "S417558461:pacloo",
-   "checklist": "S417558461",
-   "species": "Pacific Loon",
-   "sci": "Gavia pacifica",
-   "code": "pacloo",
-   "count": 1,
-   "location": "Los Capitancillos Ponds",
-   "locId": "L607744",
-   "county": "Santa Clara",
-   "lat": 37.238187,
-   "lng": -121.8899632,
+   "id": "S417536003:purfin",
+   "checklist": "S417536003",
+   "species": "Purple Finch",
+   "sci": "Haemorhous purpureus",
+   "code": "purfin",
+   "count": 2,
+   "location": "Lake Merced--Wooden Bridge area",
+   "locId": "L1002395",
+   "county": "San Francisco",
+   "lat": 37.728044,
+   "lng": -122.4938035,
    "approximate": false,
-   "datetime": "2026-12-16 10:35",
-   "observer": "Zan Aronowitz",
-   "confirmed": true,
+   "datetime": "2026-12-16 10:34",
+   "observer": null,
+   "confirmed": false,
    "alerts": [
-    "rare"
+    "needs"
    ],
-   "added": "2026-12-06T10:31:09+00:00",
+   "added": "2026-12-09T00:49:43+00:00",
    "photo": {
-    "file": "photos/species_pacloo.jpg",
-    "page": "https://www.inaturalist.org/taxa/4621",
-    "credit": "(c) Declan Troy, all rights reserved, uploaded by Declan Troy",
+    "file": "photos/species_purfin.jpg",
+    "page": "https://www.inaturalist.org/taxa/199841",
+    "credit": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
     "generic": true,
     "source": "iNaturalist"
    },
    "dates": [
-    "2026-12-05",
-    "2026-12-06",
     "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
     "2026-12-16"
    ],
-   "days_reported": 11,
+   "days_reported": 2,
    "streak": 1,
    "status": "staying",
-   "reports": 86
+   "reports": 2
   },
   {
    "id": "S417536003:gwfgoo",
@@ -701,8 +1230,113 @@
    "reports": 1
   },
   {
-   "id": "S417532860:casfin",
-   "checklist": "S417532860",
+   "id": "S417536003:sora",
+   "checklist": "S417536003",
+   "species": "Sora",
+   "sci": "Porzana carolina",
+   "code": "sora",
+   "count": 1,
+   "location": "Lake Merced--Wooden Bridge area",
+   "locId": "L1002395",
+   "county": "San Francisco",
+   "lat": 37.728044,
+   "lng": -122.4938035,
+   "approximate": false,
+   "datetime": "2026-12-16 10:34",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-17T03:18:42+00:00",
+   "photo": {
+    "file": "photos/species_sora.jpg",
+    "page": "https://www.inaturalist.org/taxa/162",
+    "credit": "(c) BJ Stacey, all rights reserved",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S417536003:hutvir",
+   "checklist": "S417536003",
+   "species": "Hutton's Vireo",
+   "sci": "Vireo huttoni",
+   "code": "hutvir",
+   "count": 1,
+   "location": "Lake Merced--Wooden Bridge area",
+   "locId": "L1002395",
+   "county": "San Francisco",
+   "lat": 37.728044,
+   "lng": -122.4938035,
+   "approximate": false,
+   "datetime": "2026-12-16 10:34",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-17T03:18:42+00:00",
+   "photo": {
+    "file": "photos/species_hutvir.jpg",
+    "page": "https://www.inaturalist.org/taxa/17375",
+    "credit": "(c) Mason Maron, all rights reserved, uploaded by Mason Maron",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S417536003:spotow",
+   "checklist": "S417536003",
+   "species": "Spotted Towhee",
+   "sci": "Pipilo maculatus",
+   "code": "spotow",
+   "count": 1,
+   "location": "Lake Merced--Wooden Bridge area",
+   "locId": "L1002395",
+   "county": "San Francisco",
+   "lat": 37.728044,
+   "lng": -122.4938035,
+   "approximate": false,
+   "datetime": "2026-12-16 10:34",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-17T03:18:42+00:00",
+   "photo": {
+    "file": "photos/species_spotow.jpg",
+    "page": "https://www.inaturalist.org/taxa/9420",
+    "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S417563675:casfin",
+   "checklist": "S417563675",
    "species": "Cassin's Finch",
    "sci": "Haemorhous cassinii",
    "code": "casfin",
@@ -710,10 +1344,10 @@
    "location": "18762\u201318798 Bucknall Rd, Saratoga",
    "locId": "L80619269",
    "county": "Santa Clara",
-   "lat": 37.28168073668821,
-   "lng": -121.99796229438525,
+   "lat": 37.28518617755304,
+   "lng": -121.99971306956046,
    "approximate": true,
-   "datetime": "2026-12-16 10:29",
+   "datetime": "2026-12-16 10:30",
    "observer": "Anonymous eBirder",
    "confirmed": false,
    "alerts": [
@@ -733,7 +1367,7 @@
    "days_reported": 1,
    "streak": 1,
    "status": "new",
-   "reports": 1
+   "reports": 3
   },
   {
    "id": "S417537148:rethaw",
@@ -823,6 +1457,48 @@
    "streak": 1,
    "status": "staying",
    "reports": 51
+  },
+  {
+   "id": "S417535211:rebmer",
+   "checklist": "S417535211",
+   "species": "Red-breasted Merganser",
+   "sci": "Mergus serrator",
+   "code": "rebmer",
+   "count": 2,
+   "location": "Presidio--Crissy Field and Lagoon",
+   "locId": "L1004802",
+   "county": "San Francisco",
+   "lat": 37.8047658,
+   "lng": -122.4562311,
+   "approximate": false,
+   "datetime": "2026-12-16 10:26",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-02T20:45:25+00:00",
+   "photo": {
+    "file": "photos/species_rebmer.jpg",
+    "page": "https://www.inaturalist.org/taxa/6996",
+    "credit": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-01",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-09",
+    "2026-12-11",
+    "2026-12-13",
+    "2026-12-16"
+   ],
+   "days_reported": 8,
+   "streak": 1,
+   "status": "staying",
+   "reports": 11
   },
   {
    "id": "S417537349:heegul",
@@ -1196,76 +1872,6 @@
    "reports": 3
   },
   {
-   "id": "S417522579:chbchi",
-   "checklist": "S417522579",
-   "species": "Chestnut-backed Chickadee",
-   "sci": "Poecile rufescens",
-   "code": "chbchi",
-   "count": 1,
-   "location": "Haight-Ashbury - Gamble Memorial Park 37.76657, -122.44816",
-   "locId": "L39648752",
-   "county": "San Francisco",
-   "lat": 37.7664419,
-   "lng": -122.4486393,
-   "approximate": false,
-   "datetime": "2026-12-16 09:37",
-   "observer": null,
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-16T22:14:20+00:00",
-   "photo": {
-    "file": "photos/species_chbchi.jpg",
-    "page": "https://www.inaturalist.org/taxa/144820",
-    "credit": "(c) Garth Harwood, some rights reserved (CC BY), uploaded by Garth Harwood",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-16"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "new",
-   "reports": 1
-  },
-  {
-   "id": "S417522579:wesblu",
-   "checklist": "S417522579",
-   "species": "Western Bluebird",
-   "sci": "Sialia mexicana",
-   "code": "wesblu",
-   "count": 2,
-   "location": "Haight-Ashbury - Gamble Memorial Park 37.76657, -122.44816",
-   "locId": "L39648752",
-   "county": "San Francisco",
-   "lat": 37.7664419,
-   "lng": -122.4486393,
-   "approximate": false,
-   "datetime": "2026-12-16 09:37",
-   "observer": null,
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-16T22:14:20+00:00",
-   "photo": {
-    "file": "photos/species_wesblu.jpg",
-    "page": "https://www.inaturalist.org/taxa/12937",
-    "credit": "(c) uzun, some rights reserved (CC BY-NC), uploaded by uzun",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-16"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "new",
-   "reports": 1
-  },
-  {
    "id": "S417522579:amerob",
    "checklist": "S417522579",
    "species": "American Robin",
@@ -1301,12 +1907,12 @@
    "reports": 1
   },
   {
-   "id": "S417522579:houfin",
+   "id": "S417522579:chbchi",
    "checklist": "S417522579",
-   "species": "House Finch",
-   "sci": "Haemorhous mexicanus",
-   "code": "houfin",
-   "count": 2,
+   "species": "Chestnut-backed Chickadee",
+   "sci": "Poecile rufescens",
+   "code": "chbchi",
+   "count": 1,
    "location": "Haight-Ashbury - Gamble Memorial Park 37.76657, -122.44816",
    "locId": "L39648752",
    "county": "San Francisco",
@@ -1321,9 +1927,9 @@
    ],
    "added": "2026-12-16T22:14:20+00:00",
    "photo": {
-    "file": "photos/species_houfin.jpg",
-    "page": "https://www.inaturalist.org/taxa/199840",
-    "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+    "file": "photos/species_chbchi.jpg",
+    "page": "https://www.inaturalist.org/taxa/144820",
+    "credit": "(c) Garth Harwood, some rights reserved (CC BY), uploaded by Garth Harwood",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -1406,6 +2012,76 @@
    "reports": 1
   },
   {
+   "id": "S417522579:houfin",
+   "checklist": "S417522579",
+   "species": "House Finch",
+   "sci": "Haemorhous mexicanus",
+   "code": "houfin",
+   "count": 2,
+   "location": "Haight-Ashbury - Gamble Memorial Park 37.76657, -122.44816",
+   "locId": "L39648752",
+   "county": "San Francisco",
+   "lat": 37.7664419,
+   "lng": -122.4486393,
+   "approximate": false,
+   "datetime": "2026-12-16 09:37",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_houfin.jpg",
+    "page": "https://www.inaturalist.org/taxa/199840",
+    "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S417522579:wesblu",
+   "checklist": "S417522579",
+   "species": "Western Bluebird",
+   "sci": "Sialia mexicana",
+   "code": "wesblu",
+   "count": 2,
+   "location": "Haight-Ashbury - Gamble Memorial Park 37.76657, -122.44816",
+   "locId": "L39648752",
+   "county": "San Francisco",
+   "lat": 37.7664419,
+   "lng": -122.4486393,
+   "approximate": false,
+   "datetime": "2026-12-16 09:37",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_wesblu.jpg",
+    "page": "https://www.inaturalist.org/taxa/12937",
+    "credit": "(c) uzun, some rights reserved (CC BY-NC), uploaded by uzun",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
    "id": "S417522579:yerwar",
    "checklist": "S417522579",
    "species": "Yellow-rumped Warbler",
@@ -1429,115 +2105,6 @@
     "file": "photos/species_yerwar.jpg",
     "page": "https://www.inaturalist.org/taxa/145245",
     "credit": "(c) Zane Shantz, some rights reserved (CC BY-NC-ND), uploaded by Zane Shantz",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-16"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "new",
-   "reports": 1
-  },
-  {
-   "id": "S417540493:norwat",
-   "checklist": "S417540493",
-   "species": "Northern Waterthrush",
-   "sci": "Parkesia noveboracensis",
-   "code": "norwat",
-   "count": 1,
-   "location": "Ironhouse Sanitary District",
-   "locId": "L778165",
-   "county": "Contra Costa",
-   "lat": 38.0034668,
-   "lng": -121.7091578,
-   "approximate": false,
-   "datetime": "2026-12-16 09:35",
-   "observer": "William Kezer",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-02T20:45:25+00:00",
-   "photo": {
-    "file": "photos/species_norwat.jpg",
-    "page": "https://www.inaturalist.org/taxa/73149",
-    "credit": "(c) Paul B Jones, all rights reserved, uploaded by Paul B Jones",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-02",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "days_reported": 5,
-   "streak": 2,
-   "status": "staying",
-   "reports": 9
-  },
-  {
-   "id": "S417521674:comrav",
-   "checklist": "S417521674",
-   "species": "Common Raven",
-   "sci": "Corvus corax",
-   "code": "comrav",
-   "count": 1,
-   "location": "Location from alert email",
-   "locId": "L54320059",
-   "county": "San Francisco",
-   "lat": 37.763419,
-   "lng": -122.502194,
-   "approximate": false,
-   "datetime": "2026-12-16 09:30",
-   "observer": "Katherine Howard",
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-16T22:14:20+00:00",
-   "photo": {
-    "file": "photos/species_comrav.jpg",
-    "page": "https://www.inaturalist.org/taxa/8010",
-    "credit": "(c) arbyreed, some rights reserved (CC BY-NC-SA)",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-16"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "new",
-   "reports": 1
-  },
-  {
-   "id": "S417521674:pinsis",
-   "checklist": "S417521674",
-   "species": "Pine Siskin",
-   "sci": "Spinus pinus",
-   "code": "pinsis",
-   "count": 1,
-   "location": "1243 42nd Ave, San Francisco US-CA 37.76342, -122.50219",
-   "locId": "L54320059",
-   "county": "San Francisco",
-   "lat": 37.761674120289754,
-   "lng": -122.50132834013458,
-   "approximate": true,
-   "datetime": "2026-12-16 09:30",
-   "observer": null,
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-16T22:14:20+00:00",
-   "photo": {
-    "file": "photos/species_pinsis.jpg",
-    "page": "https://www.inaturalist.org/taxa/145304",
-    "credit": "(c) Mason Maron, all rights reserved, uploaded by Mason Maron",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -1585,6 +2152,41 @@
    "reports": 1
   },
   {
+   "id": "S417521674:comrav",
+   "checklist": "S417521674",
+   "species": "Common Raven",
+   "sci": "Corvus corax",
+   "code": "comrav",
+   "count": 1,
+   "location": "Location from alert email",
+   "locId": "L54320059",
+   "county": "San Francisco",
+   "lat": 37.763419,
+   "lng": -122.502194,
+   "approximate": false,
+   "datetime": "2026-12-16 09:30",
+   "observer": "Katherine Howard",
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_comrav.jpg",
+    "page": "https://www.inaturalist.org/taxa/8010",
+    "credit": "(c) arbyreed, some rights reserved (CC BY-NC-SA)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
    "id": "S417521674:orcwar",
    "checklist": "S417521674",
    "species": "Orange-crowned Warbler",
@@ -1608,6 +2210,41 @@
     "file": "photos/species_orcwar.jpg",
     "page": "https://www.inaturalist.org/taxa/979757",
     "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S417521674:pinsis",
+   "checklist": "S417521674",
+   "species": "Pine Siskin",
+   "sci": "Spinus pinus",
+   "code": "pinsis",
+   "count": 1,
+   "location": "1243 42nd Ave, San Francisco US-CA 37.76342, -122.50219",
+   "locId": "L54320059",
+   "county": "San Francisco",
+   "lat": 37.761674120289754,
+   "lng": -122.50132834013458,
+   "approximate": true,
+   "datetime": "2026-12-16 09:30",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_pinsis.jpg",
+    "page": "https://www.inaturalist.org/taxa/145304",
+    "credit": "(c) Mason Maron, all rights reserved, uploaded by Mason Maron",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -1673,11 +2310,11 @@
    "reports": 47
   },
   {
-   "id": "S417525663:redcro2",
+   "id": "S417525663:redcro",
    "checklist": "S417525663",
-   "species": "Red Crossbill (Ponderosa Pine or type 2)",
+   "species": "Red Crossbill",
    "sci": "Loxia curvirostra",
-   "code": "redcro2",
+   "code": "redcro",
    "count": 2,
    "location": "Golden Gate Park--McLaren Lodge/Horseshoe Pits/Northeast Entrance",
    "locId": "L1459294",
@@ -1686,27 +2323,30 @@
    "lng": -122.4551675,
    "approximate": false,
    "datetime": "2026-12-16 09:26",
-   "observer": "Rajan Rao",
+   "observer": null,
    "confirmed": true,
    "alerts": [
     "needs",
     "rare"
    ],
-   "added": "2026-12-16T22:14:20+00:00",
+   "added": null,
    "photo": {
-    "file": "photos/species_redcro2.jpg",
+    "file": "photos/species_redcro.jpg",
     "page": "https://www.inaturalist.org/taxa/10411",
     "credit": "(c) Tom_Reichner, all rights reserved, uploaded by Tom_Reichner",
     "generic": true,
     "source": "iNaturalist"
    },
    "dates": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-27",
     "2026-12-16"
    ],
-   "days_reported": 1,
+   "days_reported": 4,
    "streak": 1,
-   "status": "new",
-   "reports": 1
+   "status": "staying",
+   "reports": 4
   },
   {
    "id": "S417525663:bawwar",
@@ -1733,6 +2373,42 @@
     "file": "photos/species_bawwar.jpg",
     "page": "https://www.inaturalist.org/taxa/10286",
     "credit": "(c) Holly Merker, some rights reserved (CC BY-NC), uploaded by Holly Merker",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S417525663:redcro2",
+   "checklist": "S417525663",
+   "species": "Red Crossbill (Ponderosa Pine or type 2)",
+   "sci": "Loxia curvirostra",
+   "code": "redcro2",
+   "count": 2,
+   "location": "Golden Gate Park--McLaren Lodge/Horseshoe Pits/Northeast Entrance",
+   "locId": "L1459294",
+   "county": "San Francisco",
+   "lat": 37.7732555,
+   "lng": -122.4551675,
+   "approximate": false,
+   "datetime": "2026-12-16 09:26",
+   "observer": "Rajan Rao",
+   "confirmed": true,
+   "alerts": [
+    "needs",
+    "rare"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_redcro2.jpg",
+    "page": "https://www.inaturalist.org/taxa/10411",
+    "credit": "(c) Tom_Reichner, all rights reserved, uploaded by Tom_Reichner",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -1781,11 +2457,11 @@
    "reports": 2
   },
   {
-   "id": "S417521594:rethaw",
+   "id": "S417521594:eursta",
    "checklist": "S417521594",
-   "species": "Red-tailed Hawk",
-   "sci": "Buteo jamaicensis",
-   "code": "rethaw",
+   "species": "European Starling",
+   "sci": "Sturnus vulgaris",
+   "code": "eursta",
    "count": 1,
    "location": "Alamo Square",
    "locId": "L750493",
@@ -1801,9 +2477,9 @@
    ],
    "added": "2026-12-16T22:14:20+00:00",
    "photo": {
-    "file": "photos/species_rethaw.jpg",
-    "page": "https://www.inaturalist.org/taxa/5212",
-    "credit": "(c) Craig K. Hunt, some rights reserved (CC BY-NC), uploaded by Craig K. Hunt",
+    "file": "photos/species_eursta.jpg",
+    "page": "https://www.inaturalist.org/taxa/14850",
+    "credit": "(c) Fran Wiesner, some rights reserved (CC BY-NC-ND), uploaded by Fran Wiesner",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -1851,6 +2527,41 @@
    "reports": 1
   },
   {
+   "id": "S417521594:purfin",
+   "checklist": "S417521594",
+   "species": "Purple Finch",
+   "sci": "Haemorhous purpureus",
+   "code": "purfin",
+   "count": 8,
+   "location": "Alamo Square",
+   "locId": "L750493",
+   "county": "San Francisco",
+   "lat": 37.776244,
+   "lng": -122.4355888,
+   "approximate": false,
+   "datetime": "2026-12-16 09:24",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_purfin.jpg",
+    "page": "https://www.inaturalist.org/taxa/199841",
+    "credit": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
    "id": "S417521594:pygnut",
    "checklist": "S417521594",
    "species": "Pygmy Nuthatch",
@@ -1886,11 +2597,11 @@
    "reports": 1
   },
   {
-   "id": "S417521594:eursta",
+   "id": "S417521594:rethaw",
    "checklist": "S417521594",
-   "species": "European Starling",
-   "sci": "Sturnus vulgaris",
-   "code": "eursta",
+   "species": "Red-tailed Hawk",
+   "sci": "Buteo jamaicensis",
+   "code": "rethaw",
    "count": 1,
    "location": "Alamo Square",
    "locId": "L750493",
@@ -1906,44 +2617,9 @@
    ],
    "added": "2026-12-16T22:14:20+00:00",
    "photo": {
-    "file": "photos/species_eursta.jpg",
-    "page": "https://www.inaturalist.org/taxa/14850",
-    "credit": "(c) Fran Wiesner, some rights reserved (CC BY-NC-ND), uploaded by Fran Wiesner",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-16"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "new",
-   "reports": 1
-  },
-  {
-   "id": "S417521594:purfin",
-   "checklist": "S417521594",
-   "species": "Purple Finch",
-   "sci": "Haemorhous purpureus",
-   "code": "purfin",
-   "count": 8,
-   "location": "Alamo Square",
-   "locId": "L750493",
-   "county": "San Francisco",
-   "lat": 37.776244,
-   "lng": -122.4355888,
-   "approximate": false,
-   "datetime": "2026-12-16 09:24",
-   "observer": null,
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-16T22:14:20+00:00",
-   "photo": {
-    "file": "photos/species_purfin.jpg",
-    "page": "https://www.inaturalist.org/taxa/199841",
-    "credit": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
+    "file": "photos/species_rethaw.jpg",
+    "page": "https://www.inaturalist.org/taxa/5212",
+    "credit": "(c) Craig K. Hunt, some rights reserved (CC BY-NC), uploaded by Craig K. Hunt",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -2073,12 +2749,12 @@
    "reports": 21
   },
   {
-   "id": "S417517772:rempar",
+   "id": "S417517772:brebla",
    "checklist": "S417517772",
-   "species": "Red-masked Parakeet",
-   "sci": "Psittacara erythrogenys",
-   "code": "rempar",
-   "count": 2,
+   "species": "Brewer's Blackbird",
+   "sci": "Euphagus cyanocephalus",
+   "code": "brebla",
+   "count": 1,
    "location": "Golden Gate Park--Panhandle west of Masonic Ave.",
    "locId": "L1092588",
    "county": "San Francisco",
@@ -2086,16 +2762,16 @@
    "lng": -122.4488926,
    "approximate": false,
    "datetime": "2026-12-16 09:18",
-   "observer": "Rajan Rao",
+   "observer": null,
    "confirmed": false,
    "alerts": [
     "needs"
    ],
    "added": "2026-12-16T22:14:20+00:00",
    "photo": {
-    "file": "photos/species_rempar.jpg",
-    "page": "https://www.inaturalist.org/taxa/367572",
-    "credit": "(c) Tom Benson, some rights reserved (CC BY-NC-ND)",
+    "file": "photos/species_brebla.jpg",
+    "page": "https://www.inaturalist.org/taxa/10325",
+    "credit": "(c) J. N. Stuart, all rights reserved, uploaded by J. N. Stuart",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -2143,6 +2819,41 @@
    "reports": 1
   },
   {
+   "id": "S417517772:rempar",
+   "checklist": "S417517772",
+   "species": "Red-masked Parakeet",
+   "sci": "Psittacara erythrogenys",
+   "code": "rempar",
+   "count": 2,
+   "location": "Golden Gate Park--Panhandle west of Masonic Ave.",
+   "locId": "L1092588",
+   "county": "San Francisco",
+   "lat": 37.7722073,
+   "lng": -122.4488926,
+   "approximate": false,
+   "datetime": "2026-12-16 09:18",
+   "observer": "Rajan Rao",
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_rempar.jpg",
+    "page": "https://www.inaturalist.org/taxa/367572",
+    "credit": "(c) Tom Benson, some rights reserved (CC BY-NC-ND)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
    "id": "S417517772:rewbla",
    "checklist": "S417517772",
    "species": "Red-winged Blackbird",
@@ -2178,29 +2889,29 @@
    "reports": 1
   },
   {
-   "id": "S417517772:brebla",
-   "checklist": "S417517772",
-   "species": "Brewer's Blackbird",
-   "sci": "Euphagus cyanocephalus",
-   "code": "brebla",
-   "count": 1,
-   "location": "Golden Gate Park--Panhandle west of Masonic Ave.",
-   "locId": "L1092588",
+   "id": "S417534694:batpig1",
+   "checklist": "S417534694",
+   "species": "Band-tailed Pigeon",
+   "sci": "Patagioenas fasciata",
+   "code": "batpig1",
+   "count": 2,
+   "location": "Lafayette Park (SF Co.)",
+   "locId": "L1014322",
    "county": "San Francisco",
-   "lat": 37.7722073,
-   "lng": -122.4488926,
+   "lat": 37.7914728,
+   "lng": -122.4273491,
    "approximate": false,
-   "datetime": "2026-12-16 09:18",
+   "datetime": "2026-12-16 09:08",
    "observer": null,
    "confirmed": false,
    "alerts": [
     "needs"
    ],
-   "added": "2026-12-16T22:14:20+00:00",
+   "added": "2026-12-17T03:18:42+00:00",
    "photo": {
-    "file": "photos/species_brebla.jpg",
-    "page": "https://www.inaturalist.org/taxa/10325",
-    "credit": "(c) J. N. Stuart, all rights reserved, uploaded by J. N. Stuart",
+    "file": "photos/species_batpig1.jpg",
+    "page": "https://www.inaturalist.org/taxa/3108",
+    "credit": "(c) Paul Fenwick, some rights reserved (CC BY-NC), uploaded by Paul Fenwick",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -2432,6 +3143,41 @@
    "streak": 1,
    "status": "staying",
    "reports": 2
+  },
+  {
+   "id": "S417579499:swaspa",
+   "checklist": "S417579499",
+   "species": "Swamp Sparrow",
+   "sci": "Melospiza georgiana",
+   "code": "swaspa",
+   "count": 1,
+   "location": "Marsh Creek Reservoir",
+   "locId": "L616414",
+   "county": "Contra Costa",
+   "lat": 37.8865056,
+   "lng": -121.7255974,
+   "approximate": false,
+   "datetime": "2026-12-16 08:00",
+   "observer": "Alan Bade",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-17T03:18:42+00:00",
+   "photo": {
+    "file": "photos/species_swaspa.jpg",
+    "page": "https://www.inaturalist.org/taxa/9096",
+    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
   },
   {
    "id": "S417515467:pacloo",
@@ -2684,41 +3430,6 @@
    "reports": 1
   },
   {
-   "id": "S417516819:pacwre1",
-   "checklist": "S417516819",
-   "species": "Pacific Wren",
-   "sci": "Nannus pacificus",
-   "code": "pacwre1",
-   "count": 1,
-   "location": "Lafayette Park (SF Co.)",
-   "locId": "L1014322",
-   "county": "San Francisco",
-   "lat": 37.7914728,
-   "lng": -122.4273491,
-   "approximate": false,
-   "datetime": "2026-12-16 07:18",
-   "observer": null,
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-16T22:14:20+00:00",
-   "photo": {
-    "file": "photos/species_pacwre1.jpg",
-    "page": "https://www.inaturalist.org/taxa/1720021",
-    "credit": "(c) Judd Patterson, all rights reserved, uploaded by Judd Patterson",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-16"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "new",
-   "reports": 1
-  },
-  {
    "id": "S417516819:houspa",
    "checklist": "S417516819",
    "species": "House Sparrow",
@@ -2742,6 +3453,41 @@
     "file": "photos/species_houspa.jpg",
     "page": "https://www.inaturalist.org/taxa/13858",
     "credit": "(c) Ximo Galarza, some rights reserved (CC BY-NC-SA)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S417516819:pacwre1",
+   "checklist": "S417516819",
+   "species": "Pacific Wren",
+   "sci": "Nannus pacificus",
+   "code": "pacwre1",
+   "count": 1,
+   "location": "Lafayette Park (SF Co.)",
+   "locId": "L1014322",
+   "county": "San Francisco",
+   "lat": 37.7914728,
+   "lng": -122.4273491,
+   "approximate": false,
+   "datetime": "2026-12-16 07:18",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_pacwre1.jpg",
+    "page": "https://www.inaturalist.org/taxa/1720021",
+    "credit": "(c) Judd Patterson, all rights reserved, uploaded by Judd Patterson",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -2824,6 +3570,79 @@
    "reports": 1
   },
   {
+   "id": "S417580466:caster1",
+   "checklist": "S417580466",
+   "species": "Caspian Tern",
+   "sci": "Hydroprogne caspia",
+   "code": "caster1",
+   "count": 2,
+   "location": "Holland Tract",
+   "locId": "L593832",
+   "county": "Contra Costa",
+   "lat": 37.9751239,
+   "lng": -121.58638,
+   "approximate": false,
+   "datetime": "2026-12-16 06:54",
+   "observer": "Vicky Atkinson",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": null,
+   "photo": {
+    "file": "photos/species_caster1.jpg",
+    "page": "https://www.inaturalist.org/taxa/144537",
+    "credit": "(c) Jef-B, some rights reserved (CC BY-NC), uploaded by Jef-B",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-25",
+    "2026-12-08",
+    "2026-12-13",
+    "2026-12-16"
+   ],
+   "days_reported": 4,
+   "streak": 1,
+   "status": "staying",
+   "reports": 6
+  },
+  {
+   "id": "S417578432:swahaw",
+   "checklist": "S417578432",
+   "species": "Swainson's Hawk",
+   "sci": "Buteo swainsoni",
+   "code": "swahaw",
+   "count": 1,
+   "location": "Holland Tract",
+   "locId": "L593832",
+   "county": "Contra Costa",
+   "lat": 37.9751239,
+   "lng": -121.58638,
+   "approximate": false,
+   "datetime": "2026-12-16 06:54",
+   "observer": "Chris Ortega",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-17T03:18:42+00:00",
+   "photo": {
+    "file": "photos/species_swahaw.jpg",
+    "page": "https://www.inaturalist.org/taxa/5196",
+    "credit": "(c) Gordon Dietzman, all rights reserved, uploaded by Gordon Dietzman",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 3
+  },
+  {
    "id": "S417505667:haiwoo",
    "checklist": "S417505667",
    "species": "Hairy Woodpecker",
@@ -2860,11 +3679,11 @@
    "reports": 2
   },
   {
-   "id": "S417505667:dowwoo",
+   "id": "S417505667:brncre",
    "checklist": "S417505667",
-   "species": "Downy Woodpecker",
-   "sci": "Dryobates pubescens",
-   "code": "dowwoo",
+   "species": "Brown Creeper",
+   "sci": "Certhia americana",
+   "code": "brncre",
    "count": 2,
    "location": "Buena Vista Park (SF Co.)",
    "locId": "L508074",
@@ -2880,9 +3699,9 @@
    ],
    "added": "2026-12-16T22:14:20+00:00",
    "photo": {
-    "file": "photos/species_dowwoo.jpg",
-    "page": "https://www.inaturalist.org/taxa/792988",
-    "credit": "(c) C\u00e9sar Andr\u00e9s Castillo, all rights reserved, uploaded by C\u00e9sar Andr\u00e9s Castillo",
+    "file": "photos/species_brncre.jpg",
+    "page": "https://www.inaturalist.org/taxa/7458",
+    "credit": "(c) Cynthia Crawford, all rights reserved, uploaded by Cynthia Crawford",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -2930,11 +3749,11 @@
    "reports": 1
   },
   {
-   "id": "S417505667:brncre",
+   "id": "S417505667:dowwoo",
    "checklist": "S417505667",
-   "species": "Brown Creeper",
-   "sci": "Certhia americana",
-   "code": "brncre",
+   "species": "Downy Woodpecker",
+   "sci": "Dryobates pubescens",
+   "code": "dowwoo",
    "count": 2,
    "location": "Buena Vista Park (SF Co.)",
    "locId": "L508074",
@@ -2950,9 +3769,9 @@
    ],
    "added": "2026-12-16T22:14:20+00:00",
    "photo": {
-    "file": "photos/species_brncre.jpg",
-    "page": "https://www.inaturalist.org/taxa/7458",
-    "credit": "(c) Cynthia Crawford, all rights reserved, uploaded by Cynthia Crawford",
+    "file": "photos/species_dowwoo.jpg",
+    "page": "https://www.inaturalist.org/taxa/792988",
+    "credit": "(c) C\u00e9sar Andr\u00e9s Castillo, all rights reserved, uploaded by C\u00e9sar Andr\u00e9s Castillo",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -3560,6 +4379,41 @@
    "reports": 7
   },
   {
+   "id": "S417412358:belkin1",
+   "checklist": "S417412358",
+   "species": "Belted Kingfisher",
+   "sci": "Megaceryle alcyon",
+   "code": "belkin1",
+   "count": 1,
+   "location": "Golden Gate Park--Chain of Lakes",
+   "locId": "L868295",
+   "county": "San Francisco",
+   "lat": 37.76872,
+   "lng": -122.5010347,
+   "approximate": false,
+   "datetime": "2026-12-15 15:57",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_belkin1.jpg",
+    "page": "https://www.inaturalist.org/taxa/2548",
+    "credit": "(c) Dave Roberts, some rights reserved (CC BY-NC), uploaded by Dave Roberts",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-15"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
+  {
    "id": "S417412358:buffle",
    "checklist": "S417412358",
    "species": "Bufflehead",
@@ -3583,76 +4437,6 @@
     "file": "photos/species_buffle.jpg",
     "page": "https://www.inaturalist.org/taxa/6993",
     "credit": "(c) ivanparr, all rights reserved, uploaded by ivanparr",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-15"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
-  },
-  {
-   "id": "S417412358:hoomer",
-   "checklist": "S417412358",
-   "species": "Hooded Merganser",
-   "sci": "Lophodytes cucullatus",
-   "code": "hoomer",
-   "count": 3,
-   "location": "Golden Gate Park--Chain of Lakes",
-   "locId": "L868295",
-   "county": "San Francisco",
-   "lat": 37.76872,
-   "lng": -122.5010347,
-   "approximate": false,
-   "datetime": "2026-12-15 15:57",
-   "observer": null,
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-16T22:14:20+00:00",
-   "photo": {
-    "file": "photos/species_hoomer.jpg",
-    "page": "https://www.inaturalist.org/taxa/7109",
-    "credit": "(c) Jason Stovin, some rights reserved (CC BY-NC), uploaded by Jason Stovin",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-15"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
-  },
-  {
-   "id": "S417412358:snoegr",
-   "checklist": "S417412358",
-   "species": "Snowy Egret",
-   "sci": "Egretta thula",
-   "code": "snoegr",
-   "count": 1,
-   "location": "Golden Gate Park--Chain of Lakes",
-   "locId": "L868295",
-   "county": "San Francisco",
-   "lat": 37.76872,
-   "lng": -122.5010347,
-   "approximate": false,
-   "datetime": "2026-12-15 15:57",
-   "observer": null,
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-16T22:14:20+00:00",
-   "photo": {
-    "file": "photos/species_snoegr.jpg",
-    "page": "https://www.inaturalist.org/taxa/4940",
-    "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -3735,11 +4519,46 @@
    "reports": 1
   },
   {
-   "id": "S417412358:belkin1",
+   "id": "S417412358:hoomer",
    "checklist": "S417412358",
-   "species": "Belted Kingfisher",
-   "sci": "Megaceryle alcyon",
-   "code": "belkin1",
+   "species": "Hooded Merganser",
+   "sci": "Lophodytes cucullatus",
+   "code": "hoomer",
+   "count": 3,
+   "location": "Golden Gate Park--Chain of Lakes",
+   "locId": "L868295",
+   "county": "San Francisco",
+   "lat": 37.76872,
+   "lng": -122.5010347,
+   "approximate": false,
+   "datetime": "2026-12-15 15:57",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_hoomer.jpg",
+    "page": "https://www.inaturalist.org/taxa/7109",
+    "credit": "(c) Jason Stovin, some rights reserved (CC BY-NC), uploaded by Jason Stovin",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-15"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
+  {
+   "id": "S417412358:snoegr",
+   "checklist": "S417412358",
+   "species": "Snowy Egret",
+   "sci": "Egretta thula",
+   "code": "snoegr",
    "count": 1,
    "location": "Golden Gate Park--Chain of Lakes",
    "locId": "L868295",
@@ -3755,9 +4574,9 @@
    ],
    "added": "2026-12-16T22:14:20+00:00",
    "photo": {
-    "file": "photos/species_belkin1.jpg",
-    "page": "https://www.inaturalist.org/taxa/2548",
-    "credit": "(c) Dave Roberts, some rights reserved (CC BY-NC), uploaded by Dave Roberts",
+    "file": "photos/species_snoegr.jpg",
+    "page": "https://www.inaturalist.org/taxa/4940",
+    "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -3879,6 +4698,41 @@
    "reports": 1
   },
   {
+   "id": "S417545256:sonspa4",
+   "checklist": "S417545256",
+   "species": "Song Sparrow (Pacific Northwest)",
+   "sci": "Melospiza melodia",
+   "code": "sonspa4",
+   "count": 1,
+   "location": "Pillar Point Harbor--West Point Ave. Riparian areas,  Freshwater Pond trails,  includes Maverick's Beach",
+   "locId": "L785035",
+   "county": "San Mateo",
+   "lat": 37.5018956,
+   "lng": -122.4967432,
+   "approximate": false,
+   "datetime": "2026-12-15 15:20",
+   "observer": "Malia DeFelice",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_sonspa4.jpg",
+    "page": "https://www.inaturalist.org/taxa/9100",
+    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-15"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 2
+  },
+  {
    "id": "S417401582:bnhcow",
    "checklist": "S417401582",
    "species": "Brown-headed Cowbird",
@@ -3912,41 +4766,6 @@
    "streak": 1,
    "status": "maybe",
    "reports": 1
-  },
-  {
-   "id": "S417545256:sonspa4",
-   "checklist": "S417545256",
-   "species": "Song Sparrow (Pacific Northwest)",
-   "sci": "Melospiza melodia",
-   "code": "sonspa4",
-   "count": 1,
-   "location": "Pillar Point Harbor--West Point Ave. Riparian areas,  Freshwater Pond trails,  includes Maverick's Beach",
-   "locId": "L785035",
-   "county": "San Mateo",
-   "lat": 37.5018956,
-   "lng": -122.4967432,
-   "approximate": false,
-   "datetime": "2026-12-15 15:20",
-   "observer": "Malia DeFelice",
-   "confirmed": false,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-16T22:14:20+00:00",
-   "photo": {
-    "file": "photos/species_sonspa4.jpg",
-    "page": "https://www.inaturalist.org/taxa/9100",
-    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-15"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 2
   },
   {
    "id": "S417407837:blksco2",
@@ -4204,43 +5023,6 @@
    "reports": 1
   },
   {
-   "id": "S417432178:royter1",
-   "checklist": "S417432178",
-   "species": "Royal Tern",
-   "sci": "Thalasseus maximus",
-   "code": "royter1",
-   "count": 5,
-   "location": "San Gregorio SB",
-   "locId": "L474504",
-   "county": "San Mateo",
-   "lat": 37.3242363,
-   "lng": -122.4000549,
-   "approximate": false,
-   "datetime": "2026-12-15 14:29",
-   "observer": "Adam Burnett",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-08T05:42:22+00:00",
-   "photo": {
-    "file": "photos/species_royter1.jpg",
-    "page": "https://www.inaturalist.org/taxa/144539",
-    "credit": "(c) Omar Del Toro, some rights reserved (CC BY-NC), uploaded by Omar Del Toro",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-07",
-    "2026-12-10",
-    "2026-12-15"
-   ],
-   "days_reported": 3,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 3
-  },
-  {
    "id": "S417520141:norgan",
    "checklist": "S417520141",
    "species": "Northern Gannet",
@@ -4255,7 +5037,7 @@
    "approximate": false,
    "datetime": "2026-12-15 14:22",
    "observer": "Joshua Stacy",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -4622,6 +5404,41 @@
    "reports": 18
   },
   {
+   "id": "S417579216:yelwar1",
+   "checklist": "S417579216",
+   "species": "Northern Yellow Warbler",
+   "sci": "Setophaga aestiva",
+   "code": "yelwar1",
+   "count": 1,
+   "location": "Anza Lagoon and Bay Trails access",
+   "locId": "L3267660",
+   "county": "San Mateo",
+   "lat": 37.5915194,
+   "lng": -122.3436856,
+   "approximate": false,
+   "datetime": "2026-12-15 12:44",
+   "observer": "Sam Talarigo",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-17T03:18:42+00:00",
+   "photo": {
+    "file": "photos/species_yelwar1.jpg",
+    "page": "https://www.inaturalist.org/taxa/1188207",
+    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-15"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
+  {
    "id": "S417377101:evegro",
    "checklist": "S417377101",
    "species": "Evening Grosbeak",
@@ -4712,41 +5529,6 @@
    "reports": 3
   },
   {
-   "id": "S417431590:reshaw",
-   "checklist": "S417431590",
-   "species": "Red-shouldered Hawk",
-   "sci": "Buteo lineatus",
-   "code": "reshaw",
-   "count": 1,
-   "location": "Fort Funston - for long traveling lists - use specific hotspot where appropriate",
-   "locId": "L266117",
-   "county": "San Francisco",
-   "lat": 37.7187559,
-   "lng": -122.5028394,
-   "approximate": false,
-   "datetime": "2026-12-15 12:14",
-   "observer": "N Pifari",
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-16T22:14:20+00:00",
-   "photo": {
-    "file": "photos/species_reshaw.jpg",
-    "page": "https://www.inaturalist.org/taxa/5206",
-    "credit": "(c) spinomaly, some rights reserved (CC BY-NC)",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-15"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
-  },
-  {
    "id": "S417396951:comrav",
    "checklist": "S417396951",
    "species": "Common Raven",
@@ -4805,6 +5587,41 @@
     "file": "photos/species_rebnut.jpg",
     "page": "https://www.inaturalist.org/taxa/14823",
     "credit": "(c) Erika Mitchell, some rights reserved (CC BY-NC), uploaded by Erika Mitchell",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-15"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
+  {
+   "id": "S417431590:reshaw",
+   "checklist": "S417431590",
+   "species": "Red-shouldered Hawk",
+   "sci": "Buteo lineatus",
+   "code": "reshaw",
+   "count": 1,
+   "location": "Fort Funston - for long traveling lists - use specific hotspot where appropriate",
+   "locId": "L266117",
+   "county": "San Francisco",
+   "lat": 37.7187559,
+   "lng": -122.5028394,
+   "approximate": false,
+   "datetime": "2026-12-15 12:14",
+   "observer": "N Pifari",
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_reshaw.jpg",
+    "page": "https://www.inaturalist.org/taxa/5206",
+    "credit": "(c) spinomaly, some rights reserved (CC BY-NC)",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -6436,52 +7253,6 @@
    "reports": 8
   },
   {
-   "id": "S417393827:mouplo",
-   "checklist": "S417393827",
-   "species": "Mountain Plover",
-   "sci": "Anarhynchus montanus",
-   "code": "mouplo",
-   "count": 1,
-   "location": "Pt. Reyes--Abbotts Lagoon",
-   "locId": "L218324",
-   "county": "Marin",
-   "lat": 38.1190611,
-   "lng": -122.9522467,
-   "approximate": false,
-   "datetime": "2026-12-15 08:36",
-   "observer": "larry nigro",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-11-27T23:54:26+00:00",
-   "photo": {
-    "file": "photos/species_mouplo.jpg",
-    "page": "https://www.inaturalist.org/taxa/1505648",
-    "credit": "(c) Will Sweet, all rights reserved, uploaded by Will Sweet",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-27",
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-10",
-    "2026-12-12",
-    "2026-12-15"
-   ],
-   "days_reported": 12,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 42
-  },
-  {
    "id": "S417336317:reshaw",
    "checklist": "S417336317",
    "species": "Red-shouldered Hawk",
@@ -7082,77 +7853,6 @@
    "reports": 1
   },
   {
-   "id": "S417380125:rosgoo",
-   "checklist": "S417380125",
-   "species": "Ross's Goose",
-   "sci": "Anser rossii",
-   "code": "rosgoo",
-   "count": 1,
-   "location": "Warm Water Cove Park",
-   "locId": "L1027305",
-   "county": "San Francisco",
-   "lat": 37.7539548,
-   "lng": -122.382921,
-   "approximate": false,
-   "datetime": "2026-12-15 07:35",
-   "observer": null,
-   "confirmed": true,
-   "alerts": [
-    "needs",
-    "rare"
-   ],
-   "added": "2026-12-16T08:05:28+00:00",
-   "photo": {
-    "file": "photos/species_rosgoo.jpg",
-    "page": "https://www.inaturalist.org/taxa/558427",
-    "credit": "(c) Andrew Cannizzaro, some rights reserved (CC BY), uploaded by Andrew Cannizzaro",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-15"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
-  },
-  {
-   "id": "S417380125:retloo",
-   "checklist": "S417380125",
-   "species": "Red-throated Loon",
-   "sci": "Gavia stellata",
-   "code": "retloo",
-   "count": 1,
-   "location": "Warm Water Cove Park",
-   "locId": "L1027305",
-   "county": "San Francisco",
-   "lat": 37.7539548,
-   "lng": -122.382921,
-   "approximate": false,
-   "datetime": "2026-12-15 07:35",
-   "observer": null,
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-16T22:14:20+00:00",
-   "photo": {
-    "file": "photos/species_retloo.jpg",
-    "page": "https://www.inaturalist.org/taxa/4627",
-    "credit": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-15"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
-  },
-  {
    "id": "S417380125:pelcor",
    "checklist": "S417380125",
    "species": "Pelagic Cormorant",
@@ -7211,6 +7911,77 @@
     "file": "photos/species_perfal.jpg",
     "page": "https://www.inaturalist.org/taxa/4647",
     "credit": "(c) nautiboy, some rights reserved (CC BY-NC)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-15"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
+  {
+   "id": "S417380125:retloo",
+   "checklist": "S417380125",
+   "species": "Red-throated Loon",
+   "sci": "Gavia stellata",
+   "code": "retloo",
+   "count": 1,
+   "location": "Warm Water Cove Park",
+   "locId": "L1027305",
+   "county": "San Francisco",
+   "lat": 37.7539548,
+   "lng": -122.382921,
+   "approximate": false,
+   "datetime": "2026-12-15 07:35",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-16T22:14:20+00:00",
+   "photo": {
+    "file": "photos/species_retloo.jpg",
+    "page": "https://www.inaturalist.org/taxa/4627",
+    "credit": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-15"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
+  {
+   "id": "S417380125:rosgoo",
+   "checklist": "S417380125",
+   "species": "Ross's Goose",
+   "sci": "Anser rossii",
+   "code": "rosgoo",
+   "count": 1,
+   "location": "Warm Water Cove Park",
+   "locId": "L1027305",
+   "county": "San Francisco",
+   "lat": 37.7539548,
+   "lng": -122.382921,
+   "approximate": false,
+   "datetime": "2026-12-15 07:35",
+   "observer": null,
+   "confirmed": true,
+   "alerts": [
+    "needs",
+    "rare"
+   ],
+   "added": "2026-12-16T08:05:28+00:00",
+   "photo": {
+    "file": "photos/species_rosgoo.jpg",
+    "page": "https://www.inaturalist.org/taxa/558427",
+    "credit": "(c) Andrew Cannizzaro, some rights reserved (CC BY), uploaded by Andrew Cannizzaro",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -7671,49 +8442,6 @@
    "streak": 1,
    "status": "gone",
    "reports": 1
-  },
-  {
-   "id": "S417229333:marmur",
-   "checklist": "S417229333",
-   "species": "Marbled Murrelet",
-   "sci": "Brachyramphus marmoratus",
-   "code": "marmur",
-   "count": 1,
-   "location": "Vincent Park (please do not include Stege Marsh/Meeker Slough!)",
-   "locId": "L1787493",
-   "county": "Contra Costa",
-   "lat": 37.908401,
-   "lng": -122.3509431,
-   "approximate": false,
-   "datetime": "2026-12-14 16:25",
-   "observer": "John Toldi",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-07T04:19:43+00:00",
-   "photo": {
-    "file": "photos/species_marmur.jpg",
-    "page": "https://www.inaturalist.org/taxa/4531",
-    "credit": "(c) connordunlap, some rights reserved (CC BY-NC), uploaded by connordunlap",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14"
-   ],
-   "days_reported": 9,
-   "streak": 9,
-   "status": "gone",
-   "reports": 68
   },
   {
    "id": "S417230622:blkski",
@@ -12876,6 +13604,42 @@
    "reports": 1
   },
   {
+   "id": "S417052362:rinduc",
+   "checklist": "S417052362",
+   "species": "Ring-necked Duck",
+   "sci": "Aythya collaris",
+   "code": "rinduc",
+   "count": 1,
+   "location": "Golden Gate Park--Middle Lake",
+   "locId": "L743012",
+   "county": "San Francisco",
+   "lat": 37.7675386,
+   "lng": -122.4995971,
+   "approximate": false,
+   "datetime": "2026-12-13 15:37",
+   "observer": "Eddie Bartley",
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-14T22:52:45+00:00",
+   "photo": {
+    "file": "photos/species_rinduc.jpg",
+    "page": "https://www.inaturalist.org/taxa/7044",
+    "credit": "(c) mattbuckingham, all rights reserved, uploaded by mattbuckingham",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "days_reported": 2,
+   "streak": 2,
+   "status": "gone",
+   "reports": 3
+  },
+  {
    "id": "S417038570:towsol",
    "checklist": "S417038570",
    "species": "Townsend's Solitaire",
@@ -12979,42 +13743,6 @@
    "streak": 1,
    "status": "gone",
    "reports": 1
-  },
-  {
-   "id": "S417052362:rinduc",
-   "checklist": "S417052362",
-   "species": "Ring-necked Duck",
-   "sci": "Aythya collaris",
-   "code": "rinduc",
-   "count": 1,
-   "location": "Golden Gate Park--Middle Lake",
-   "locId": "L743012",
-   "county": "San Francisco",
-   "lat": 37.7675386,
-   "lng": -122.4995971,
-   "approximate": false,
-   "datetime": "2026-12-13 15:37",
-   "observer": "Eddie Bartley",
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-14T22:52:45+00:00",
-   "photo": {
-    "file": "photos/species_rinduc.jpg",
-    "page": "https://www.inaturalist.org/taxa/7044",
-    "credit": "(c) mattbuckingham, all rights reserved, uploaded by mattbuckingham",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "days_reported": 2,
-   "streak": 2,
-   "status": "gone",
-   "reports": 3
   },
   {
    "id": "S417040288:snoegr",
@@ -13714,53 +14442,6 @@
    "streak": 1,
    "status": "gone",
    "reports": 1
-  },
-  {
-   "id": "S417052246:royter1",
-   "checklist": "S417052246",
-   "species": "Royal Tern",
-   "sci": "Thalasseus maximus",
-   "code": "royter1",
-   "count": 2,
-   "location": "Gazos Creek Beach -- west of Hwy 1 only",
-   "locId": "L726597",
-   "county": "San Mateo",
-   "lat": 37.1664418,
-   "lng": -122.3617825,
-   "approximate": false,
-   "datetime": "2026-12-13 13:21",
-   "observer": "Eliza Wein",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": null,
-   "photo": {
-    "file": "photos/species_royter1.jpg",
-    "page": "https://www.inaturalist.org/taxa/144539",
-    "credit": "(c) Omar Del Toro, some rights reserved (CC BY-NC), uploaded by Omar Del Toro",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-22",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-28",
-    "2026-12-01",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "days_reported": 13,
-   "streak": 5,
-   "status": "gone",
-   "reports": 24
   },
   {
    "id": "S417025912:chispa",
@@ -16287,47 +16968,6 @@
    "reports": 1
   },
   {
-   "id": "S416993025:rebmer",
-   "checklist": "S416993025",
-   "species": "Red-breasted Merganser",
-   "sci": "Mergus serrator",
-   "code": "rebmer",
-   "count": 2,
-   "location": "Presidio--Crissy Field and Lagoon",
-   "locId": "L1004802",
-   "county": "San Francisco",
-   "lat": 37.8047658,
-   "lng": -122.4562311,
-   "approximate": false,
-   "datetime": "2026-12-13 09:49",
-   "observer": null,
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-02T20:45:25+00:00",
-   "photo": {
-    "file": "photos/species_rebmer.jpg",
-    "page": "https://www.inaturalist.org/taxa/6996",
-    "credit": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-01",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-09",
-    "2026-12-11",
-    "2026-12-13"
-   ],
-   "days_reported": 7,
-   "streak": 1,
-   "status": "gone",
-   "reports": 10
-  },
-  {
    "id": "S416993025:bcnher",
    "checklist": "S416993025",
    "species": "Black-crowned Night Heron",
@@ -17365,43 +18005,6 @@
    "reports": 1
   },
   {
-   "id": "S416968368:caster1",
-   "checklist": "S416968368",
-   "species": "Caspian Tern",
-   "sci": "Hydroprogne caspia",
-   "code": "caster1",
-   "count": 1,
-   "location": "Holland Tract",
-   "locId": "L593832",
-   "county": "Contra Costa",
-   "lat": 37.9751239,
-   "lng": -121.58638,
-   "approximate": false,
-   "datetime": "2026-12-13 08:24",
-   "observer": "Bob Dunn",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": null,
-   "photo": {
-    "file": "photos/species_caster1.jpg",
-    "page": "https://www.inaturalist.org/taxa/144537",
-    "credit": "(c) Jef-B, some rights reserved (CC BY-NC), uploaded by Jef-B",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-25",
-    "2026-12-08",
-    "2026-12-13"
-   ],
-   "days_reported": 3,
-   "streak": 1,
-   "status": "gone",
-   "reports": 3
-  },
-  {
    "id": "S417030814:lotduc",
    "checklist": "S417030814",
    "species": "Long-tailed Duck",
@@ -17435,45 +18038,6 @@
    "streak": 1,
    "status": "gone",
    "reports": 2
-  },
-  {
-   "id": "S416947158:westan",
-   "checklist": "S416947158",
-   "species": "Western Tanager",
-   "sci": "Piranga ludoviciana",
-   "code": "westan",
-   "count": 1,
-   "location": "42049 Palm Ave, Fremont US-CA",
-   "locId": "L11968758",
-   "county": "Alameda",
-   "lat": 37.539506550808724,
-   "lng": -121.9350134204643,
-   "approximate": true,
-   "datetime": "2026-12-13 08:19",
-   "observer": "Nils Warnock",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": null,
-   "photo": {
-    "file": "photos/species_westan.jpg",
-    "page": "https://www.inaturalist.org/taxa/9919",
-    "credit": "(c) Jim Gain, some rights reserved (CC BY-NC), uploaded by Jim Gain",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-21",
-    "2026-11-29",
-    "2026-12-05",
-    "2026-12-11",
-    "2026-12-13"
-   ],
-   "days_reported": 5,
-   "streak": 1,
-   "status": "gone",
-   "reports": 5
   },
   {
    "id": "S416975486:haiwoo",
@@ -21488,7 +22052,7 @@
    "days_reported": 3,
    "streak": 1,
    "status": "gone",
-   "reports": 12
+   "reports": 13
   },
   {
    "id": "S416691154:gocspa",
@@ -23787,42 +24351,6 @@
    "streak": 1,
    "status": "gone",
    "reports": 12
-  },
-  {
-   "id": "S416809137:snogoo",
-   "checklist": "S416809137",
-   "species": "Snow Goose",
-   "sci": "Anser caerulescens",
-   "code": "snogoo",
-   "count": 1,
-   "location": "Pillar Point Harbor--West Point Ave. Riparian areas,  Freshwater Pond trails,  includes Maverick's Beach",
-   "locId": "L785035",
-   "county": "San Mateo",
-   "lat": 37.5018956,
-   "lng": -122.4967432,
-   "approximate": false,
-   "datetime": "2026-12-11 12:19",
-   "observer": "Janet Ellis",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-11T07:11:04+00:00",
-   "photo": {
-    "file": "photos/species_snogoo.jpg",
-    "page": "https://www.inaturalist.org/taxa/558426",
-    "credit": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD.",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-10",
-    "2026-12-11"
-   ],
-   "days_reported": 2,
-   "streak": 2,
-   "status": "gone",
-   "reports": 3
   },
   {
    "id": "S416511433:rebnut",
@@ -27440,7 +27968,7 @@
    "approximate": false,
    "datetime": "2026-12-10 13:12",
    "observer": "Michael Long",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],

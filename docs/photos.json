@@ -2175,5 +2175,12 @@
   "credit": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:swahaw": {
+  "file": "photos/species_swahaw.jpg",
+  "page": "https://www.inaturalist.org/taxa/5196",
+  "credit": "(c) Gordon Dietzman, all rights reserved, uploaded by Gordon Dietzman",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
