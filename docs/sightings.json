@@ -1,6 +1,278 @@
 {
- "generated": "2026-12-18T08:25:31+00:00",
+ "generated": "2026-12-18T18:59:30+00:00",
  "sightings": [
+  {
+   "id": "S417881426:sonspa4",
+   "checklist": "S417881426",
+   "species": "Song Sparrow (Pacific Northwest)",
+   "sci": "Melospiza melodia",
+   "code": "sonspa4",
+   "count": 1,
+   "location": "Casa Del Mar, Half Moon Bay",
+   "locId": "L1357194",
+   "county": "San Mateo",
+   "lat": 37.47897281769256,
+   "lng": -122.44223413048292,
+   "approximate": true,
+   "datetime": "2026-12-18 09:32",
+   "observer": "Chris Hayward",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": null,
+   "photo": {
+    "file": "photos/species_sonspa4.jpg",
+    "page": "https://www.inaturalist.org/taxa/9100",
+    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-26",
+    "2026-11-27",
+    "2026-12-01",
+    "2026-12-07",
+    "2026-12-10",
+    "2026-12-15",
+    "2026-12-18"
+   ],
+   "days_reported": 7,
+   "streak": 1,
+   "status": "staying",
+   "reports": 9
+  },
+  {
+   "id": "S417883253:prawar",
+   "checklist": "S417883253",
+   "species": "Prairie Warbler",
+   "sci": "Setophaga discolor",
+   "code": "prawar",
+   "count": 1,
+   "location": "Fort Funston - for long traveling lists - use specific hotspot where appropriate",
+   "locId": "L266117",
+   "county": "San Francisco",
+   "lat": 37.7187559,
+   "lng": -122.5028394,
+   "approximate": false,
+   "datetime": "2026-12-18 09:21",
+   "observer": "Gaurav Manglik",
+   "confirmed": true,
+   "alerts": [
+    "needs",
+    "rare"
+   ],
+   "added": "2026-12-10T06:56:11+00:00",
+   "photo": {
+    "file": "photos/species_prawar.jpg",
+    "page": "https://www.inaturalist.org/taxa/145249",
+    "credit": "(c) Fyn Kynd, some rights reserved (CC BY-SA), uploaded by Fyn Kynd",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "days_reported": 10,
+   "streak": 10,
+   "status": "staying",
+   "reports": 52
+  },
+  {
+   "id": "S417887853:buggna",
+   "checklist": "S417887853",
+   "species": "Blue-gray Gnatcatcher",
+   "sci": "Polioptila caerulea",
+   "code": "buggna",
+   "count": 1,
+   "location": "Santa Teresa CP--Stile Entrance",
+   "locId": "L3441700",
+   "county": "Santa Clara",
+   "lat": 37.2040986,
+   "lng": -121.8057632,
+   "approximate": false,
+   "datetime": "2026-12-18 08:53",
+   "observer": "Howard Friedman",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-05T04:26:48+00:00",
+   "photo": {
+    "file": "photos/species_buggna.jpg",
+    "page": "https://www.inaturalist.org/taxa/7493",
+    "credit": "(c) samzhang, all rights reserved",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-04",
+    "2026-12-18"
+   ],
+   "days_reported": 2,
+   "streak": 1,
+   "status": "staying",
+   "reports": 2
+  },
+  {
+   "id": "S417878201:lewwoo",
+   "checklist": "S417878201",
+   "species": "Lewis's Woodpecker",
+   "sci": "Melanerpes lewis",
+   "code": "lewwoo",
+   "count": 1,
+   "location": "Sawyer Camp Trail--north",
+   "locId": "L805682",
+   "county": "San Mateo",
+   "lat": 37.5817932,
+   "lng": -122.4099684,
+   "approximate": false,
+   "datetime": "2026-12-18 08:29",
+   "observer": "Manuel Hotz",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-11-28T22:22:52+00:00",
+   "photo": {
+    "file": "photos/species_lewwoo.jpg",
+    "page": "https://www.inaturalist.org/taxa/18160",
+    "credit": "(c) Ian Routley, some rights reserved (CC BY-NC-SA), uploaded by Ian Routley",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-18"
+   ],
+   "days_reported": 9,
+   "streak": 1,
+   "status": "staying",
+   "reports": 18
+  },
+  {
+   "id": "S417886359:mouplo",
+   "checklist": "S417886359",
+   "species": "Mountain Plover",
+   "sci": "Anarhynchus montanus",
+   "code": "mouplo",
+   "count": 1,
+   "location": "Pt. Reyes--Abbotts Lagoon Trailhead",
+   "locId": "L1342372",
+   "county": "Marin",
+   "lat": 38.123366,
+   "lng": -122.9353027,
+   "approximate": false,
+   "datetime": "2026-12-18 07:24",
+   "observer": "Anonymous eBirder",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-11-28T22:22:52+00:00",
+   "photo": {
+    "file": "photos/species_mouplo.jpg",
+    "page": "https://www.inaturalist.org/taxa/1505648",
+    "credit": "(c) Will Sweet, all rights reserved, uploaded by Will Sweet",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-26",
+    "2026-12-15",
+    "2026-12-18"
+   ],
+   "days_reported": 3,
+   "streak": 1,
+   "status": "staying",
+   "reports": 3
+  },
+  {
+   "id": "S417859077:buggna",
+   "checklist": "S417859077",
+   "species": "Blue-gray Gnatcatcher",
+   "sci": "Polioptila caerulea",
+   "code": "buggna",
+   "count": 1,
+   "location": "Rancho San Antonio--Lower Meadow Trail-Entrance Area",
+   "locId": "L564632",
+   "county": "Santa Clara",
+   "lat": 37.3359525,
+   "lng": -122.0913703,
+   "approximate": false,
+   "datetime": "2026-12-18 07:10",
+   "observer": "Galen Beall",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-18T18:59:30+00:00",
+   "photo": {
+    "file": "photos/species_buggna.jpg",
+    "page": "https://www.inaturalist.org/taxa/7493",
+    "credit": "(c) samzhang, all rights reserved",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-18"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S417874716:pilwoo",
+   "checklist": "S417874716",
+   "species": "Pileated Woodpecker",
+   "sci": "Dryocopus pileatus",
+   "code": "pilwoo",
+   "count": 1,
+   "location": "Sunol Regional Wilderness--Visitor Center area",
+   "locId": "L1342147",
+   "county": "Alameda",
+   "lat": 37.515899,
+   "lng": -121.8318051,
+   "approximate": false,
+   "datetime": "2026-12-18 07:00",
+   "observer": "Anthony Fisher",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-18T18:59:30+00:00",
+   "photo": {
+    "file": "photos/species_pilwoo.jpg",
+    "page": "https://www.inaturalist.org/taxa/17855",
+    "credit": "(c) Joshlaymon, some rights reserved (CC BY-SA)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-18"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
   {
    "id": "S417757074:woewar1",
    "checklist": "S417757074",
@@ -38,7 +310,7 @@
    "days_reported": 4,
    "streak": 4,
    "status": "maybe",
-   "reports": 81
+   "reports": 83
   },
   {
    "id": "S417757074:belvir",
@@ -76,7 +348,7 @@
    "days_reported": 3,
    "streak": 3,
    "status": "maybe",
-   "reports": 98
+   "reports": 100
   },
   {
    "id": "S417757074:orcori",
@@ -197,6 +469,46 @@
    "reports": 35
   },
   {
+   "id": "S417788885:norwat",
+   "checklist": "S417788885",
+   "species": "Northern Waterthrush",
+   "sci": "Parkesia noveboracensis",
+   "code": "norwat",
+   "count": 1,
+   "location": "Ironhouse Sanitary District",
+   "locId": "L778165",
+   "county": "Contra Costa",
+   "lat": 38.0034668,
+   "lng": -121.7091578,
+   "approximate": false,
+   "datetime": "2026-12-17 16:21",
+   "observer": "Albert Linkowski",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-02T20:45:25+00:00",
+   "photo": {
+    "file": "photos/species_norwat.jpg",
+    "page": "https://www.inaturalist.org/taxa/73149",
+    "credit": "(c) Paul B Jones, all rights reserved, uploaded by Paul B Jones",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-02",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "days_reported": 6,
+   "streak": 3,
+   "status": "maybe",
+   "reports": 11
+  },
+  {
    "id": "S417751820:camwar",
    "checklist": "S417751820",
    "species": "Cape May Warbler",
@@ -239,7 +551,7 @@
    "days_reported": 11,
    "streak": 1,
    "status": "maybe",
-   "reports": 83
+   "reports": 84
   },
   {
    "id": "S417749245:blksco2",
@@ -327,50 +639,6 @@
    "streak": 7,
    "status": "maybe",
    "reports": 23
-  },
-  {
-   "id": "S417765632:prawar",
-   "checklist": "S417765632",
-   "species": "Prairie Warbler",
-   "sci": "Setophaga discolor",
-   "code": "prawar",
-   "count": 1,
-   "location": "Fort Funston - for long traveling lists - use specific hotspot where appropriate",
-   "locId": "L266117",
-   "county": "San Francisco",
-   "lat": 37.7187559,
-   "lng": -122.5028394,
-   "approximate": false,
-   "datetime": "2026-12-17 15:30",
-   "observer": "brendan galvin",
-   "confirmed": true,
-   "alerts": [
-    "needs",
-    "rare"
-   ],
-   "added": "2026-12-10T06:56:11+00:00",
-   "photo": {
-    "file": "photos/species_prawar.jpg",
-    "page": "https://www.inaturalist.org/taxa/145249",
-    "credit": "(c) Fyn Kynd, some rights reserved (CC BY-SA), uploaded by Fyn Kynd",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "days_reported": 9,
-   "streak": 9,
-   "status": "maybe",
-   "reports": 51
   },
   {
    "id": "S417752717:robgro",
@@ -854,41 +1122,6 @@
    "reports": 2
   },
   {
-   "id": "S417707108:sursco",
-   "checklist": "S417707108",
-   "species": "Surf Scoter",
-   "sci": "Melanitta perspicillata",
-   "code": "sursco",
-   "count": 1,
-   "location": "Sutro Baths--seawatch",
-   "locId": "L998431",
-   "county": "San Francisco",
-   "lat": 37.7810776,
-   "lng": -122.5143653,
-   "approximate": false,
-   "datetime": "2026-12-17 11:03",
-   "observer": "Cami Daley",
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-17T23:40:25+00:00",
-   "photo": {
-    "file": "photos/species_sursco.jpg",
-    "page": "https://www.inaturalist.org/taxa/7036",
-    "credit": "(c) Jonathan Irons, some rights reserved (CC BY-NC), uploaded by Jonathan Irons",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-17"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
-  },
-  {
    "id": "S417707053:houwre",
    "checklist": "S417707053",
    "species": "Northern House Wren",
@@ -912,6 +1145,41 @@
     "file": "photos/species_houwre.jpg",
     "page": "https://www.inaturalist.org/taxa/7562",
     "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-17"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
+  {
+   "id": "S417707108:sursco",
+   "checklist": "S417707108",
+   "species": "Surf Scoter",
+   "sci": "Melanitta perspicillata",
+   "code": "sursco",
+   "count": 1,
+   "location": "Sutro Baths--seawatch",
+   "locId": "L998431",
+   "county": "San Francisco",
+   "lat": 37.7810776,
+   "lng": -122.5143653,
+   "approximate": false,
+   "datetime": "2026-12-17 11:03",
+   "observer": "Cami Daley",
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-17T23:40:25+00:00",
+   "photo": {
+    "file": "photos/species_sursco.jpg",
+    "page": "https://www.inaturalist.org/taxa/7036",
+    "credit": "(c) Jonathan Irons, some rights reserved (CC BY-NC), uploaded by Jonathan Irons",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -2942,41 +3210,6 @@
    "reports": 1
   },
   {
-   "id": "S417754846:sonspa8",
-   "checklist": "S417754846",
-   "species": "Song Sparrow (San Pablo Bay)",
-   "sci": "Melospiza melodia",
-   "code": "sonspa8",
-   "count": 2,
-   "location": "Petaluma River Marsh WA - Pinkston Slough/former Leveroni Ranch property (accessed from Gnoss Field with permission of Marin Audubon) 38.1403,-122.5329)",
-   "locId": "L56087697",
-   "county": "Marin",
-   "lat": 38.14006361164243,
-   "lng": -122.5349636008707,
-   "approximate": true,
-   "datetime": "2026-12-17 07:42",
-   "observer": "Dominik Mosur",
-   "confirmed": false,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-18T08:25:31+00:00",
-   "photo": {
-    "file": "photos/species_sonspa8.jpg",
-    "page": "https://www.inaturalist.org/taxa/9100",
-    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-17"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
-  },
-  {
    "id": "S417754846:gnwtea1",
    "checklist": "S417754846",
    "species": "Green-winged Teal (Eurasian x American)",
@@ -3000,6 +3233,41 @@
     "file": "photos/species_gnwtea1.jpg",
     "page": "https://www.inaturalist.org/taxa/6937",
     "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-17"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
+  {
+   "id": "S417754846:sonspa8",
+   "checklist": "S417754846",
+   "species": "Song Sparrow (San Pablo Bay)",
+   "sci": "Melospiza melodia",
+   "code": "sonspa8",
+   "count": 2,
+   "location": "Petaluma River Marsh WA - Pinkston Slough/former Leveroni Ranch property (accessed from Gnoss Field with permission of Marin Audubon) 38.1403,-122.5329)",
+   "locId": "L56087697",
+   "county": "Marin",
+   "lat": 38.14006361164243,
+   "lng": -122.5349636008707,
+   "approximate": true,
+   "datetime": "2026-12-17 07:42",
+   "observer": "Dominik Mosur",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-18T08:25:31+00:00",
+   "photo": {
+    "file": "photos/species_sonspa8.jpg",
+    "page": "https://www.inaturalist.org/taxa/9100",
+    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -5740,45 +6008,6 @@
    "reports": 72
   },
   {
-   "id": "S417572778:norwat",
-   "checklist": "S417572778",
-   "species": "Northern Waterthrush",
-   "sci": "Parkesia noveboracensis",
-   "code": "norwat",
-   "count": 1,
-   "location": "Ironhouse Sanitary District",
-   "locId": "L778165",
-   "county": "Contra Costa",
-   "lat": 38.0034668,
-   "lng": -121.7091578,
-   "approximate": false,
-   "datetime": "2026-12-16 14:11",
-   "observer": "Ralph Baker",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-02T20:45:25+00:00",
-   "photo": {
-    "file": "photos/species_norwat.jpg",
-    "page": "https://www.inaturalist.org/taxa/73149",
-    "credit": "(c) Paul B Jones, all rights reserved, uploaded by Paul B Jones",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-02",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "days_reported": 5,
-   "streak": 2,
-   "status": "gone",
-   "reports": 10
-  },
-  {
    "id": "S417595777:brncre",
    "checklist": "S417595777",
    "species": "Brown Creeper",
@@ -6566,7 +6795,7 @@
    "approximate": true,
    "datetime": "2026-12-16 12:08",
    "observer": "Jean Olive-Lammers",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -7187,7 +7416,7 @@
    "days_reported": 11,
    "streak": 1,
    "status": "gone",
-   "reports": 96
+   "reports": 98
   },
   {
    "id": "S417569880:reshaw",
@@ -12607,42 +12836,6 @@
    "reports": 1
   },
   {
-   "id": "S417388324:mouplo",
-   "checklist": "S417388324",
-   "species": "Mountain Plover",
-   "sci": "Anarhynchus montanus",
-   "code": "mouplo",
-   "count": 1,
-   "location": "Pt. Reyes--Abbotts Lagoon Trailhead",
-   "locId": "L1342372",
-   "county": "Marin",
-   "lat": 38.123366,
-   "lng": -122.9353027,
-   "approximate": false,
-   "datetime": "2026-12-15 09:56",
-   "observer": "Willem van Dam",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-11-28T22:22:52+00:00",
-   "photo": {
-    "file": "photos/species_mouplo.jpg",
-    "page": "https://www.inaturalist.org/taxa/1505648",
-    "credit": "(c) Will Sweet, all rights reserved, uploaded by Will Sweet",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-26",
-    "2026-12-15"
-   ],
-   "days_reported": 2,
-   "streak": 1,
-   "status": "gone",
-   "reports": 2
-  },
-  {
    "id": "S417430591:bkvshe",
    "checklist": "S417430591",
    "species": "Black-vented Shearwater",
@@ -12794,46 +12987,6 @@
    "streak": 1,
    "status": "gone",
    "reports": 1
-  },
-  {
-   "id": "S417350122:sonspa4",
-   "checklist": "S417350122",
-   "species": "Song Sparrow (Pacific Northwest)",
-   "sci": "Melospiza melodia",
-   "code": "sonspa4",
-   "count": 1,
-   "location": "Casa Del Mar, Half Moon Bay",
-   "locId": "L1357194",
-   "county": "San Mateo",
-   "lat": 37.47969871264855,
-   "lng": -122.44192903492872,
-   "approximate": true,
-   "datetime": "2026-12-15 09:30",
-   "observer": "Chris Hayward",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": null,
-   "photo": {
-    "file": "photos/species_sonspa4.jpg",
-    "page": "https://www.inaturalist.org/taxa/9100",
-    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-26",
-    "2026-11-27",
-    "2026-12-01",
-    "2026-12-07",
-    "2026-12-10",
-    "2026-12-15"
-   ],
-   "days_reported": 6,
-   "streak": 1,
-   "status": "gone",
-   "reports": 8
   },
   {
    "id": "S417350205:stejay1",
@@ -15915,48 +16068,6 @@
    "streak": 1,
    "status": "gone",
    "reports": 1
-  },
-  {
-   "id": "S417227324:lewwoo",
-   "checklist": "S417227324",
-   "species": "Lewis's Woodpecker",
-   "sci": "Melanerpes lewis",
-   "code": "lewwoo",
-   "count": 1,
-   "location": "Sawyer Camp Trail--north",
-   "locId": "L805682",
-   "county": "San Mateo",
-   "lat": 37.5817932,
-   "lng": -122.4099684,
-   "approximate": false,
-   "datetime": "2026-12-14 09:25",
-   "observer": "Dan Kadra",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-11-28T22:22:52+00:00",
-   "photo": {
-    "file": "photos/species_lewwoo.jpg",
-    "page": "https://www.inaturalist.org/taxa/18160",
-    "credit": "(c) Ian Routley, some rights reserved (CC BY-NC-SA), uploaded by Ian Routley",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14"
-   ],
-   "days_reported": 8,
-   "streak": 3,
-   "status": "gone",
-   "reports": 17
   },
   {
    "id": "S417173123:dowwoo",

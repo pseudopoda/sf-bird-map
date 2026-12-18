@@ -2203,5 +2203,12 @@
   "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:pilwoo": {
+  "file": "photos/species_pilwoo.jpg",
+  "page": "https://www.inaturalist.org/taxa/17855",
+  "credit": "(c) Joshlaymon, some rights reserved (CC BY-SA)",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
