@@ -2196,5 +2196,12 @@
   "credit": "no rights reserved, uploaded by Carter Dorscht",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:gnwtea1": {
+  "file": "photos/species_gnwtea1.jpg",
+  "page": "https://www.inaturalist.org/taxa/6937",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
