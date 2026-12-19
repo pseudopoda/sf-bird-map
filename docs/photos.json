@@ -2224,5 +2224,12 @@
   "credit": "(c) Mike Stewart, some rights reserved (CC BY-NC), uploaded by Mike Stewart",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:egwtea1": {
+  "file": "photos/species_egwtea1.jpg",
+  "page": "https://www.inaturalist.org/taxa/6937",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
