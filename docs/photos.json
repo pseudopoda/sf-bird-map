@@ -2210,5 +2210,19 @@
   "credit": "(c) Joshlaymon, some rights reserved (CC BY-SA)",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:canwre": {
+  "file": "photos/species_canwre.jpg",
+  "page": "https://www.inaturalist.org/taxa/7464",
+  "credit": "(c) HUGO REDONA, some rights reserved (CC BY-NC), uploaded by HUGO REDONA",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:graspa": {
+  "file": "photos/species_graspa.jpg",
+  "page": "https://www.inaturalist.org/taxa/10139",
+  "credit": "(c) Mike Stewart, some rights reserved (CC BY-NC), uploaded by Mike Stewart",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
