@@ -2280,5 +2280,12 @@
   "credit": "(c) Leo Weiskittel, some rights reserved (CC BY-NC), uploaded by Leo Weiskittel",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:sagthr": {
+  "file": "photos/species_sagthr.jpg",
+  "page": "https://www.inaturalist.org/taxa/15045",
+  "credit": "(c) Nancy Christensen, all rights reserved, uploaded by Nancy Christensen",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
