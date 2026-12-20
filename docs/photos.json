@@ -2287,5 +2287,12 @@
   "credit": "(c) Nancy Christensen, all rights reserved, uploaded by Nancy Christensen",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:nrwswa": {
+  "file": "photos/species_nrwswa.jpg",
+  "page": "https://www.inaturalist.org/taxa/11970",
+  "credit": "(c) Jing-Yi Lu, some rights reserved (CC BY-NC), uploaded by Jing-Yi Lu",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
