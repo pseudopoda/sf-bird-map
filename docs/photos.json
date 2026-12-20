@@ -2231,5 +2231,40 @@
   "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:orcwar1": {
+  "file": "photos/species_orcwar1.jpg",
+  "page": "https://www.inaturalist.org/taxa/979757",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:dowwoo3": {
+  "file": "photos/species_dowwoo3.jpg",
+  "page": "https://www.inaturalist.org/taxa/792988",
+  "credit": "(c) C\u00e9sar Andr\u00e9s Castillo, all rights reserved, uploaded by C\u00e9sar Andr\u00e9s Castillo",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:bushti1": {
+  "file": "photos/species_bushti1.jpg",
+  "page": "https://www.inaturalist.org/taxa/7266",
+  "credit": "(c) Kevin Krebs, some rights reserved (CC BY-NC-SA)",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:ducfly": {
+  "file": "photos/species_ducfly.jpg",
+  "page": "https://www.inaturalist.org/taxa/15990",
+  "credit": "(c) Daniel Garza Tob\u00f3n, all rights reserved, uploaded by Daniel Garza Tob\u00f3n",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:vesspa": {
+  "file": "photos/species_vesspa.jpg",
+  "page": "https://www.inaturalist.org/taxa/10168",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
