@@ -2266,5 +2266,19 @@
   "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:whwdov": {
+  "file": "photos/species_whwdov.jpg",
+  "page": "https://www.inaturalist.org/taxa/3460",
+  "credit": "(c) Jerry DeBoer, all rights reserved, uploaded by Jerry DeBoer",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:amered": {
+  "file": "photos/species_amered.jpg",
+  "page": "https://www.inaturalist.org/taxa/10247",
+  "credit": "(c) Leo Weiskittel, some rights reserved (CC BY-NC), uploaded by Leo Weiskittel",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
