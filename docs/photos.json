@@ -2308,5 +2308,12 @@
   "credit": "(c) David Scott, some rights reserved (CC BY-NC), uploaded by David Scott",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:foxsp1": {
+  "file": "photos/species_foxsp1.jpg",
+  "page": "https://www.inaturalist.org/taxa/9156",
+  "credit": "(c) Cody Bassindale, all rights reserved, uploaded by Cody Bassindale",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
