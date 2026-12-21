@@ -2294,5 +2294,19 @@
   "credit": "(c) Jing-Yi Lu, some rights reserved (CC BY-NC), uploaded by Jing-Yi Lu",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:pagplo": {
+  "file": "photos/species_pagplo.jpg",
+  "page": "https://www.inaturalist.org/taxa/4896",
+  "credit": "(c) Paul Donahue, some rights reserved (CC BY-NC), uploaded by Paul Donahue",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:hamfly": {
+  "file": "photos/species_hamfly.jpg",
+  "page": "https://www.inaturalist.org/taxa/16624",
+  "credit": "(c) David Scott, some rights reserved (CC BY-NC), uploaded by David Scott",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
