@@ -2322,5 +2322,12 @@
   "credit": "(c) ZTSurvival, some rights reserved (CC BY-NC), uploaded by ZTSurvival",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:rusbla": {
+  "file": "photos/species_rusbla.jpg",
+  "page": "https://www.inaturalist.org/taxa/10322",
+  "credit": "(c) trisha_s, some rights reserved (CC BY-NC), uploaded by trisha_s",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
