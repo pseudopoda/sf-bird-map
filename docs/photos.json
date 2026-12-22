@@ -2315,5 +2315,12 @@
   "credit": "(c) Cody Bassindale, all rights reserved, uploaded by Cody Bassindale",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:whiwag": {
+  "file": "photos/species_whiwag.jpg",
+  "page": "https://www.inaturalist.org/taxa/13695",
+  "credit": "(c) ZTSurvival, some rights reserved (CC BY-NC), uploaded by ZTSurvival",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
