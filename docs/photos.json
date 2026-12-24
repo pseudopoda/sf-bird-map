@@ -2329,5 +2329,19 @@
   "credit": "(c) trisha_s, some rights reserved (CC BY-NC), uploaded by trisha_s",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:rufhum": {
+  "file": "photos/species_rufhum.jpg",
+  "page": "https://www.inaturalist.org/taxa/6363",
+  "credit": "(c) Roberto Carlos Martinez, all rights reserved, uploaded by Roberto Carlos Martinez",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:amedip1": {
+  "file": "photos/species_amedip1.jpg",
+  "page": "https://www.inaturalist.org/taxa/7643",
+  "credit": "(c) Jared Shorma, some rights reserved (CC BY), uploaded by Jared Shorma",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
