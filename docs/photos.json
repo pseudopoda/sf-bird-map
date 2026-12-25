@@ -2343,5 +2343,19 @@
   "credit": "(c) Jared Shorma, some rights reserved (CC BY), uploaded by Jared Shorma",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:foxsp4": {
+  "file": "photos/species_foxsp4.jpg",
+  "page": "https://www.inaturalist.org/taxa/9156",
+  "credit": "(c) Cody Bassindale, all rights reserved, uploaded by Cody Bassindale",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:lbbgul": {
+  "file": "photos/species_lbbgul.jpg",
+  "page": "https://www.inaturalist.org/taxa/4381",
+  "credit": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
