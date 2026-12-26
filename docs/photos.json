@@ -2364,5 +2364,12 @@
   "credit": "(c) Bill Bouton, some rights reserved (CC BY-NC-SA)",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:brncre1": {
+  "file": "photos/species_brncre1.jpg",
+  "page": "https://www.inaturalist.org/taxa/7458",
+  "credit": "(c) Cynthia Crawford, all rights reserved, uploaded by Cynthia Crawford",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
