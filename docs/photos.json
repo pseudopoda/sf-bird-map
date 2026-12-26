@@ -2357,5 +2357,12 @@
   "credit": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:nstspa1": {
+  "file": "photos/species_nstspa1.jpg",
+  "page": "https://www.inaturalist.org/taxa/793286",
+  "credit": "(c) Bill Bouton, some rights reserved (CC BY-NC-SA)",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
