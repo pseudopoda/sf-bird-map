@@ -1,6 +1,671 @@
 {
- "generated": "2026-12-27T08:57:46+00:00",
+ "generated": "2026-12-27T18:55:50+00:00",
  "sightings": [
+  {
+   "id": "S420258408:redcro",
+   "checklist": "S420258408",
+   "species": "Red Crossbill",
+   "sci": "Loxia curvirostra",
+   "code": "redcro",
+   "count": 1,
+   "location": "Guadalupe Oak Grove Park (SCL Co.)",
+   "locId": "L874672",
+   "county": "Santa Clara",
+   "lat": 37.2356416,
+   "lng": -121.8813157,
+   "approximate": false,
+   "datetime": "2026-12-27 09:44",
+   "observer": "Carter Gasiorowski",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-27T18:55:50+00:00",
+   "photo": {
+    "file": "photos/species_redcro.jpg",
+    "page": "https://www.inaturalist.org/taxa/10411",
+    "credit": "(c) Tom_Reichner, all rights reserved, uploaded by Tom_Reichner",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-27"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S420260554:rusbla",
+   "checklist": "S420260554",
+   "species": "Rusty Blackbird",
+   "sci": "Euphagus carolinus",
+   "code": "rusbla",
+   "count": 1,
+   "location": "Mission San Jose Community Park",
+   "locId": "L80895133",
+   "county": "Alameda",
+   "lat": 37.54617,
+   "lng": -121.9363,
+   "approximate": false,
+   "datetime": "2026-12-27 09:39",
+   "observer": "Loni Ye",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-24T20:00:33+00:00",
+   "photo": {
+    "file": "photos/species_rusbla.jpg",
+    "page": "https://www.inaturalist.org/taxa/10322",
+    "credit": "(c) trisha_s, some rights reserved (CC BY-NC), uploaded by trisha_s",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "days_reported": 4,
+   "streak": 4,
+   "status": "staying",
+   "reports": 21
+  },
+  {
+   "id": "S420259756:royter1",
+   "checklist": "S420259756",
+   "species": "Royal Tern",
+   "sci": "Thalasseus maximus",
+   "code": "royter1",
+   "count": 7,
+   "location": "Gazos Creek Beach -- west of Hwy 1 only",
+   "locId": "L726597",
+   "county": "San Mateo",
+   "lat": 37.1664418,
+   "lng": -122.3617825,
+   "approximate": false,
+   "datetime": "2026-12-27 09:23",
+   "observer": "Ryan Mense",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-11-28T22:22:52+00:00",
+   "photo": {
+    "file": "photos/species_royter1.jpg",
+    "page": "https://www.inaturalist.org/taxa/144539",
+    "credit": "(c) Omar Del Toro, some rights reserved (CC BY-NC), uploaded by Omar Del Toro",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-12-01",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-19",
+    "2026-12-25",
+    "2026-12-27"
+   ],
+   "days_reported": 15,
+   "streak": 1,
+   "status": "staying",
+   "reports": 26
+  },
+  {
+   "id": "S420267572:pacloo",
+   "checklist": "S420267572",
+   "species": "Pacific Loon",
+   "sci": "Gavia pacifica",
+   "code": "pacloo",
+   "count": 1,
+   "location": "Bay Boat Trip, San Francisco, California, US (37.744, -122.363)",
+   "locId": "L81044086",
+   "county": "San Francisco",
+   "lat": 37.74259224196368,
+   "lng": -122.36428666370398,
+   "approximate": true,
+   "datetime": "2026-12-27 09:14",
+   "observer": "Megan Jankowski",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-27T18:55:50+00:00",
+   "photo": {
+    "file": "photos/species_pacloo.jpg",
+    "page": "https://www.inaturalist.org/taxa/4621",
+    "credit": "(c) Declan Troy, all rights reserved, uploaded by Declan Troy",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-27"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S420248111:rosgoo",
+   "checklist": "S420248111",
+   "species": "Ross's Goose",
+   "sci": "Anser rossii",
+   "code": "rosgoo",
+   "count": 1,
+   "location": "stakeout Ross's Gull, Agricultural field across from Half Moon Bay Airport (2017)",
+   "locId": "L5258551",
+   "county": "San Mateo",
+   "lat": 37.5135249,
+   "lng": -122.491765,
+   "approximate": false,
+   "datetime": "2026-12-27 09:14",
+   "observer": "Richard Trinkner",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-27T18:55:50+00:00",
+   "photo": {
+    "file": "photos/species_rosgoo.jpg",
+    "page": "https://www.inaturalist.org/taxa/558427",
+    "credit": "(c) Andrew Cannizzaro, some rights reserved (CC BY), uploaded by Andrew Cannizzaro",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-27"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S420248111:snogoo",
+   "checklist": "S420248111",
+   "species": "Snow Goose",
+   "sci": "Anser caerulescens",
+   "code": "snogoo",
+   "count": 1,
+   "location": "stakeout Ross's Gull, Agricultural field across from Half Moon Bay Airport (2017)",
+   "locId": "L5258551",
+   "county": "San Mateo",
+   "lat": 37.5135249,
+   "lng": -122.491765,
+   "approximate": false,
+   "datetime": "2026-12-27 09:14",
+   "observer": "Richard Trinkner",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-27T18:55:50+00:00",
+   "photo": {
+    "file": "photos/species_snogoo.jpg",
+    "page": "https://www.inaturalist.org/taxa/558426",
+    "credit": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD.",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-27"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S420280443:bulori",
+   "checklist": "S420280443",
+   "species": "Bullock's Oriole",
+   "sci": "Icterus bullockii",
+   "code": "bulori",
+   "count": 1,
+   "location": "Golden Gate Park--trails west of North Lake",
+   "locId": "L1573659",
+   "county": "San Francisco",
+   "lat": 37.7704659,
+   "lng": -122.505619,
+   "approximate": false,
+   "datetime": "2026-12-27 09:13",
+   "observer": "Mike Anderson",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-27T18:55:50+00:00",
+   "photo": {
+    "file": "photos/species_bulori.jpg",
+    "page": "https://www.inaturalist.org/taxa/9357",
+    "credit": "(c) Nancy Christensen, all rights reserved, uploaded by Nancy Christensen",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-27"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S420247420:rusbla",
+   "checklist": "S420247420",
+   "species": "Rusty Blackbird",
+   "sci": "Euphagus carolinus",
+   "code": "rusbla",
+   "count": 1,
+   "location": "Newhall Community Park",
+   "locId": "L593833",
+   "county": "Contra Costa",
+   "lat": 37.9565493,
+   "lng": -121.9810724,
+   "approximate": false,
+   "datetime": "2026-12-27 09:07",
+   "observer": "Eric Schroeder",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-22T20:28:09+00:00",
+   "photo": {
+    "file": "photos/species_rusbla.jpg",
+    "page": "https://www.inaturalist.org/taxa/10322",
+    "credit": "(c) trisha_s, some rights reserved (CC BY-NC), uploaded by trisha_s",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "days_reported": 6,
+   "streak": 6,
+   "status": "staying",
+   "reports": 58
+  },
+  {
+   "id": "S420247420:categr1",
+   "checklist": "S420247420",
+   "species": "Western Cattle-Egret",
+   "sci": "Ardea ibis",
+   "code": "categr1",
+   "count": 1,
+   "location": "Newhall Community Park",
+   "locId": "L593833",
+   "county": "Contra Costa",
+   "lat": 37.9565493,
+   "lng": -121.9810724,
+   "approximate": false,
+   "datetime": "2026-12-27 09:07",
+   "observer": "Eric Schroeder",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-27T18:55:50+00:00",
+   "photo": {
+    "file": "photos/species_categr1.jpg",
+    "page": "https://www.inaturalist.org/taxa/411086",
+    "credit": "(c) \u0410\u043b\u0435\u043a\u0441\u0435\u0439 \u0421\u0438\u0437\u043e\u0432, some rights reserved (CC BY-NC), uploaded by \u0410\u043b\u0435\u043a\u0441\u0435\u0439 \u0421\u0438\u0437\u043e\u0432",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-27"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S420259731:bkvshe",
+   "checklist": "S420259731",
+   "species": "Black-vented Shearwater",
+   "sci": "Puffinus opisthomelas",
+   "code": "bkvshe",
+   "count": 6036,
+   "location": "Pigeon Pt.",
+   "locId": "L271476",
+   "county": "San Mateo",
+   "lat": 37.182,
+   "lng": -122.394,
+   "approximate": false,
+   "datetime": "2026-12-27 08:00",
+   "observer": "Ryan Mense",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-11-27T23:54:26+00:00",
+   "photo": {
+    "file": "photos/species_bkvshe.jpg",
+    "page": "https://www.inaturalist.org/taxa/4105",
+    "credit": "(c) Glen Tepke, some rights reserved (CC BY-NC-ND)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-21",
+    "2026-12-27"
+   ],
+   "days_reported": 14,
+   "streak": 1,
+   "status": "staying",
+   "reports": 35
+  },
+  {
+   "id": "S420259731:royter1",
+   "checklist": "S420259731",
+   "species": "Royal Tern",
+   "sci": "Thalasseus maximus",
+   "code": "royter1",
+   "count": 2,
+   "location": "Pigeon Pt.",
+   "locId": "L271476",
+   "county": "San Mateo",
+   "lat": 37.182,
+   "lng": -122.394,
+   "approximate": false,
+   "datetime": "2026-12-27 08:00",
+   "observer": "Ryan Mense",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-11-27T23:54:26+00:00",
+   "photo": {
+    "file": "photos/species_royter1.jpg",
+    "page": "https://www.inaturalist.org/taxa/144539",
+    "credit": "(c) Omar Del Toro, some rights reserved (CC BY-NC), uploaded by Omar Del Toro",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-21",
+    "2026-12-27"
+   ],
+   "days_reported": 10,
+   "streak": 1,
+   "status": "staying",
+   "reports": 20
+  },
+  {
+   "id": "S420242670:evegro",
+   "checklist": "S420242670",
+   "species": "Evening Grosbeak",
+   "sci": "Hesperiphona vespertina",
+   "code": "evegro",
+   "count": 7,
+   "location": "Jeffrey Fontana Park",
+   "locId": "L817546",
+   "county": "Santa Clara",
+   "lat": 37.2324127,
+   "lng": -121.8774748,
+   "approximate": false,
+   "datetime": "2026-12-27 07:58",
+   "observer": "Carter Gasiorowski",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-27T18:55:50+00:00",
+   "photo": {
+    "file": "photos/species_evegro.jpg",
+    "page": "https://www.inaturalist.org/taxa/1650411",
+    "credit": "(c) jrheinen, some rights reserved (CC BY-NC), uploaded by jrheinen",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-27"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S420216214:chispa",
+   "checklist": "S420216214",
+   "species": "Chipping Sparrow",
+   "sci": "Spizella passerina",
+   "code": "chispa",
+   "count": 7,
+   "location": "TJ Martin Park",
+   "locId": "L3201431",
+   "county": "Santa Clara",
+   "lat": 37.2327202,
+   "lng": -121.8897915,
+   "approximate": false,
+   "datetime": "2026-12-27 07:33",
+   "observer": "Carter Gasiorowski",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-11-30T21:04:50+00:00",
+   "photo": {
+    "file": "photos/species_chispa.jpg",
+    "page": "https://www.inaturalist.org/taxa/9135",
+    "credit": "(c) Weston Barker, some rights reserved (CC BY-NC), uploaded by Weston Barker",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-04",
+    "2026-12-06",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "days_reported": 9,
+   "streak": 1,
+   "status": "staying",
+   "reports": 12
+  },
+  {
+   "id": "S420259639:pomjae",
+   "checklist": "S420259639",
+   "species": "Pomarine Jaeger",
+   "sci": "Stercorarius pomarinus",
+   "code": "pomjae",
+   "count": 1,
+   "location": "Pigeon Pt.",
+   "locId": "L271476",
+   "county": "San Mateo",
+   "lat": 37.182,
+   "lng": -122.394,
+   "approximate": false,
+   "datetime": "2026-12-27 07:20",
+   "observer": "Ryan Mense",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-07T04:19:43+00:00",
+   "photo": {
+    "file": "photos/species_pomjae.jpg",
+    "page": "https://www.inaturalist.org/taxa/4491",
+    "credit": "(c) Nigel Voaden, some rights reserved (CC BY)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-06",
+    "2026-12-09",
+    "2026-12-27"
+   ],
+   "days_reported": 3,
+   "streak": 1,
+   "status": "staying",
+   "reports": 4
+  },
+  {
+   "id": "S420259639:xanmur2",
+   "checklist": "S420259639",
+   "species": "Scripps's Murrelet",
+   "sci": "Synthliboramphus scrippsi",
+   "code": "xanmur2",
+   "count": 2,
+   "location": "Pigeon Pt.",
+   "locId": "L271476",
+   "county": "San Mateo",
+   "lat": 37.182,
+   "lng": -122.394,
+   "approximate": false,
+   "datetime": "2026-12-27 07:20",
+   "observer": "Ryan Mense",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-27T18:55:50+00:00",
+   "photo": {
+    "file": "photos/species_xanmur2.jpg",
+    "page": "https://www.inaturalist.org/taxa/199915",
+    "credit": "(c) idavignon, some rights reserved (CC BY-NC), uploaded by idavignon",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-27"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S420230597:snogoo",
+   "checklist": "S420230597",
+   "species": "Snow Goose",
+   "sci": "Anser caerulescens",
+   "code": "snogoo",
+   "count": 1,
+   "location": "Pillar Point Harbor--West Point Ave. Riparian areas,  Freshwater Pond trails,  includes Maverick's Beach",
+   "locId": "L785035",
+   "county": "San Mateo",
+   "lat": 37.5018956,
+   "lng": -122.4967432,
+   "approximate": false,
+   "datetime": "2026-12-27 06:58",
+   "observer": "Joseph Lofthouse",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-11T07:11:04+00:00",
+   "photo": {
+    "file": "photos/species_snogoo.jpg",
+    "page": "https://www.inaturalist.org/taxa/558426",
+    "credit": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD.",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-16",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "days_reported": 11,
+   "streak": 2,
+   "status": "staying",
+   "reports": 16
+  },
+  {
+   "id": "S420230597:rosgoo",
+   "checklist": "S420230597",
+   "species": "Ross's Goose",
+   "sci": "Anser rossii",
+   "code": "rosgoo",
+   "count": 1,
+   "location": "Pillar Point Harbor--West Point Ave. Riparian areas,  Freshwater Pond trails,  includes Maverick's Beach",
+   "locId": "L785035",
+   "county": "San Mateo",
+   "lat": 37.5018956,
+   "lng": -122.4967432,
+   "approximate": false,
+   "datetime": "2026-12-27 06:58",
+   "observer": "Joseph Lofthouse",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-17T11:45:29+00:00",
+   "photo": {
+    "file": "photos/species_rosgoo.jpg",
+    "page": "https://www.inaturalist.org/taxa/558427",
+    "credit": "(c) Andrew Cannizzaro, some rights reserved (CC BY), uploaded by Andrew Cannizzaro",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-16",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-24",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "days_reported": 7,
+   "streak": 2,
+   "status": "staying",
+   "reports": 12
+  },
   {
    "id": "S420056828:blkski",
    "checklist": "S420056828",
@@ -109,45 +774,6 @@
    "streak": 3,
    "status": "maybe",
    "reports": 7
-  },
-  {
-   "id": "S420003199:rusbla",
-   "checklist": "S420003199",
-   "species": "Rusty Blackbird",
-   "sci": "Euphagus carolinus",
-   "code": "rusbla",
-   "count": 1,
-   "location": "Newhall Community Park",
-   "locId": "L593833",
-   "county": "Contra Costa",
-   "lat": 37.9565493,
-   "lng": -121.9810724,
-   "approximate": false,
-   "datetime": "2026-12-26 15:09",
-   "observer": "Dan  Sandri",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-22T20:28:09+00:00",
-   "photo": {
-    "file": "photos/species_rusbla.jpg",
-    "page": "https://www.inaturalist.org/taxa/10322",
-    "credit": "(c) trisha_s, some rights reserved (CC BY-NC), uploaded by trisha_s",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "days_reported": 5,
-   "streak": 5,
-   "status": "maybe",
-   "reports": 56
   },
   {
    "id": "S420022526:lbbgul",
@@ -339,45 +965,8 @@
    "reports": 2
   },
   {
-   "id": "S419994498:rusbla",
-   "checklist": "S419994498",
-   "species": "Rusty Blackbird",
-   "sci": "Euphagus carolinus",
-   "code": "rusbla",
-   "count": 1,
-   "location": "Mission San Jose Community Park",
-   "locId": "L80895133",
-   "county": "Alameda",
-   "lat": 37.54617,
-   "lng": -121.9363,
-   "approximate": false,
-   "datetime": "2026-12-26 14:05",
-   "observer": "Donald Pendleton",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-24T20:00:33+00:00",
-   "photo": {
-    "file": "photos/species_rusbla.jpg",
-    "page": "https://www.inaturalist.org/taxa/10322",
-    "credit": "(c) trisha_s, some rights reserved (CC BY-NC), uploaded by trisha_s",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "days_reported": 3,
-   "streak": 3,
-   "status": "maybe",
-   "reports": 18
-  },
-  {
-   "id": "S420031627:lewwoo",
-   "checklist": "S420031627",
+   "id": "S420040735:lewwoo",
+   "checklist": "S420040735",
    "species": "Lewis's Woodpecker",
    "sci": "Melanerpes lewis",
    "code": "lewwoo",
@@ -385,11 +974,11 @@
    "location": "Mount Tamalpais Mortuary and Cemetery, San Rafael US-CA 37.98823, -122.55570",
    "locId": "L16780734",
    "county": "Marin",
-   "lat": 37.98957049371055,
-   "lng": -122.55361014330705,
+   "lat": 37.989788782785205,
+   "lng": -122.55494733030201,
    "approximate": true,
    "datetime": "2026-12-26 13:54",
-   "observer": "Jean Olive-Lammers",
+   "observer": "Russell Scalf",
    "confirmed": false,
    "alerts": [
     "rare"
@@ -701,7 +1290,7 @@
    "approximate": false,
    "datetime": "2026-12-26 09:38",
    "observer": "Joe Zeno",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -1274,7 +1863,7 @@
    "approximate": false,
    "datetime": "2026-12-26 07:22",
    "observer": "Joachim Gonzalez",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -1293,90 +1882,6 @@
    "streak": 1,
    "status": "maybe",
    "reports": 1
-  },
-  {
-   "id": "S419880039:snogoo",
-   "checklist": "S419880039",
-   "species": "Snow Goose",
-   "sci": "Anser caerulescens",
-   "code": "snogoo",
-   "count": 1,
-   "location": "Pillar Point Harbor--West Point Ave. Riparian areas,  Freshwater Pond trails,  includes Maverick's Beach",
-   "locId": "L785035",
-   "county": "San Mateo",
-   "lat": 37.5018956,
-   "lng": -122.4967432,
-   "approximate": false,
-   "datetime": "2026-12-26 07:07",
-   "observer": "Joseph Lofthouse",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-11T07:11:04+00:00",
-   "photo": {
-    "file": "photos/species_snogoo.jpg",
-    "page": "https://www.inaturalist.org/taxa/558426",
-    "credit": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD.",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-16",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-26"
-   ],
-   "days_reported": 10,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 15
-  },
-  {
-   "id": "S419880039:rosgoo",
-   "checklist": "S419880039",
-   "species": "Ross's Goose",
-   "sci": "Anser rossii",
-   "code": "rosgoo",
-   "count": 2,
-   "location": "Pillar Point Harbor--West Point Ave. Riparian areas,  Freshwater Pond trails,  includes Maverick's Beach",
-   "locId": "L785035",
-   "county": "San Mateo",
-   "lat": 37.5018956,
-   "lng": -122.4967432,
-   "approximate": false,
-   "datetime": "2026-12-26 07:07",
-   "observer": "Joseph Lofthouse",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-17T11:45:29+00:00",
-   "photo": {
-    "file": "photos/species_rosgoo.jpg",
-    "page": "https://www.inaturalist.org/taxa/558427",
-    "credit": "(c) Andrew Cannizzaro, some rights reserved (CC BY), uploaded by Andrew Cannizzaro",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-16",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-24",
-    "2026-12-26"
-   ],
-   "days_reported": 6,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 11
   },
   {
    "id": "S419730086:bkvshe",
@@ -4126,54 +4631,6 @@
    "reports": 1
   },
   {
-   "id": "S419733355:royter1",
-   "checklist": "S419733355",
-   "species": "Royal Tern",
-   "sci": "Thalasseus maximus",
-   "code": "royter1",
-   "count": 2,
-   "location": "Gazos Creek Beach -- west of Hwy 1 only",
-   "locId": "L726597",
-   "county": "San Mateo",
-   "lat": 37.1664418,
-   "lng": -122.3617825,
-   "approximate": false,
-   "datetime": "2026-12-25 15:17",
-   "observer": "Eli Gross",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-11-28T22:22:52+00:00",
-   "photo": {
-    "file": "photos/species_royter1.jpg",
-    "page": "https://www.inaturalist.org/taxa/144539",
-    "credit": "(c) Omar Del Toro, some rights reserved (CC BY-NC), uploaded by Omar Del Toro",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-27",
-    "2026-11-28",
-    "2026-12-01",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-19",
-    "2026-12-25"
-   ],
-   "days_reported": 14,
-   "streak": 1,
-   "status": "gone",
-   "reports": 25
-  },
-  {
    "id": "S419710473:marmur",
    "checklist": "S419710473",
    "species": "Marbled Murrelet",
@@ -4256,6 +4713,41 @@
    "streak": 1,
    "status": "gone",
    "reports": 1
+  },
+  {
+   "id": "S420257590:palwar3",
+   "checklist": "S420257590",
+   "species": "Palm Warbler (Western)",
+   "sci": "Setophaga palmarum",
+   "code": "palwar3",
+   "count": 1,
+   "location": "Cypress Lawn Cemetery--Northeast Side",
+   "locId": "L601796",
+   "county": "San Mateo",
+   "lat": 37.6764652,
+   "lng": -122.4516928,
+   "approximate": false,
+   "datetime": "2026-12-25 15:08",
+   "observer": "Max Lara",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-27T18:55:50+00:00",
+   "photo": {
+    "file": "photos/species_palwar3.jpg",
+    "page": "https://www.inaturalist.org/taxa/145242",
+    "credit": "(c) burkh4rt, some rights reserved (CC BY-NC)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-25"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "gone",
+   "reports": 2
   },
   {
    "id": "S419701491:rethaw",
@@ -8807,7 +9299,7 @@
    "approximate": false,
    "datetime": "2026-12-25 07:26",
    "observer": "Teale Fristoe",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -12717,41 +13209,6 @@
    "reports": 2
   },
   {
-   "id": "S419395977:snogoo",
-   "checklist": "S419395977",
-   "species": "Snow Goose",
-   "sci": "Anser caerulescens",
-   "code": "snogoo",
-   "count": 2,
-   "location": "Mavericks Cliffs Trail, Half Moon Bay US-CA 37.50155, -122.49683",
-   "locId": "L16667363",
-   "county": "San Mateo",
-   "lat": 37.50035183704248,
-   "lng": -122.4953152492184,
-   "approximate": true,
-   "datetime": "2026-12-24 10:51",
-   "observer": "Katie Sanborn",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-25T09:08:38+00:00",
-   "photo": {
-    "file": "photos/species_snogoo.jpg",
-    "page": "https://www.inaturalist.org/taxa/558426",
-    "credit": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD.",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-24"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "gone",
-   "reports": 1
-  },
-  {
    "id": "S419395977:rosgoo",
    "checklist": "S419395977",
    "species": "Ross's Goose",
@@ -12775,6 +13232,41 @@
     "file": "photos/species_rosgoo.jpg",
     "page": "https://www.inaturalist.org/taxa/558427",
     "credit": "(c) Andrew Cannizzaro, some rights reserved (CC BY), uploaded by Andrew Cannizzaro",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-24"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "gone",
+   "reports": 1
+  },
+  {
+   "id": "S419395977:snogoo",
+   "checklist": "S419395977",
+   "species": "Snow Goose",
+   "sci": "Anser caerulescens",
+   "code": "snogoo",
+   "count": 2,
+   "location": "Mavericks Cliffs Trail, Half Moon Bay US-CA 37.50155, -122.49683",
+   "locId": "L16667363",
+   "county": "San Mateo",
+   "lat": 37.50035183704248,
+   "lng": -122.4953152492184,
+   "approximate": true,
+   "datetime": "2026-12-24 10:51",
+   "observer": "Katie Sanborn",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-25T09:08:38+00:00",
+   "photo": {
+    "file": "photos/species_snogoo.jpg",
+    "page": "https://www.inaturalist.org/taxa/558426",
+    "credit": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD.",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -13208,8 +13700,8 @@
    "reports": 1
   },
   {
-   "id": "S420041661:sonspa8",
-   "checklist": "S420041661",
+   "id": "S420194079:sonspa8",
+   "checklist": "S420194079",
    "species": "Song Sparrow (San Pablo Bay)",
    "sci": "Melospiza melodia",
    "code": "sonspa8",
@@ -13221,8 +13713,8 @@
    "lng": -122.4905741,
    "approximate": false,
    "datetime": "2026-12-24 10:05",
-   "observer": "Teale Fristoe",
-   "confirmed": false,
+   "observer": "Tony Iwane",
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -13240,7 +13732,7 @@
    "days_reported": 1,
    "streak": 1,
    "status": "gone",
-   "reports": 1
+   "reports": 2
   },
   {
    "id": "S419387658:rusbla",
@@ -30905,7 +31397,7 @@
    "approximate": false,
    "datetime": "2026-12-21 09:23",
    "observer": "Matee Manakitivipart",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -31533,96 +32025,6 @@
    "streak": 1,
    "status": "gone",
    "reports": 1
-  },
-  {
-   "id": "S418996321:bkvshe",
-   "checklist": "S418996321",
-   "species": "Black-vented Shearwater",
-   "sci": "Puffinus opisthomelas",
-   "code": "bkvshe",
-   "count": 10,
-   "location": "Pigeon Pt.",
-   "locId": "L271476",
-   "county": "San Mateo",
-   "lat": 37.182,
-   "lng": -122.394,
-   "approximate": false,
-   "datetime": "2026-12-21 07:20",
-   "observer": "Caitlin Chock",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-11-27T23:54:26+00:00",
-   "photo": {
-    "file": "photos/species_bkvshe.jpg",
-    "page": "https://www.inaturalist.org/taxa/4105",
-    "credit": "(c) Glen Tepke, some rights reserved (CC BY-NC-ND)",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-27",
-    "2026-11-28",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-21"
-   ],
-   "days_reported": 13,
-   "streak": 1,
-   "status": "gone",
-   "reports": 33
-  },
-  {
-   "id": "S418996321:royter1",
-   "checklist": "S418996321",
-   "species": "Royal Tern",
-   "sci": "Thalasseus maximus",
-   "code": "royter1",
-   "count": 5,
-   "location": "Pigeon Pt.",
-   "locId": "L271476",
-   "county": "San Mateo",
-   "lat": 37.182,
-   "lng": -122.394,
-   "approximate": false,
-   "datetime": "2026-12-21 07:20",
-   "observer": "Caitlin Chock",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-11-27T23:54:26+00:00",
-   "photo": {
-    "file": "photos/species_royter1.jpg",
-    "page": "https://www.inaturalist.org/taxa/144539",
-    "credit": "(c) Omar Del Toro, some rights reserved (CC BY-NC), uploaded by Omar Del Toro",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-27",
-    "2026-11-28",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-21"
-   ],
-   "days_reported": 9,
-   "streak": 1,
-   "status": "gone",
-   "reports": 18
   },
   {
    "id": "S418650033:caltow",
@@ -36403,48 +36805,6 @@
    "streak": 1,
    "status": "gone",
    "reports": 1
-  },
-  {
-   "id": "S419248854:chispa",
-   "checklist": "S419248854",
-   "species": "Chipping Sparrow",
-   "sci": "Spizella passerina",
-   "code": "chispa",
-   "count": 2,
-   "location": "TJ Martin Park",
-   "locId": "L3201431",
-   "county": "Santa Clara",
-   "lat": 37.2327202,
-   "lng": -121.8897915,
-   "approximate": false,
-   "datetime": "2026-12-20 08:14",
-   "observer": "Manoj Das",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-11-30T21:04:50+00:00",
-   "photo": {
-    "file": "photos/species_chispa.jpg",
-    "page": "https://www.inaturalist.org/taxa/9135",
-    "credit": "(c) Weston Barker, some rights reserved (CC BY-NC), uploaded by Weston Barker",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-04",
-    "2026-12-06",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-13",
-    "2026-12-20"
-   ],
-   "days_reported": 8,
-   "streak": 1,
-   "status": "gone",
-   "reports": 11
   },
   {
    "id": "S418403721:evegro",

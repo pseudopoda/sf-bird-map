@@ -2371,5 +2371,12 @@
   "credit": "(c) Cynthia Crawford, all rights reserved, uploaded by Cynthia Crawford",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:xanmur2": {
+  "file": "photos/species_xanmur2.jpg",
+  "page": "https://www.inaturalist.org/taxa/199915",
+  "credit": "(c) idavignon, some rights reserved (CC BY-NC), uploaded by idavignon",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
