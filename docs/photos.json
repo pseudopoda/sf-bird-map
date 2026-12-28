@@ -2392,5 +2392,19 @@
   "credit": "(c) Kim Moore, all rights reserved, uploaded by Kim Moore",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:brespa": {
+  "file": "photos/species_brespa.jpg",
+  "page": "https://www.inaturalist.org/taxa/9144",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:tufduc": {
+  "file": "photos/species_tufduc.jpg",
+  "page": "https://www.inaturalist.org/taxa/7046",
+  "credit": "(c) Oliver Drescher, all rights reserved, uploaded by Oliver Drescher",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
