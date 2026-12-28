@@ -2406,5 +2406,12 @@
   "credit": "(c) Oliver Drescher, all rights reserved, uploaded by Oliver Drescher",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:cintea": {
+  "file": "photos/species_cintea.jpg",
+  "page": "https://www.inaturalist.org/taxa/558434",
+  "credit": "(c) Mariano Fern\u00e1ndez Kloster, some rights reserved (CC BY-NC), uploaded by Mariano Fern\u00e1ndez Kloster",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
