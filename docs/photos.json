@@ -2378,5 +2378,19 @@
   "credit": "(c) idavignon, some rights reserved (CC BY-NC), uploaded by idavignon",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:lawgol": {
+  "file": "photos/species_lawgol.jpg",
+  "page": "https://www.inaturalist.org/taxa/145309",
+  "credit": "(c) birdenheck, some rights reserved (CC BY-NC)",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:allhum": {
+  "file": "photos/species_allhum.jpg",
+  "page": "https://www.inaturalist.org/taxa/6359",
+  "credit": "(c) Kim Moore, all rights reserved, uploaded by Kim Moore",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
