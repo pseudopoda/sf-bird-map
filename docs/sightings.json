@@ -1,6 +1,342 @@
 {
- "generated": "2026-12-29T09:43:04+00:00",
+ "generated": "2026-12-29T21:17:44+00:00",
  "sightings": [
+  {
+   "id": "S420951417:x00059",
+   "checklist": "S420951417",
+   "species": "Townsend's x Hermit Warbler (hybrid)",
+   "sci": "Setophaga townsendi x occidentalis",
+   "code": "x00059",
+   "count": 1,
+   "location": "Haight-Ashbury - Gamble Memorial Park 37.76657, -122.44816",
+   "locId": "L39648752",
+   "county": "San Francisco",
+   "lat": 37.7664419,
+   "lng": -122.4486393,
+   "approximate": false,
+   "datetime": "2026-12-29 10:48",
+   "observer": "Paul Saraceni",
+   "confirmed": true,
+   "alerts": [
+    "needs",
+    "rare"
+   ],
+   "added": "2026-12-04T09:12:24+00:00",
+   "photo": null,
+   "dates": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-06",
+    "2026-12-11",
+    "2026-12-16",
+    "2026-12-21",
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "days_reported": 8,
+   "streak": 2,
+   "status": "staying",
+   "reports": 8
+  },
+  {
+   "id": "S420956116:trokin",
+   "checklist": "S420956116",
+   "species": "Tropical Kingbird",
+   "sci": "Tyrannus melancholicus",
+   "code": "trokin",
+   "count": 2,
+   "location": "480 Avenue Alhambra",
+   "locId": "L81163565",
+   "county": "San Mateo",
+   "lat": 37.50130471655355,
+   "lng": -122.4726585542591,
+   "approximate": true,
+   "datetime": "2026-12-29 10:45",
+   "observer": "Francs Sermon",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-29T21:17:44+00:00",
+   "photo": {
+    "file": "photos/species_trokin.jpg",
+    "page": "https://www.inaturalist.org/taxa/16787",
+    "credit": "(c) Steven Mlodinow, some rights reserved (CC BY-NC), uploaded by Steven Mlodinow",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-29"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S420938303:evegro1",
+   "checklist": "S420938303",
+   "species": "Evening Grosbeak (Northwestern or type 1)",
+   "sci": "Hesperiphona vespertina",
+   "code": "evegro1",
+   "count": 12,
+   "location": "Sunset Glen Drive, San Jose",
+   "locId": "L80290115",
+   "county": "Santa Clara",
+   "lat": 37.23614593607793,
+   "lng": -121.84438864537327,
+   "approximate": true,
+   "datetime": "2026-12-29 10:27",
+   "observer": "Garrett Lau",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-05T23:17:54+00:00",
+   "photo": {
+    "file": "photos/species_evegro1.jpg",
+    "page": "https://www.inaturalist.org/taxa/1650411",
+    "credit": "(c) jrheinen, some rights reserved (CC BY-NC), uploaded by jrheinen",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-29"
+   ],
+   "days_reported": 3,
+   "streak": 1,
+   "status": "staying",
+   "reports": 3
+  },
+  {
+   "id": "S420898246:snogoo",
+   "checklist": "S420898246",
+   "species": "Snow Goose",
+   "sci": "Anser caerulescens",
+   "code": "snogoo",
+   "count": 2,
+   "location": "stakeout Ross's Gull, Agricultural field across from Half Moon Bay Airport (2017)",
+   "locId": "L5258551",
+   "county": "San Mateo",
+   "lat": 37.5135249,
+   "lng": -122.491765,
+   "approximate": false,
+   "datetime": "2026-12-29 08:56",
+   "observer": "Andre Giraldi",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-27T18:55:50+00:00",
+   "photo": {
+    "file": "photos/species_snogoo.jpg",
+    "page": "https://www.inaturalist.org/taxa/558426",
+    "credit": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD.",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-27",
+    "2026-12-29"
+   ],
+   "days_reported": 2,
+   "streak": 1,
+   "status": "staying",
+   "reports": 2
+  },
+  {
+   "id": "S420948115:redcro",
+   "checklist": "S420948115",
+   "species": "Red Crossbill",
+   "sci": "Loxia curvirostra",
+   "code": "redcro",
+   "count": 2,
+   "location": "Fort Funston - for long traveling lists - use specific hotspot where appropriate",
+   "locId": "L266117",
+   "county": "San Francisco",
+   "lat": 37.7187559,
+   "lng": -122.5028394,
+   "approximate": false,
+   "datetime": "2026-12-29 07:56",
+   "observer": "Christina Choi",
+   "confirmed": true,
+   "alerts": [
+    "needs",
+    "rare"
+   ],
+   "added": "2026-12-12T07:07:02+00:00",
+   "photo": {
+    "file": "photos/species_redcro.jpg",
+    "page": "https://www.inaturalist.org/taxa/10411",
+    "credit": "(c) Tom_Reichner, all rights reserved, uploaded by Tom_Reichner",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-11",
+    "2026-12-29"
+   ],
+   "days_reported": 2,
+   "streak": 1,
+   "status": "staying",
+   "reports": 4
+  },
+  {
+   "id": "S420882745:evegro",
+   "checklist": "S420882745",
+   "species": "Evening Grosbeak",
+   "sci": "Hesperiphona vespertina",
+   "code": "evegro",
+   "count": 6,
+   "location": "The Harker School - Lower School",
+   "locId": "L79754040",
+   "county": "Santa Clara",
+   "lat": 37.283475,
+   "lng": -121.977552,
+   "approximate": false,
+   "datetime": "2026-12-29 07:35",
+   "observer": "Mohan S",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-11-29T22:28:07+00:00",
+   "photo": {
+    "file": "photos/species_evegro.jpg",
+    "page": "https://www.inaturalist.org/taxa/1650411",
+    "credit": "(c) jrheinen, some rights reserved (CC BY-NC), uploaded by jrheinen",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-11-29",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-12",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-20",
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "days_reported": 13,
+   "streak": 2,
+   "status": "staying",
+   "reports": 33
+  },
+  {
+   "id": "S420896965:sumtan",
+   "checklist": "S420896965",
+   "species": "Summer Tanager",
+   "sci": "Piranga rubra",
+   "code": "sumtan",
+   "count": 1,
+   "location": "Randol Creek Trail",
+   "locId": "L56424201",
+   "county": "Santa Clara",
+   "lat": 37.204856,
+   "lng": -121.846303,
+   "approximate": false,
+   "datetime": "2026-12-29 07:27",
+   "observer": "John Scharpen",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-27T23:59:38+00:00",
+   "photo": {
+    "file": "photos/species_sumtan.jpg",
+    "page": "https://www.inaturalist.org/taxa/9915",
+    "credit": "(c) Josh van der Meulen, some rights reserved (CC BY-NC-ND), uploaded by Josh van der Meulen",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "days_reported": 3,
+   "streak": 3,
+   "status": "staying",
+   "reports": 6
+  },
+  {
+   "id": "S420914357:sander",
+   "checklist": "S420914357",
+   "species": "Sanderling",
+   "sci": "Calidris alba",
+   "code": "sander",
+   "count": 10,
+   "location": "Palo Alto Baylands",
+   "locId": "L152122",
+   "county": "Santa Clara",
+   "lat": 37.459167,
+   "lng": -122.10445,
+   "approximate": false,
+   "datetime": "2026-12-29 07:26",
+   "observer": "jeremy simmons",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-29T21:17:44+00:00",
+   "photo": {
+    "file": "photos/species_sander.jpg",
+    "page": "https://www.inaturalist.org/taxa/3849",
+    "credit": "(c) Marco Chan, some rights reserved (CC BY), uploaded by Marco Chan",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-29"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S420944399:harduc",
+   "checklist": "S420944399",
+   "species": "Harlequin Duck",
+   "sci": "Histrionicus histrionicus",
+   "code": "harduc",
+   "count": null,
+   "location": "San Mateo, CA, USA",
+   "locId": "L81161687",
+   "county": "San Mateo",
+   "lat": 37.59005286175885,
+   "lng": -122.31432982692357,
+   "approximate": true,
+   "datetime": "2026-12-28 17:37",
+   "observer": "Anonymous eBirder",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-29T21:17:44+00:00",
+   "photo": {
+    "file": "photos/species_harduc.jpg",
+    "page": "https://www.inaturalist.org/taxa/7111",
+    "credit": "(c) \u0410\u043d\u0442\u043e\u043d \u0412\u0438\u043d\u043e\u0433\u0440\u0430\u0434\u043e\u0432, some rights reserved (CC BY-NC), uploaded by \u0410\u043d\u0442\u043e\u043d \u0412\u0438\u043d\u043e\u0433\u0440\u0430\u0434\u043e\u0432",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-28"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
   {
    "id": "S420710670:lbbgul",
    "checklist": "S420710670",
@@ -108,6 +444,76 @@
    "streak": 1,
    "status": "maybe",
    "reports": 2
+  },
+  {
+   "id": "S420945446:willet2",
+   "checklist": "S420945446",
+   "species": "Saltmarsh Willet",
+   "sci": "Tringa semipalmata",
+   "code": "willet2",
+   "count": null,
+   "location": "Foster City, CA, USA",
+   "locId": "L81161685",
+   "county": "San Mateo",
+   "lat": 37.56326579659691,
+   "lng": -122.24541234614911,
+   "approximate": true,
+   "datetime": "2026-12-28 16:23",
+   "observer": "Anonymous eBirder",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-29T21:17:44+00:00",
+   "photo": {
+    "file": "photos/species_willet2.jpg",
+    "page": "https://www.inaturalist.org/taxa/144491",
+    "credit": "(c) Bridget Spencer, some rights reserved (CC BY-NC), uploaded by Bridget Spencer",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-28"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
+  {
+   "id": "S420917782:rufhum",
+   "checklist": "S420917782",
+   "species": "Rufous Hummingbird",
+   "sci": "Selasphorus rufus",
+   "code": "rufhum",
+   "count": 1,
+   "location": "Aerial Way, San Francisco US-CA 37.752565, -122.470508",
+   "locId": "L81156195",
+   "county": "San Francisco",
+   "lat": 37.75205096703042,
+   "lng": -122.47278418727062,
+   "approximate": true,
+   "datetime": "2026-12-28 16:12",
+   "observer": "Nancy Palmer",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-29T21:17:44+00:00",
+   "photo": {
+    "file": "photos/species_rufhum.jpg",
+    "page": "https://www.inaturalist.org/taxa/6363",
+    "credit": "(c) Roberto Carlos Martinez, all rights reserved, uploaded by Roberto Carlos Martinez",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-28"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
   },
   {
    "id": "S420690778:rusbla",
@@ -218,6 +624,41 @@
    "reports": 3
   },
   {
+   "id": "S420658384:amerob",
+   "checklist": "S420658384",
+   "species": "American Robin",
+   "sci": "Turdus migratorius",
+   "code": "amerob",
+   "count": 3,
+   "location": "Sunset District - Park Side Square and Playground",
+   "locId": "L1018551",
+   "county": "San Francisco",
+   "lat": 37.7379546,
+   "lng": -122.484169,
+   "approximate": false,
+   "datetime": "2026-12-28 13:12",
+   "observer": null,
+   "confirmed": false,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-29T09:43:04+00:00",
+   "photo": {
+    "file": "photos/species_amerob.jpg",
+    "page": "https://www.inaturalist.org/taxa/12727",
+    "credit": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-28"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 1
+  },
+  {
    "id": "S420658387:comrav",
    "checklist": "S420658387",
    "species": "Common Raven",
@@ -276,41 +717,6 @@
     "file": "photos/species_eursta.jpg",
     "page": "https://www.inaturalist.org/taxa/14850",
     "credit": "(c) Fran Wiesner, some rights reserved (CC BY-NC-ND), uploaded by Fran Wiesner",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-28"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
-  },
-  {
-   "id": "S420658384:amerob",
-   "checklist": "S420658384",
-   "species": "American Robin",
-   "sci": "Turdus migratorius",
-   "code": "amerob",
-   "count": 3,
-   "location": "Sunset District - Park Side Square and Playground",
-   "locId": "L1018551",
-   "county": "San Francisco",
-   "lat": 37.7379546,
-   "lng": -122.484169,
-   "approximate": false,
-   "datetime": "2026-12-28 13:12",
-   "observer": null,
-   "confirmed": false,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-29T09:43:04+00:00",
-   "photo": {
-    "file": "photos/species_amerob.jpg",
-    "page": "https://www.inaturalist.org/taxa/12727",
-    "credit": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds",
     "generic": true,
     "source": "iNaturalist"
    },
@@ -465,42 +871,6 @@
    "streak": 5,
    "status": "maybe",
    "reports": 40
-  },
-  {
-   "id": "S420633536:x00059",
-   "checklist": "S420633536",
-   "species": "Townsend's x Hermit Warbler (hybrid)",
-   "sci": "Setophaga townsendi x occidentalis",
-   "code": "x00059",
-   "count": 1,
-   "location": "Haight-Ashbury - Gamble Memorial Park 37.76657, -122.44816",
-   "locId": "L39648752",
-   "county": "San Francisco",
-   "lat": 37.7664419,
-   "lng": -122.4486393,
-   "approximate": false,
-   "datetime": "2026-12-28 11:05",
-   "observer": "Paul Saraceni",
-   "confirmed": true,
-   "alerts": [
-    "needs",
-    "rare"
-   ],
-   "added": "2026-12-04T09:12:24+00:00",
-   "photo": null,
-   "dates": [
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-06",
-    "2026-12-11",
-    "2026-12-16",
-    "2026-12-21",
-    "2026-12-28"
-   ],
-   "days_reported": 7,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 7
   },
   {
    "id": "S420697566:snogoo",
@@ -694,88 +1064,6 @@
    "streak": 1,
    "status": "maybe",
    "reports": 1
-  },
-  {
-   "id": "S420625812:sumtan",
-   "checklist": "S420625812",
-   "species": "Summer Tanager",
-   "sci": "Piranga rubra",
-   "code": "sumtan",
-   "count": 1,
-   "location": "Randol Creek Trail",
-   "locId": "L56424201",
-   "county": "Santa Clara",
-   "lat": 37.204856,
-   "lng": -121.846303,
-   "approximate": false,
-   "datetime": "2026-12-28 10:40",
-   "observer": "Susan Chen",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-27T23:59:38+00:00",
-   "photo": {
-    "file": "photos/species_sumtan.jpg",
-    "page": "https://www.inaturalist.org/taxa/9915",
-    "credit": "(c) Josh van der Meulen, some rights reserved (CC BY-NC-ND), uploaded by Josh van der Meulen",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-27",
-    "2026-12-28"
-   ],
-   "days_reported": 2,
-   "streak": 2,
-   "status": "maybe",
-   "reports": 5
-  },
-  {
-   "id": "S420619533:evegro",
-   "checklist": "S420619533",
-   "species": "Evening Grosbeak",
-   "sci": "Hesperiphona vespertina",
-   "code": "evegro",
-   "count": 4,
-   "location": "The Harker School - Lower School",
-   "locId": "L79754040",
-   "county": "Santa Clara",
-   "lat": 37.283475,
-   "lng": -121.977552,
-   "approximate": false,
-   "datetime": "2026-12-28 10:34",
-   "observer": "Yuka Wu",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-11-29T22:28:07+00:00",
-   "photo": {
-    "file": "photos/species_evegro.jpg",
-    "page": "https://www.inaturalist.org/taxa/1650411",
-    "credit": "(c) jrheinen, some rights reserved (CC BY-NC), uploaded by jrheinen",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-11-29",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-12",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-20",
-    "2026-12-28"
-   ],
-   "days_reported": 12,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 32
   },
   {
    "id": "S420620740:heegul",
@@ -2310,8 +2598,8 @@
    "reports": 3
   },
   {
-   "id": "S420731764:surfbi",
-   "checklist": "S420731764",
+   "id": "S420963129:surfbi",
+   "checklist": "S420963129",
    "species": "Surfbird",
    "sci": "Calidris virgata",
    "code": "surfbi",
@@ -2323,7 +2611,7 @@
    "lng": -123.002789,
    "approximate": false,
    "datetime": "2026-12-28 07:00",
-   "observer": "Sophie Neiblum",
+   "observer": "Maddie Tiemann",
    "confirmed": true,
    "alerts": [
     "needs",
@@ -2350,7 +2638,7 @@
    "days_reported": 8,
    "streak": 2,
    "status": "maybe",
-   "reports": 31
+   "reports": 32
   },
   {
    "id": "S420731764:rengre",
@@ -8130,7 +8418,7 @@
    "approximate": false,
    "datetime": "2026-12-27 12:56",
    "observer": "Scott Laudermilch",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -13486,56 +13774,21 @@
    "reports": 1
   },
   {
-   "id": "S420248111:snogoo",
-   "checklist": "S420248111",
-   "species": "Snow Goose",
-   "sci": "Anser caerulescens",
-   "code": "snogoo",
-   "count": 1,
-   "location": "stakeout Ross's Gull, Agricultural field across from Half Moon Bay Airport (2017)",
-   "locId": "L5258551",
-   "county": "San Mateo",
-   "lat": 37.5135249,
-   "lng": -122.491765,
-   "approximate": false,
-   "datetime": "2026-12-27 09:14",
-   "observer": "Richard Trinkner",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-27T18:55:50+00:00",
-   "photo": {
-    "file": "photos/species_snogoo.jpg",
-    "page": "https://www.inaturalist.org/taxa/558426",
-    "credit": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD.",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-27"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "gone",
-   "reports": 1
-  },
-  {
-   "id": "S420386639:pacloo",
-   "checklist": "S420386639",
+   "id": "S420885072:pacloo",
+   "checklist": "S420885072",
    "species": "Pacific Loon",
    "sci": "Gavia pacifica",
    "code": "pacloo",
    "count": 1,
-   "location": "Bay Boat Trip, San Francisco, California, US (37.744, -122.363)",
+   "location": "SF CBC, San Francisco Waters heading south, San Francisco, California, US (37.744, -122.363)",
    "locId": "L81044086",
    "county": "San Francisco",
-   "lat": 37.743257086990425,
-   "lng": -122.36436905509615,
+   "lat": 37.7461695151526,
+   "lng": -122.36292737434694,
    "approximate": true,
    "datetime": "2026-12-27 09:14",
-   "observer": "Caoimh\u00edn Perkins",
-   "confirmed": false,
+   "observer": "Gerry McChesney",
+   "confirmed": true,
    "alerts": [
     "needs",
     "rare"
@@ -13554,7 +13807,7 @@
    "days_reported": 1,
    "streak": 1,
    "status": "gone",
-   "reports": 2
+   "reports": 3
   },
   {
    "id": "S420410359:bulori",
@@ -17876,8 +18129,8 @@
    "reports": 3
   },
   {
-   "id": "S420550099:amepip",
-   "checklist": "S420550099",
+   "id": "S420869608:amepip",
+   "checklist": "S420869608",
    "species": "American Pipit",
    "sci": "Anthus rubescens",
    "code": "amepip",
@@ -17885,11 +18138,11 @@
    "location": "2006\u20132098 Great Hwy, San Francisco US-CA (37.7489,-122.5080)",
    "locId": "L10354115",
    "county": "San Francisco",
-   "lat": 37.75074676309707,
-   "lng": -122.51010153163091,
+   "lat": 37.748120817023796,
+   "lng": -122.50906942607286,
    "approximate": true,
    "datetime": "2026-12-27 06:54",
-   "observer": "Alfred Wang",
+   "observer": "Tammy Wang",
    "confirmed": false,
    "alerts": [
     "needs",
@@ -17909,7 +18162,7 @@
    "days_reported": 1,
    "streak": 1,
    "status": "gone",
-   "reports": 6
+   "reports": 7
   },
   {
    "id": "S420411445:rinduc",
@@ -18546,8 +18799,8 @@
    "reports": 2
   },
   {
-   "id": "S420040735:lewwoo",
-   "checklist": "S420040735",
+   "id": "S420925523:lewwoo",
+   "checklist": "S420925523",
    "species": "Lewis's Woodpecker",
    "sci": "Melanerpes lewis",
    "code": "lewwoo",
@@ -18555,11 +18808,11 @@
    "location": "Mount Tamalpais Mortuary and Cemetery, San Rafael US-CA 37.98823, -122.55570",
    "locId": "L16780734",
    "county": "Marin",
-   "lat": 37.989788782785205,
-   "lng": -122.55494733030201,
+   "lat": 37.98645015136053,
+   "lng": -122.55405023494095,
    "approximate": true,
    "datetime": "2026-12-26 13:54",
-   "observer": "Russell Scalf",
+   "observer": "Alison Pence",
    "confirmed": false,
    "alerts": [
     "rare"
@@ -18578,7 +18831,7 @@
    "days_reported": 1,
    "streak": 1,
    "status": "gone",
-   "reports": 2
+   "reports": 3
   },
   {
    "id": "S419982775:houspa",
@@ -29414,6 +29667,41 @@
    "streak": 1,
    "status": "gone",
    "reports": 4
+  },
+  {
+   "id": "S419450075:bargol",
+   "checklist": "S419450075",
+   "species": "Barrow's Goldeneye",
+   "sci": "Bucephala islandica",
+   "code": "bargol",
+   "count": 1,
+   "location": "Alviso Slough",
+   "locId": "L694948",
+   "county": "Santa Clara",
+   "lat": 37.4264055,
+   "lng": -121.9790393,
+   "approximate": false,
+   "datetime": "2026-12-24 10:11",
+   "observer": "Melissa Johnson",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-29T21:17:44+00:00",
+   "photo": {
+    "file": "photos/species_bargol.jpg",
+    "page": "https://www.inaturalist.org/taxa/6994",
+    "credit": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-24"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "gone",
+   "reports": 1
   },
   {
    "id": "S419378603:harspa",
