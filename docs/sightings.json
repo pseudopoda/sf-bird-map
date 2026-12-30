@@ -1,6 +1,255 @@
 {
- "generated": "2026-12-30T12:56:03+00:00",
+ "generated": "2026-12-30T20:48:25+00:00",
  "sightings": [
+  {
+   "id": "S421261604:evegro",
+   "checklist": "S421261604",
+   "species": "Evening Grosbeak",
+   "sci": "Hesperiphona vespertina",
+   "code": "evegro",
+   "count": 20,
+   "location": "Harwood Hill Hike",
+   "locId": "L6493401",
+   "county": "Santa Clara",
+   "lat": 37.2251816501933,
+   "lng": -121.91382602358982,
+   "approximate": true,
+   "datetime": "2026-12-30 11:55",
+   "observer": "Eve Meier",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-30T20:48:25+00:00",
+   "photo": {
+    "file": "photos/species_evegro.jpg",
+    "page": "https://www.inaturalist.org/taxa/1650411",
+    "credit": "(c) jrheinen, some rights reserved (CC BY-NC), uploaded by jrheinen",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-30"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S421260009:wlswar",
+   "checklist": "S421260009",
+   "species": "Wilson's Warbler",
+   "sci": "Cardellina pusilla",
+   "code": "wlswar",
+   "count": 1,
+   "location": "Lake Merced--west north lake heron/cormorant rookery (across from zoo)",
+   "locId": "L1058130",
+   "county": "San Francisco",
+   "lat": 37.7298769,
+   "lng": -122.5001121,
+   "approximate": false,
+   "datetime": "2026-12-30 11:20",
+   "observer": "Nico Stuurman",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-30T20:48:25+00:00",
+   "photo": {
+    "file": "photos/species_wlswar.jpg",
+    "page": "https://www.inaturalist.org/taxa/145276",
+    "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-30"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S421260009:swaspa",
+   "checklist": "S421260009",
+   "species": "Swamp Sparrow",
+   "sci": "Melospiza georgiana",
+   "code": "swaspa",
+   "count": 1,
+   "location": "Lake Merced--west north lake heron/cormorant rookery (across from zoo)",
+   "locId": "L1058130",
+   "county": "San Francisco",
+   "lat": 37.7298769,
+   "lng": -122.5001121,
+   "approximate": false,
+   "datetime": "2026-12-30 11:20",
+   "observer": "Nico Stuurman",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-30T20:48:25+00:00",
+   "photo": {
+    "file": "photos/species_swaspa.jpg",
+    "page": "https://www.inaturalist.org/taxa/9096",
+    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-30"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S421257280:redpha1",
+   "checklist": "S421257280",
+   "species": "Red Phalarope",
+   "sci": "Phalaropus fulicarius",
+   "code": "redpha1",
+   "count": 1,
+   "location": "Miller/Knox Regional Shoreline, Richmond US-CA 37.91445, -122.38696",
+   "locId": "L81215729",
+   "county": "Contra Costa",
+   "lat": 37.91651663178461,
+   "lng": -122.38580990912924,
+   "approximate": true,
+   "datetime": "2026-12-30 11:09",
+   "observer": "Lourdes Blanco",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-30T20:48:25+00:00",
+   "photo": {
+    "file": "photos/species_redpha1.jpg",
+    "page": "https://www.inaturalist.org/taxa/73203",
+    "credit": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-30"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S421232816:redpha1",
+   "checklist": "S421232816",
+   "species": "Red Phalarope",
+   "sci": "Phalaropus fulicarius",
+   "code": "redpha1",
+   "count": 1,
+   "location": "Miller/Knox Regional Shoreline, Richmond US-CA (37.9160,-122.3861)",
+   "locId": "L81211653",
+   "county": "Contra Costa",
+   "lat": 37.9140915633564,
+   "lng": -122.38649757818514,
+   "approximate": true,
+   "datetime": "2026-12-30 09:16",
+   "observer": "Lucy Snow",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-30T20:48:25+00:00",
+   "photo": {
+    "file": "photos/species_redpha1.jpg",
+    "page": "https://www.inaturalist.org/taxa/73203",
+    "credit": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-30"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S421223309:yebsap",
+   "checklist": "S421223309",
+   "species": "Yellow-bellied Sapsucker",
+   "sci": "Sphyrapicus varius",
+   "code": "yebsap",
+   "count": 1,
+   "location": "Infantry Terrace",
+   "locId": "L634537",
+   "county": "San Francisco",
+   "lat": 37.7978144,
+   "lng": -122.4609089,
+   "approximate": false,
+   "datetime": "2026-12-30 08:38",
+   "observer": "Tijmen Blankevoort",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-30T20:48:25+00:00",
+   "photo": {
+    "file": "photos/species_yebsap.jpg",
+    "page": "https://www.inaturalist.org/taxa/18463",
+    "credit": "(c) scaup, some rights reserved (CC BY)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-30"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S421209846:retloo",
+   "checklist": "S421209846",
+   "species": "Red-throated Loon",
+   "sci": "Gavia stellata",
+   "code": "retloo",
+   "count": 1,
+   "location": "Charleston Slough/Coast Casey Forebay",
+   "locId": "L730351",
+   "county": "Santa Clara",
+   "lat": 37.4359191,
+   "lng": -122.098918,
+   "approximate": false,
+   "datetime": "2026-12-30 06:56",
+   "observer": "Kirsten Holmquist",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-09T00:49:43+00:00",
+   "photo": {
+    "file": "photos/species_retloo.jpg",
+    "page": "https://www.inaturalist.org/taxa/4627",
+    "credit": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-05",
+    "2026-12-09",
+    "2026-12-12",
+    "2026-12-23",
+    "2026-12-30"
+   ],
+   "days_reported": 5,
+   "streak": 1,
+   "status": "staying",
+   "reports": 17
+  },
   {
    "id": "S421016298:rosgoo",
    "checklist": "S421016298",
@@ -2563,7 +2812,7 @@
    "approximate": true,
    "datetime": "2026-12-28 17:37",
    "observer": "Anonymous eBirder",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -6147,8 +6396,8 @@
    "reports": 12
   },
   {
-   "id": "S420963129:surfbi",
-   "checklist": "S420963129",
+   "id": "S421197654:surfbi",
+   "checklist": "S421197654",
    "species": "Surfbird",
    "sci": "Calidris virgata",
    "code": "surfbi",
@@ -6160,7 +6409,7 @@
    "lng": -123.002789,
    "approximate": false,
    "datetime": "2026-12-28 07:00",
-   "observer": "Maddie Tiemann",
+   "observer": "Tyler Bork",
    "confirmed": true,
    "alerts": [
     "needs",
@@ -6187,11 +6436,11 @@
    "days_reported": 8,
    "streak": 2,
    "status": "gone",
-   "reports": 32
+   "reports": 33
   },
   {
-   "id": "S420731764:rengre",
-   "checklist": "S420731764",
+   "id": "S421197654:rengre",
+   "checklist": "S421197654",
    "species": "Red-necked Grebe",
    "sci": "Podiceps grisegena",
    "code": "rengre",
@@ -6203,7 +6452,7 @@
    "lng": -123.002789,
    "approximate": false,
    "datetime": "2026-12-28 07:00",
-   "observer": "Sophie Neiblum",
+   "observer": "Tyler Bork",
    "confirmed": true,
    "alerts": [
     "needs",
@@ -6225,7 +6474,7 @@
    "days_reported": 3,
    "streak": 1,
    "status": "gone",
-   "reports": 8
+   "reports": 9
   },
   {
    "id": "S420418498:grhowl",
@@ -35435,44 +35684,6 @@
    "streak": 1,
    "status": "gone",
    "reports": 1
-  },
-  {
-   "id": "S419230450:retloo",
-   "checklist": "S419230450",
-   "species": "Red-throated Loon",
-   "sci": "Gavia stellata",
-   "code": "retloo",
-   "count": 1,
-   "location": "Charleston Slough/Coast Casey Forebay",
-   "locId": "L730351",
-   "county": "Santa Clara",
-   "lat": 37.4359191,
-   "lng": -122.098918,
-   "approximate": false,
-   "datetime": "2026-12-23 16:41",
-   "observer": "Rohan Prinja",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-09T00:49:43+00:00",
-   "photo": {
-    "file": "photos/species_retloo.jpg",
-    "page": "https://www.inaturalist.org/taxa/4627",
-    "credit": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-05",
-    "2026-12-09",
-    "2026-12-12",
-    "2026-12-23"
-   ],
-   "days_reported": 4,
-   "streak": 1,
-   "status": "gone",
-   "reports": 16
   },
   {
    "id": "S419366375:lesyel",
