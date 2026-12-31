@@ -1,6 +1,274 @@
 {
- "generated": "2026-12-31T13:14:07+00:00",
+ "generated": "2026-12-31T20:57:08+00:00",
  "sightings": [
+  {
+   "id": "S421560388:tufduc",
+   "checklist": "S421560388",
+   "species": "Tufted Duck",
+   "sci": "Aythya fuligula",
+   "code": "tufduc",
+   "count": 1,
+   "location": "Oracle Pond (pond area only) along Marine Pkwy",
+   "locId": "L1028642",
+   "county": "San Mateo",
+   "lat": 37.5296126,
+   "lng": -122.2639811,
+   "approximate": false,
+   "datetime": "2026-12-31 11:48",
+   "observer": "Chris Overington",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-31T03:44:35+00:00",
+   "photo": {
+    "file": "photos/species_tufduc.jpg",
+    "page": "https://www.inaturalist.org/taxa/7046",
+    "credit": "(c) Oliver Drescher, all rights reserved, uploaded by Oliver Drescher",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "days_reported": 2,
+   "streak": 2,
+   "status": "staying",
+   "reports": 2
+  },
+  {
+   "id": "S421561292:swaspa",
+   "checklist": "S421561292",
+   "species": "Swamp Sparrow",
+   "sci": "Melospiza georgiana",
+   "code": "swaspa",
+   "count": 1,
+   "location": "Lake Merced--west north lake heron/cormorant rookery (across from zoo)",
+   "locId": "L1058130",
+   "county": "San Francisco",
+   "lat": 37.7298769,
+   "lng": -122.5001121,
+   "approximate": false,
+   "datetime": "2026-12-31 11:13",
+   "observer": "Tijmen Blankevoort",
+   "confirmed": true,
+   "alerts": [
+    "needs",
+    "rare"
+   ],
+   "added": "2026-12-30T20:48:25+00:00",
+   "photo": {
+    "file": "photos/species_swaspa.jpg",
+    "page": "https://www.inaturalist.org/taxa/9096",
+    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "days_reported": 2,
+   "streak": 2,
+   "status": "staying",
+   "reports": 2
+  },
+  {
+   "id": "S421540516:rusbla",
+   "checklist": "S421540516",
+   "species": "Rusty Blackbird",
+   "sci": "Euphagus carolinus",
+   "code": "rusbla",
+   "count": 1,
+   "location": "Newhall Community Park",
+   "locId": "L593833",
+   "county": "Contra Costa",
+   "lat": 37.9565493,
+   "lng": -121.9810724,
+   "approximate": false,
+   "datetime": "2026-12-31 11:05",
+   "observer": "Amy Williamson",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-22T20:28:09+00:00",
+   "photo": {
+    "file": "photos/species_rusbla.jpg",
+    "page": "https://www.inaturalist.org/taxa/10322",
+    "credit": "(c) trisha_s, some rights reserved (CC BY-NC), uploaded by trisha_s",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "days_reported": 10,
+   "streak": 10,
+   "status": "staying",
+   "reports": 73
+  },
+  {
+   "id": "S421553047:pacloo",
+   "checklist": "S421553047",
+   "species": "Pacific Loon",
+   "sci": "Gavia pacifica",
+   "code": "pacloo",
+   "count": 1,
+   "location": "Fort Mason",
+   "locId": "L389606",
+   "county": "San Francisco",
+   "lat": 37.8051812,
+   "lng": -122.4285507,
+   "approximate": false,
+   "datetime": "2026-12-31 11:04",
+   "observer": "Taylor Tench",
+   "confirmed": false,
+   "alerts": [
+    "needs",
+    "rare"
+   ],
+   "added": "2026-12-31T03:44:35+00:00",
+   "photo": {
+    "file": "photos/species_pacloo.jpg",
+    "page": "https://www.inaturalist.org/taxa/4621",
+    "credit": "(c) Declan Troy, all rights reserved, uploaded by Declan Troy",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "days_reported": 2,
+   "streak": 2,
+   "status": "staying",
+   "reports": 2
+  },
+  {
+   "id": "S421533596:sonspa4",
+   "checklist": "S421533596",
+   "species": "Song Sparrow (Pacific Northwest)",
+   "sci": "Melospiza melodia",
+   "code": "sonspa4",
+   "count": 1,
+   "location": "Casa Del Mar, Half Moon Bay",
+   "locId": "L1357194",
+   "county": "San Mateo",
+   "lat": 37.474322763347615,
+   "lng": -122.44627469124592,
+   "approximate": true,
+   "datetime": "2026-12-31 10:52",
+   "observer": "Chris Hayward",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-02T00:00:17+00:00",
+   "photo": {
+    "file": "photos/species_sonspa4.jpg",
+    "page": "https://www.inaturalist.org/taxa/9100",
+    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-01",
+    "2026-12-07",
+    "2026-12-10",
+    "2026-12-15",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "days_reported": 10,
+   "streak": 2,
+   "status": "staying",
+   "reports": 14
+  },
+  {
+   "id": "S421523490:evegro",
+   "checklist": "S421523490",
+   "species": "Evening Grosbeak",
+   "sci": "Hesperiphona vespertina",
+   "code": "evegro",
+   "count": 15,
+   "location": "Birchfield Park, Hayward",
+   "locId": "L81259933",
+   "county": "Alameda",
+   "lat": 37.65454043640847,
+   "lng": -122.09986802493893,
+   "approximate": true,
+   "datetime": "2026-12-31 10:14",
+   "observer": "Christina Garcia",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-31T20:57:08+00:00",
+   "photo": {
+    "file": "photos/species_evegro.jpg",
+    "page": "https://www.inaturalist.org/taxa/1650411",
+    "credit": "(c) jrheinen, some rights reserved (CC BY-NC), uploaded by jrheinen",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-31"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S421522311:bkhgro",
+   "checklist": "S421522311",
+   "species": "Black-headed Grosbeak",
+   "sci": "Pheucticus melanocephalus",
+   "code": "bkhgro",
+   "count": 1,
+   "location": "1a. Yard Villa house",
+   "locId": "L4256428",
+   "county": "San Mateo",
+   "lat": 37.483822740076434,
+   "lng": -122.44065294094331,
+   "approximate": true,
+   "datetime": "2026-12-31 10:08",
+   "observer": "Paul Gater",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-31T20:57:08+00:00",
+   "photo": {
+    "file": "photos/species_bkhgro.jpg",
+    "page": "https://www.inaturalist.org/taxa/10274",
+    "credit": "(c) Andrew Thomas, some rights reserved (CC BY-NC), uploaded by Andrew Thomas",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-31"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
   {
    "id": "S421333118:wlswar",
    "checklist": "S421333118",
@@ -16,7 +284,7 @@
    "approximate": true,
    "datetime": "2026-12-30 16:40",
    "observer": "Daniel Scali",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -145,6 +413,45 @@
    "streak": 1,
    "status": "maybe",
    "reports": 2
+  },
+  {
+   "id": "S421512621:mouplo",
+   "checklist": "S421512621",
+   "species": "Mountain Plover",
+   "sci": "Anarhynchus montanus",
+   "code": "mouplo",
+   "count": 1,
+   "location": "Pt. Reyes--Abbotts Lagoon-seawatch",
+   "locId": "L1341608",
+   "county": "Marin",
+   "lat": 38.1212998,
+   "lng": -122.9572325,
+   "approximate": false,
+   "datetime": "2026-12-30 15:41",
+   "observer": "Daniel Kolbach",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-09T15:00:51+00:00",
+   "photo": {
+    "file": "photos/species_mouplo.jpg",
+    "page": "https://www.inaturalist.org/taxa/1505648",
+    "credit": "(c) Will Sweet, all rights reserved, uploaded by Will Sweet",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-08",
+    "2026-12-19",
+    "2026-12-23",
+    "2026-12-27",
+    "2026-12-30"
+   ],
+   "days_reported": 5,
+   "streak": 1,
+   "status": "maybe",
+   "reports": 12
   },
   {
    "id": "S421318037:sander",
@@ -1838,49 +2145,6 @@
    "reports": 4
   },
   {
-   "id": "S421312193:rusbla",
-   "checklist": "S421312193",
-   "species": "Rusty Blackbird",
-   "sci": "Euphagus carolinus",
-   "code": "rusbla",
-   "count": 1,
-   "location": "Newhall Community Park",
-   "locId": "L593833",
-   "county": "Contra Costa",
-   "lat": 37.9565493,
-   "lng": -121.9810724,
-   "approximate": false,
-   "datetime": "2026-12-30 14:35",
-   "observer": "Karen R",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-22T20:28:09+00:00",
-   "photo": {
-    "file": "photos/species_rusbla.jpg",
-    "page": "https://www.inaturalist.org/taxa/10322",
-    "credit": "(c) trisha_s, some rights reserved (CC BY-NC), uploaded by trisha_s",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "days_reported": 9,
-   "streak": 9,
-   "status": "maybe",
-   "reports": 72
-  },
-  {
    "id": "S421314463:evegro",
    "checklist": "S421314463",
    "species": "Evening Grosbeak",
@@ -1915,41 +2179,6 @@
    "streak": 1,
    "status": "maybe",
    "reports": 2
-  },
-  {
-   "id": "S421315110:tufduc",
-   "checklist": "S421315110",
-   "species": "Tufted Duck",
-   "sci": "Aythya fuligula",
-   "code": "tufduc",
-   "count": 1,
-   "location": "Oracle Pond (pond area only) along Marine Pkwy",
-   "locId": "L1028642",
-   "county": "San Mateo",
-   "lat": 37.5296126,
-   "lng": -122.2639811,
-   "approximate": false,
-   "datetime": "2026-12-30 14:30",
-   "observer": "Leonie Batkin",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-31T03:44:35+00:00",
-   "photo": {
-    "file": "photos/species_tufduc.jpg",
-    "page": "https://www.inaturalist.org/taxa/7046",
-    "credit": "(c) Oliver Drescher, all rights reserved, uploaded by Oliver Drescher",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-30"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
   },
   {
    "id": "S421320071:horgre",
@@ -2279,42 +2508,6 @@
    "reports": 3
   },
   {
-   "id": "S421292996:pacloo",
-   "checklist": "S421292996",
-   "species": "Pacific Loon",
-   "sci": "Gavia pacifica",
-   "code": "pacloo",
-   "count": 1,
-   "location": "Fort Mason",
-   "locId": "L389606",
-   "county": "San Francisco",
-   "lat": 37.8051812,
-   "lng": -122.4285507,
-   "approximate": false,
-   "datetime": "2026-12-30 13:50",
-   "observer": "jeremy simmons",
-   "confirmed": false,
-   "alerts": [
-    "needs",
-    "rare"
-   ],
-   "added": "2026-12-31T03:44:35+00:00",
-   "photo": {
-    "file": "photos/species_pacloo.jpg",
-    "page": "https://www.inaturalist.org/taxa/4621",
-    "credit": "(c) Declan Troy, all rights reserved, uploaded by Declan Troy",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-30"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
-  },
-  {
    "id": "S421302697:comloo",
    "checklist": "S421302697",
    "species": "Common Loon",
@@ -2400,7 +2593,7 @@
    "approximate": false,
    "datetime": "2026-12-30 13:40",
    "observer": "Alane Gray",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -2435,7 +2628,7 @@
    "approximate": false,
    "datetime": "2026-12-30 13:38",
    "observer": "Isabelle Reddy",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -4528,42 +4721,6 @@
    "reports": 1
   },
   {
-   "id": "S421260009:swaspa",
-   "checklist": "S421260009",
-   "species": "Swamp Sparrow",
-   "sci": "Melospiza georgiana",
-   "code": "swaspa",
-   "count": 1,
-   "location": "Lake Merced--west north lake heron/cormorant rookery (across from zoo)",
-   "locId": "L1058130",
-   "county": "San Francisco",
-   "lat": 37.7298769,
-   "lng": -122.5001121,
-   "approximate": false,
-   "datetime": "2026-12-30 11:20",
-   "observer": "Nico Stuurman",
-   "confirmed": true,
-   "alerts": [
-    "needs",
-    "rare"
-   ],
-   "added": "2026-12-30T20:48:25+00:00",
-   "photo": {
-    "file": "photos/species_swaspa.jpg",
-    "page": "https://www.inaturalist.org/taxa/9096",
-    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-30"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 1
-  },
-  {
    "id": "S421357199:bkhgro",
    "checklist": "S421357199",
    "species": "Black-headed Grosbeak",
@@ -4578,7 +4735,7 @@
    "approximate": true,
    "datetime": "2026-12-30 11:20",
    "observer": "Apala Sabde",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -4597,49 +4754,6 @@
    "streak": 1,
    "status": "maybe",
    "reports": 1
-  },
-  {
-   "id": "S421302964:sonspa4",
-   "checklist": "S421302964",
-   "species": "Song Sparrow (Pacific Northwest)",
-   "sci": "Melospiza melodia",
-   "code": "sonspa4",
-   "count": 1,
-   "location": "Casa Del Mar, Half Moon Bay",
-   "locId": "L1357194",
-   "county": "San Mateo",
-   "lat": 37.480081308056675,
-   "lng": -122.44710630301658,
-   "approximate": true,
-   "datetime": "2026-12-30 11:16",
-   "observer": "Malia DeFelice",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-02T00:00:17+00:00",
-   "photo": {
-    "file": "photos/species_sonspa4.jpg",
-    "page": "https://www.inaturalist.org/taxa/9100",
-    "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-01",
-    "2026-12-07",
-    "2026-12-10",
-    "2026-12-15",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-30"
-   ],
-   "days_reported": 9,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 13
   },
   {
    "id": "S421257280:redpha1",
@@ -19455,44 +19569,6 @@
    "reports": 1
   },
   {
-   "id": "S420636661:mouplo",
-   "checklist": "S420636661",
-   "species": "Mountain Plover",
-   "sci": "Anarhynchus montanus",
-   "code": "mouplo",
-   "count": 1,
-   "location": "Pt. Reyes--Abbotts Lagoon-seawatch",
-   "locId": "L1341608",
-   "county": "Marin",
-   "lat": 38.1212998,
-   "lng": -122.9572325,
-   "approximate": false,
-   "datetime": "2026-12-27 12:00",
-   "observer": "Ronen Klimczak",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-09T15:00:51+00:00",
-   "photo": {
-    "file": "photos/species_mouplo.jpg",
-    "page": "https://www.inaturalist.org/taxa/1505648",
-    "credit": "(c) Will Sweet, all rights reserved, uploaded by Will Sweet",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-08",
-    "2026-12-19",
-    "2026-12-23",
-    "2026-12-27"
-   ],
-   "days_reported": 4,
-   "streak": 1,
-   "status": "gone",
-   "reports": 10
-  },
-  {
    "id": "S420318491:heegul",
    "checklist": "S420318491",
    "species": "Heermann's Gull",
@@ -20514,8 +20590,8 @@
    "reports": 1
   },
   {
-   "id": "S420424207:barswa",
-   "checklist": "S420424207",
+   "id": "S421489717:barswa",
+   "checklist": "S421489717",
    "species": "Barn Swallow",
    "sci": "Hirundo rustica",
    "code": "barswa",
@@ -20527,7 +20603,7 @@
    "lng": -122.5032556,
    "approximate": false,
    "datetime": "2026-12-27 11:10",
-   "observer": "Edward Vine",
+   "observer": "Leticia Francis",
    "confirmed": true,
    "alerts": [
     "needs",
@@ -20547,7 +20623,7 @@
    "days_reported": 1,
    "streak": 1,
    "status": "gone",
-   "reports": 2
+   "reports": 3
   },
   {
    "id": "S420322611:rusbla",
