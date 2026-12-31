@@ -2413,5 +2413,19 @@
   "credit": "(c) Mariano Fern\u00e1ndez Kloster, some rights reserved (CC BY-NC), uploaded by Mariano Fern\u00e1ndez Kloster",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:lcspet": {
+  "file": "photos/species_lcspet.jpg",
+  "page": "https://www.inaturalist.org/taxa/1289622",
+  "credit": "(c) pleasantbaymac, some rights reserved (CC BY-NC), uploaded by pleasantbaymac",
+  "generic": true,
+  "source": "iNaturalist"
+ },
+ "species:amerob1": {
+  "file": "photos/species_amerob1.jpg",
+  "page": "https://www.inaturalist.org/taxa/12727",
+  "credit": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
