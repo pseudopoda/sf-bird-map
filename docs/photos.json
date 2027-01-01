@@ -2427,5 +2427,12 @@
   "credit": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds",
   "generic": true,
   "source": "iNaturalist"
+ },
+ "species:coshum": {
+  "file": "photos/species_coshum.jpg",
+  "page": "https://www.inaturalist.org/taxa/6316",
+  "credit": "(c) Braxton L., some rights reserved (CC BY-NC), uploaded by Braxton L.",
+  "generic": true,
+  "source": "iNaturalist"
  }
 }
