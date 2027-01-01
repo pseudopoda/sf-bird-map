@@ -1,6 +1,152 @@
 {
- "generated": "2027-01-01T13:45:46+00:00",
+ "generated": "2027-01-01T21:22:39+00:00",
  "sightings": [
+  {
+   "id": "S421858143:tufduc",
+   "checklist": "S421858143",
+   "species": "Tufted Duck",
+   "sci": "Aythya fuligula",
+   "code": "tufduc",
+   "count": 1,
+   "location": "Oracle Pond (pond area only) along Marine Pkwy",
+   "locId": "L1028642",
+   "county": "San Mateo",
+   "lat": 37.5296126,
+   "lng": -122.2639811,
+   "approximate": false,
+   "datetime": "2027-01-01 08:48",
+   "observer": "Ryan Andrews",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2026-12-31T03:44:35+00:00",
+   "photo": {
+    "file": "photos/species_tufduc.jpg",
+    "page": "https://www.inaturalist.org/taxa/7046",
+    "credit": "(c) Oliver Drescher, all rights reserved, uploaded by Oliver Drescher",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "days_reported": 3,
+   "streak": 3,
+   "status": "staying",
+   "reports": 9
+  },
+  {
+   "id": "S421859734:categr1",
+   "checklist": "S421859734",
+   "species": "Western Cattle-Egret",
+   "sci": "Ardea ibis",
+   "code": "categr1",
+   "count": 1,
+   "location": "Pescadero Post Office",
+   "locId": "L81273291",
+   "county": "San Mateo",
+   "lat": 37.25329850794468,
+   "lng": -122.38051027864518,
+   "approximate": true,
+   "datetime": "2027-01-01 08:36",
+   "observer": "Tucker from Pescadero",
+   "confirmed": true,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2027-01-01T03:50:28+00:00",
+   "photo": {
+    "file": "photos/species_categr1.jpg",
+    "page": "https://www.inaturalist.org/taxa/411086",
+    "credit": "(c) \u0410\u043b\u0435\u043a\u0441\u0435\u0439 \u0421\u0438\u0437\u043e\u0432, some rights reserved (CC BY-NC), uploaded by \u0410\u043b\u0435\u043a\u0441\u0435\u0439 \u0421\u0438\u0437\u043e\u0432",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "days_reported": 2,
+   "streak": 2,
+   "status": "staying",
+   "reports": 3
+  },
+  {
+   "id": "S421864278:rebnut",
+   "checklist": "S421864278",
+   "species": "Red-breasted Nuthatch",
+   "sci": "Sitta canadensis",
+   "code": "rebnut",
+   "count": 1,
+   "location": "Redwood Way, Pacifica US-CA 37.59105, -122.47851",
+   "locId": "L26066255",
+   "county": "San Mateo",
+   "lat": 37.59271212971375,
+   "lng": -122.47769883348319,
+   "approximate": true,
+   "datetime": "2027-01-01 08:36",
+   "observer": "Marj Davis",
+   "confirmed": false,
+   "alerts": [
+    "rare"
+   ],
+   "added": "2027-01-01T21:22:39+00:00",
+   "photo": {
+    "file": "photos/species_rebnut.jpg",
+    "page": "https://www.inaturalist.org/taxa/14823",
+    "credit": "(c) Erika Mitchell, some rights reserved (CC BY-NC), uploaded by Erika Mitchell",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2027-01-01"
+   ],
+   "days_reported": 1,
+   "streak": 1,
+   "status": "new",
+   "reports": 1
+  },
+  {
+   "id": "S421843255:pswspa1",
+   "checklist": "S421843255",
+   "species": "White-crowned Sparrow (pugetensis)",
+   "sci": "Zonotrichia leucophrys",
+   "code": "pswspa1",
+   "count": 52,
+   "location": "McCoppin Square (SF Co.)",
+   "locId": "L1634021",
+   "county": "San Francisco",
+   "lat": 37.7439125,
+   "lng": -122.4801194,
+   "approximate": false,
+   "datetime": "2027-01-01 08:29",
+   "observer": "Dominik Mosur",
+   "confirmed": true,
+   "alerts": [
+    "needs",
+    "rare"
+   ],
+   "added": "2026-12-23T19:59:46+00:00",
+   "photo": {
+    "file": "photos/species_pswspa1.jpg",
+    "page": "https://www.inaturalist.org/taxa/9176",
+    "credit": "(c) Mike Baird, some rights reserved (CC BY)",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-23",
+    "2026-12-26",
+    "2027-01-01"
+   ],
+   "days_reported": 3,
+   "streak": 1,
+   "status": "staying",
+   "reports": 3
+  },
   {
    "id": "S421626414:categr1",
    "checklist": "S421626414",
@@ -16,7 +162,7 @@
    "approximate": false,
    "datetime": "2026-12-31 16:30",
    "observer": "Marj Davis",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -35,41 +181,6 @@
    "streak": 1,
    "status": "maybe",
    "reports": 3
-  },
-  {
-   "id": "S421632095:categr1",
-   "checklist": "S421632095",
-   "species": "Western Cattle-Egret",
-   "sci": "Ardea ibis",
-   "code": "categr1",
-   "count": 1,
-   "location": "Pescadero Post Office",
-   "locId": "L81273291",
-   "county": "San Mateo",
-   "lat": 37.24951930539763,
-   "lng": -122.38063624446504,
-   "approximate": true,
-   "datetime": "2026-12-31 16:30",
-   "observer": "Tucker from Pescadero",
-   "confirmed": false,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2027-01-01T03:50:28+00:00",
-   "photo": {
-    "file": "photos/species_categr1.jpg",
-    "page": "https://www.inaturalist.org/taxa/411086",
-    "credit": "(c) \u0410\u043b\u0435\u043a\u0441\u0435\u0439 \u0421\u0438\u0437\u043e\u0432, some rights reserved (CC BY-NC), uploaded by \u0410\u043b\u0435\u043a\u0441\u0435\u0439 \u0421\u0438\u0437\u043e\u0432",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-31"
-   ],
-   "days_reported": 1,
-   "streak": 1,
-   "status": "maybe",
-   "reports": 2
   },
   {
    "id": "S421642880:woewar1",
@@ -363,42 +474,6 @@
    "reports": 1
   },
   {
-   "id": "S421625353:tufduc",
-   "checklist": "S421625353",
-   "species": "Tufted Duck",
-   "sci": "Aythya fuligula",
-   "code": "tufduc",
-   "count": 1,
-   "location": "Oracle Pond (pond area only) along Marine Pkwy",
-   "locId": "L1028642",
-   "county": "San Mateo",
-   "lat": 37.5296126,
-   "lng": -122.2639811,
-   "approximate": false,
-   "datetime": "2026-12-31 15:57",
-   "observer": "Soleil McConnell",
-   "confirmed": true,
-   "alerts": [
-    "rare"
-   ],
-   "added": "2026-12-31T03:44:35+00:00",
-   "photo": {
-    "file": "photos/species_tufduc.jpg",
-    "page": "https://www.inaturalist.org/taxa/7046",
-    "credit": "(c) Oliver Drescher, all rights reserved, uploaded by Oliver Drescher",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "days_reported": 2,
-   "streak": 2,
-   "status": "maybe",
-   "reports": 6
-  },
-  {
    "id": "S421617696:harduc",
    "checklist": "S421617696",
    "species": "Harlequin Duck",
@@ -413,7 +488,7 @@
    "approximate": true,
    "datetime": "2026-12-31 15:56",
    "observer": "Ye Yuan",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "rare"
    ],
@@ -2953,6 +3028,43 @@
    "reports": 3
   },
   {
+   "id": "S421603479:treswa",
+   "checklist": "S421603479",
+   "species": "Tree Swallow",
+   "sci": "Tachycineta bicolor",
+   "code": "treswa",
+   "count": 15,
+   "location": "Lake Merced--Boathouse/Harding Park entrance drive",
+   "locId": "L1048752",
+   "county": "San Francisco",
+   "lat": 37.7260074,
+   "lng": -122.5005627,
+   "approximate": false,
+   "datetime": "2026-12-31 13:33",
+   "observer": null,
+   "confirmed": true,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-23T03:23:09+00:00",
+   "photo": {
+    "file": "photos/species_treswa.jpg",
+    "page": "https://www.inaturalist.org/taxa/11935",
+    "credit": "no rights reserved, uploaded by Carter Dorscht",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-21",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "days_reported": 3,
+   "streak": 2,
+   "status": "maybe",
+   "reports": 3
+  },
+  {
    "id": "S421603479:buffle",
    "checklist": "S421603479",
    "species": "Bufflehead",
@@ -4305,7 +4417,7 @@
    "approximate": false,
    "datetime": "2026-12-31 12:45",
    "observer": "Lei \ud83e\udd89",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "needs",
     "rare"
@@ -4376,7 +4488,7 @@
    "approximate": false,
    "datetime": "2026-12-31 12:45",
    "observer": "Lei \ud83e\udd89",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "needs",
     "rare"
@@ -4651,7 +4763,7 @@
    "approximate": false,
    "datetime": "2026-12-31 12:24",
    "observer": "Augie Kramer",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "needs",
     "rare"
@@ -9319,7 +9431,7 @@
    "approximate": false,
    "datetime": "2026-12-30 12:54",
    "observer": "Pierre Nassivera",
-   "confirmed": false,
+   "confirmed": true,
    "alerts": [
     "needs",
     "rare"
@@ -11018,42 +11130,6 @@
    "streak": 1,
    "status": "gone",
    "reports": 6
-  },
-  {
-   "id": "S421301072:treswa",
-   "checklist": "S421301072",
-   "species": "Tree Swallow",
-   "sci": "Tachycineta bicolor",
-   "code": "treswa",
-   "count": 50,
-   "location": "Lake Merced--Boathouse/Harding Park entrance drive",
-   "locId": "L1048752",
-   "county": "San Francisco",
-   "lat": 37.7260074,
-   "lng": -122.5005627,
-   "approximate": false,
-   "datetime": "2026-12-30 11:00",
-   "observer": null,
-   "confirmed": true,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-23T03:23:09+00:00",
-   "photo": {
-    "file": "photos/species_treswa.jpg",
-    "page": "https://www.inaturalist.org/taxa/11935",
-    "credit": "no rights reserved, uploaded by Carter Dorscht",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-21",
-    "2026-12-30"
-   ],
-   "days_reported": 2,
-   "streak": 1,
-   "status": "gone",
-   "reports": 2
   },
   {
    "id": "S421301072:swaspa",
@@ -22757,6 +22833,45 @@
    "reports": 1
   },
   {
+   "id": "S421594116:norpin",
+   "checklist": "S421594116",
+   "species": "Northern Pintail",
+   "sci": "Anas acuta",
+   "code": "norpin",
+   "count": 329,
+   "location": "Presidio--Battery Godfrey",
+   "locId": "L999240",
+   "county": "San Francisco",
+   "lat": 37.8037613,
+   "lng": -122.4774715,
+   "approximate": false,
+   "datetime": "2026-12-27 13:27",
+   "observer": null,
+   "confirmed": true,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-07T04:19:43+00:00",
+   "photo": {
+    "file": "photos/species_norpin.jpg",
+    "page": "https://www.inaturalist.org/taxa/6933",
+    "credit": "(c) Matt Felperin, some rights reserved (CC BY), uploaded by Matt Felperin",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-19",
+    "2026-12-27"
+   ],
+   "days_reported": 5,
+   "streak": 1,
+   "status": "gone",
+   "reports": 7
+  },
+  {
    "id": "S421609836:brant",
    "checklist": "S421609836",
    "species": "Brant",
@@ -22793,6 +22908,42 @@
    "streak": 1,
    "status": "gone",
    "reports": 5
+  },
+  {
+   "id": "S421594116:gnwtea",
+   "checklist": "S421594116",
+   "species": "Green-winged Teal",
+   "sci": "Anas crecca",
+   "code": "gnwtea",
+   "count": 16,
+   "location": "Presidio--Battery Godfrey",
+   "locId": "L999240",
+   "county": "San Francisco",
+   "lat": 37.8037613,
+   "lng": -122.4774715,
+   "approximate": false,
+   "datetime": "2026-12-27 13:27",
+   "observer": null,
+   "confirmed": true,
+   "alerts": [
+    "needs"
+   ],
+   "added": "2026-12-20T23:40:36+00:00",
+   "photo": {
+    "file": "photos/species_gnwtea.jpg",
+    "page": "https://www.inaturalist.org/taxa/6937",
+    "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+    "generic": true,
+    "source": "iNaturalist"
+   },
+   "dates": [
+    "2026-12-19",
+    "2026-12-27"
+   ],
+   "days_reported": 2,
+   "streak": 1,
+   "status": "gone",
+   "reports": 3
   },
   {
    "id": "S420383596:amekes",
@@ -25189,42 +25340,6 @@
    "streak": 1,
    "status": "gone",
    "reports": 1
-  },
-  {
-   "id": "S420741811:gnwtea",
-   "checklist": "S420741811",
-   "species": "Green-winged Teal",
-   "sci": "Anas crecca",
-   "code": "gnwtea",
-   "count": 12,
-   "location": "Presidio--Battery Godfrey",
-   "locId": "L999240",
-   "county": "San Francisco",
-   "lat": 37.8037613,
-   "lng": -122.4774715,
-   "approximate": false,
-   "datetime": "2026-12-27 11:52",
-   "observer": null,
-   "confirmed": true,
-   "alerts": [
-    "needs"
-   ],
-   "added": "2026-12-20T23:40:36+00:00",
-   "photo": {
-    "file": "photos/species_gnwtea.jpg",
-    "page": "https://www.inaturalist.org/taxa/6937",
-    "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-19",
-    "2026-12-27"
-   ],
-   "days_reported": 2,
-   "streak": 1,
-   "status": "gone",
-   "reports": 2
   },
   {
    "id": "S420741811:redhea",
@@ -33632,43 +33747,6 @@
     "file": "photos/species_brebla.jpg",
     "page": "https://www.inaturalist.org/taxa/10325",
     "credit": "(c) J. N. Stuart, all rights reserved, uploaded by J. N. Stuart",
-    "generic": true,
-    "source": "iNaturalist"
-   },
-   "dates": [
-    "2026-12-23",
-    "2026-12-26"
-   ],
-   "days_reported": 2,
-   "streak": 1,
-   "status": "gone",
-   "reports": 2
-  },
-  {
-   "id": "S419871643:pswspa1",
-   "checklist": "S419871643",
-   "species": "White-crowned Sparrow (pugetensis)",
-   "sci": "Zonotrichia leucophrys",
-   "code": "pswspa1",
-   "count": 35,
-   "location": "McCoppin Square (SF Co.)",
-   "locId": "L1634021",
-   "county": "San Francisco",
-   "lat": 37.7439125,
-   "lng": -122.4801194,
-   "approximate": false,
-   "datetime": "2026-12-26 08:20",
-   "observer": "Dominik Mosur",
-   "confirmed": true,
-   "alerts": [
-    "needs",
-    "rare"
-   ],
-   "added": "2026-12-23T19:59:46+00:00",
-   "photo": {
-    "file": "photos/species_pswspa1.jpg",
-    "page": "https://www.inaturalist.org/taxa/9176",
-    "credit": "(c) Mike Baird, some rights reserved (CC BY)",
     "generic": true,
     "source": "iNaturalist"
    },
